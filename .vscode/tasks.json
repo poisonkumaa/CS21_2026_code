@@ -1,0 +1,110 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "JSSP: visualize results",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/visualizer/visualizer.py",
+                "--open"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "detail": "保存済みの結果からグラフを生成し、visualizer/output/index.htmlを開きます。"
+        },
+        {
+            "label": "JSSP: check syntax",
+            "type": "process",
+            "command": "C:/Users/dokuk/mingw64/bin/g++.exe",
+            "args": [
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-Wshadow",
+                "-I",
+                "${workspaceFolder}/vendor",
+                "-fsyntax-only",
+                "${workspaceFolder}/main.cpp",
+                "${workspaceFolder}/src/evaluation.cpp",
+                "${workspaceFolder}/src/search.cpp",
+                "${workspaceFolder}/src/io.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "ソルバー全体の構文を確認します。"
+        },
+        {
+            "label": "JSSP: build Debug",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/scripts/build.py",
+                "--mode",
+                "debug",
+                "--compiler",
+                "C:/Users/dokuk/mingw64/bin/g++.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "デバッグ情報を付けてビルドします。"
+        },
+        {
+            "label": "JSSP: build Release",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/scripts/build.py",
+                "--mode",
+                "release",
+                "--compiler",
+                "C:/Users/dokuk/mingw64/bin/g++.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "計算実験用の実行ファイルとビルド情報を生成します。"
+        },
+        {
+            "label": "JSSP: run ft06",
+            "type": "process",
+            "command": "${workspaceFolder}/build/jssp.exe",
+            "args": [
+                "--instance",
+                "${workspaceFolder}/benchmarks-main/jobshop/instances/text/FisherThompson1963/ft06.txt",
+                "--config",
+                "${workspaceFolder}/configs/entropy_sa.json",
+                "--seed",
+                "0",
+                "--output",
+                "${workspaceFolder}/build/ft06_result.json",
+                "--force"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "dependsOn": "JSSP: build Release",
+            "problemMatcher": [],
+            "detail": "ローカルのft06を実行し、build/ft06_result.jsonを更新します。"
+        }
+    ]
+}

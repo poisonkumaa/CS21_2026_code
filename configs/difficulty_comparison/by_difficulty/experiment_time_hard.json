@@ -1,0 +1,39 @@
+{
+  "instances": [
+    "benchmarks-main/jobshop/instances/text/AdamsBalasZawack1988/abz8.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu43.txt",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta33js.txt"
+  ],
+  "configs": [
+    "configs/comparison/time/ga.json",
+    "configs/comparison/time/periodic_sa.json",
+    "configs/comparison/time/entropy_sa.json"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "timeout_seconds": 30,
+  "references": "benchmarks-main/jobshop/solutions/bks.json",
+  "trial_order_seed": 20261118,
+  "difficulty_catalog": "configs/benchmarks/catalog.json",
+  "difficulty_filter": "hard"
+}

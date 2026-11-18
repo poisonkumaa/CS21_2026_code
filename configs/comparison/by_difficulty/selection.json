@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "catalog": {
+    "path": "configs/benchmarks/catalog.json",
+    "sha256": "d51feed582b8883368ae2fc9caf30819385f8b6eff02a70382520615246def57",
+    "source": {
+      "path": "benchmarks-main/jobshop/README.md",
+      "sha256": "44e336454cdbf5dde3e8e5cae192fa4325685feaf9f7375d1b33944963bba623"
+    }
+  },
+  "current_categories": [
+    {
+      "id": "toy",
+      "label": "toy",
+      "count": 10,
+      "instances": [
+        "ft06",
+        "la01",
+        "ft10",
+        "ft20",
+        "la16",
+        "la21",
+        "la26",
+        "la36",
+        "abz5",
+        "orb01"
+      ]
+    },
+    {
+      "id": "easy",
+      "label": "easy",
+      "count": 1,
+      "instances": [
+        "abz7"
+      ]
+    },
+    {
+      "id": "hard",
+      "label": "hard",
+      "count": 1,
+      "instances": [
+        "yn1"
+      ]
+    }
+  ],
+  "missing_categories": [
+    {
+      "id": "medium",
+      "label": "medium",
+      "count": 26,
+      "supported_standard_count": 22,
+      "available_instances": [
+        "abz9",
+        "swv04",
+        "swv11",
+        "swv12",
+        "ta11js",
+        "ta13js",
+        "ta15js",
+        "ta16js",
+        "ta18js",
+        "ta19js",
+        "ta20js",
+        "ta21js",
+        "ta25js",
+        "ta27js",
+        "ta34js",
+        "ta62js",
+        "dmu01",
+        "dmu04",
+        "dmu05",
+        "dmu10",
+        "dmu26",
+        "dmu30",
+        "tai_1000_100_1",
+        "tai_1000_100_5",
+        "dct-short-1000-100000-2",
+        "dct-short-1000-100000-3"
+      ]
+    },
+    {
+      "id": "closed",
+      "label": "closed",
+      "count": 0,
+      "supported_standard_count": 0,
+      "available_instances": []
+    },
+    {
+      "id": "open",
+      "label": "open",
+      "count": 91,
+      "supported_standard_count": 60,
+      "available_instances": [
+        "swv07",
+        "swv08",
+        "swv10",
+        "ta30js",
+        "ta32js",
+        "ta40js",
+        "ta41js",
+        "ta42js",
+        "ta43js",
+        "ta44js",
+        "ta46js",
+        "ta47js",
+        "ta48js",
+        "ta49js",
+        "ta50js",
+        "dmu11",
+        "dmu12",
+        "dmu16",
+        "dmu17",
+        "dmu19",
+        "dmu20",
+        "dmu41",
+        "dmu42",
+        "dmu44",
+        "dmu45",
+        "dmu46",
+        "dmu47",
+        "dmu48",
+        "dmu49",
+        "dmu50",
+        "dmu51",
+        "dmu52",
+        "dmu53",
+        "dmu54",
+        "dmu55",
+        "dmu56",
+        "dmu57",
+        "dmu58",
+        "dmu59",
+        "dmu60",
+        "dmu61",
+        "dmu62",
+        "dmu63",
+        "dmu64",
+        "dmu65",
+        "dmu66",
+        "dmu67",
+        "dmu68",
+        "dmu69",
+        "dmu70",
+        "dmu71",
+        "dmu72",
+        "dmu73",
+        "dmu74",
+        "dmu75",
+        "dmu76",
+        "dmu77",
+        "dmu78",
+        "dmu79",
+        "dmu80",
+        "tai_100_100_1",
+        "tai_100_100_2",
+        "tai_100_100_3",
+        "tai_100_100_4",
+        "tai_100_100_5",
+        "tai_100_100_6",
+        "tai_100_100_7",
+        "tai_100_100_8",
+        "tai_100_100_9",
+        "tai_100_100_10",
+        "tai_100_1000_1",
+        "tai_100_1000_2",
+        "tai_100_1000_3",
+        "tai_100_1000_4",
+        "tai_100_1000_5",
+        "tai_100_1000_6",
+        "tai_100_1000_7",
+        "tai_100_1000_8",
+        "tai_100_1000_9",
+        "tai_100_1000_10",
+        "tai_1000_1000_1",
+        "tai_1000_1000_2",
+        "tai_1000_1000_3",
+        "tai_1000_1000_4",
+        "tai_1000_1000_5",
+        "tai_1000_1000_6",
+        "tai_1000_1000_7",
+        "tai_1000_1000_8",
+        "tai_1000_1000_9",
+        "tai_1000_1000_10",
+        "dct-short-1000-100000-1"
+      ]
+    }
+  ],
+  "available_categories": [
+    {
+      "id": "toy",
+      "label": "toy",
+      "count": 215,
+      "supported_standard_count": 123
+    },
+    {
+      "id": "easy",
+      "label": "easy",
+      "count": 15,
+      "supported_standard_count": 15
+    },
+    {
+      "id": "medium",
+      "label": "medium",
+      "count": 26,
+      "supported_standard_count": 22
+    },
+    {
+      "id": "hard",
+      "label": "hard",
+      "count": 29,
+      "supported_standard_count": 21
+    },
+    {
+      "id": "closed",
+      "label": "closed",
+      "count": 0,
+      "supported_standard_count": 0
+    },
+    {
+      "id": "open",
+      "label": "open",
+      "count": 91,
+      "supported_standard_count": 60
+    }
+  ],
+  "experiments": [
+    {
+      "source_experiment": "configs/comparison/experiment_evaluations.json",
+      "source_sha256": "ef26ab599e85b306bacda293b9f728f8397e60d1367419c45d28352a56a0af14",
+      "instance_count": 12,
+      "presets": [
+        {
+          "difficulty": "toy",
+          "instance_count": 10,
+          "instances": [
+            "ft06",
+            "la01",
+            "ft10",
+            "ft20",
+            "la16",
+            "la21",
+            "la26",
+            "la36",
+            "abz5",
+            "orb01"
+          ],
+          "path": "configs/comparison/by_difficulty/experiment_evaluations_toy.json"
+        },
+        {
+          "difficulty": "easy",
+          "instance_count": 1,
+          "instances": [
+            "abz7"
+          ],
+          "path": "configs/comparison/by_difficulty/experiment_evaluations_easy.json"
+        },
+        {
+          "difficulty": "hard",
+          "instance_count": 1,
+          "instances": [
+            "yn1"
+          ],
+          "path": "configs/comparison/by_difficulty/experiment_evaluations_hard.json"
+        }
+      ]
+    },
+    {
+      "source_experiment": "configs/comparison/experiment_time.json",
+      "source_sha256": "5b72621b39927bf43fd3a37d4bd82b5eb7ef641016fc19ea0db52d3745e98063",
+      "instance_count": 12,
+      "presets": [
+        {
+          "difficulty": "toy",
+          "instance_count": 10,
+          "instances": [
+            "ft06",
+            "la01",
+            "ft10",
+            "ft20",
+            "la16",
+            "la21",
+            "la26",
+            "la36",
+            "abz5",
+            "orb01"
+          ],
+          "path": "configs/comparison/by_difficulty/experiment_time_toy.json"
+        },
+        {
+          "difficulty": "easy",
+          "instance_count": 1,
+          "instances": [
+            "abz7"
+          ],
+          "path": "configs/comparison/by_difficulty/experiment_time_easy.json"
+        },
+        {
+          "difficulty": "hard",
+          "instance_count": 1,
+          "instances": [
+            "yn1"
+          ],
+          "path": "configs/comparison/by_difficulty/experiment_time_hard.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "catalog": {
+    "path": "configs/benchmarks/catalog.json",
+    "sha256": "d51feed582b8883368ae2fc9caf30819385f8b6eff02a70382520615246def57",
+    "source": {
+      "path": "benchmarks-main/jobshop/README.md",
+      "sha256": "44e336454cdbf5dde3e8e5cae192fa4325685feaf9f7375d1b33944963bba623"
+    }
+  },
+  "current_categories": [
+    {
+      "id": "toy",
+      "label": "toy",
+      "count": 3,
+      "instances": [
+        "ta14js",
+        "ta17js",
+        "dmu14"
+      ]
+    },
+    {
+      "id": "easy",
+      "label": "easy",
+      "count": 3,
+      "instances": [
+        "abz7",
+        "dmu02",
+        "ta31js"
+      ]
+    },
+    {
+      "id": "medium",
+      "label": "medium",
+      "count": 3,
+      "instances": [
+        "abz9",
+        "dmu01",
+        "ta34js"
+      ]
+    },
+    {
+      "id": "hard",
+      "label": "hard",
+      "count": 3,
+      "instances": [
+        "abz8",
+        "dmu43",
+        "ta33js"
+      ]
+    }
+  ],
+  "missing_categories": [
+    {
+      "id": "closed",
+      "label": "closed",
+      "count": 0,
+      "supported_standard_count": 0,
+      "available_instances": []
+    },
+    {
+      "id": "open",
+      "label": "open",
+      "count": 91,
+      "supported_standard_count": 60,
+      "available_instances": [
+        "swv07",
+        "swv08",
+        "swv10",
+        "ta30js",
+        "ta32js",
+        "ta40js",
+        "ta41js",
+        "ta42js",
+        "ta43js",
+        "ta44js",
+        "ta46js",
+        "ta47js",
+        "ta48js",
+        "ta49js",
+        "ta50js",
+        "dmu11",
+        "dmu12",
+        "dmu16",
+        "dmu17",
+        "dmu19",
+        "dmu20",
+        "dmu41",
+        "dmu42",
+        "dmu44",
+        "dmu45",
+        "dmu46",
+        "dmu47",
+        "dmu48",
+        "dmu49",
+        "dmu50",
+        "dmu51",
+        "dmu52",
+        "dmu53",
+        "dmu54",
+        "dmu55",
+        "dmu56",
+        "dmu57",
+        "dmu58",
+        "dmu59",
+        "dmu60",
+        "dmu61",
+        "dmu62",
+        "dmu63",
+        "dmu64",
+        "dmu65",
+        "dmu66",
+        "dmu67",
+        "dmu68",
+        "dmu69",
+        "dmu70",
+        "dmu71",
+        "dmu72",
+        "dmu73",
+        "dmu74",
+        "dmu75",
+        "dmu76",
+        "dmu77",
+        "dmu78",
+        "dmu79",
+        "dmu80",
+        "tai_100_100_1",
+        "tai_100_100_2",
+        "tai_100_100_3",
+        "tai_100_100_4",
+        "tai_100_100_5",
+        "tai_100_100_6",
+        "tai_100_100_7",
+        "tai_100_100_8",
+        "tai_100_100_9",
+        "tai_100_100_10",
+        "tai_100_1000_1",
+        "tai_100_1000_2",
+        "tai_100_1000_3",
+        "tai_100_1000_4",
+        "tai_100_1000_5",
+        "tai_100_1000_6",
+        "tai_100_1000_7",
+        "tai_100_1000_8",
+        "tai_100_1000_9",
+        "tai_100_1000_10",
+        "tai_1000_1000_1",
+        "tai_1000_1000_2",
+        "tai_1000_1000_3",
+        "tai_1000_1000_4",
+        "tai_1000_1000_5",
+        "tai_1000_1000_6",
+        "tai_1000_1000_7",
+        "tai_1000_1000_8",
+        "tai_1000_1000_9",
+        "tai_1000_1000_10",
+        "dct-short-1000-100000-1"
+      ]
+    }
+  ],
+  "available_categories": [
+    {
+      "id": "toy",
+      "label": "toy",
+      "count": 215,
+      "supported_standard_count": 123
+    },
+    {
+      "id": "easy",
+      "label": "easy",
+      "count": 15,
+      "supported_standard_count": 15
+    },
+    {
+      "id": "medium",
+      "label": "medium",
+      "count": 26,
+      "supported_standard_count": 22
+    },
+    {
+      "id": "hard",
+      "label": "hard",
+      "count": 29,
+      "supported_standard_count": 21
+    },
+    {
+      "id": "closed",
+      "label": "closed",
+      "count": 0,
+      "supported_standard_count": 0
+    },
+    {
+      "id": "open",
+      "label": "open",
+      "count": 91,
+      "supported_standard_count": 60
+    }
+  ],
+  "experiments": [
+    {
+      "source_experiment": "configs/difficulty_comparison/experiment_evaluations.json",
+      "source_sha256": "ec170d5ca936efc8ec216db2d7bcd20b39736e1df8453c14a630bf9037cd8137",
+      "instance_count": 12,
+      "presets": [
+        {
+          "difficulty": "toy",
+          "instance_count": 3,
+          "instances": [
+            "ta14js",
+            "ta17js",
+            "dmu14"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_evaluations_toy.json"
+        },
+        {
+          "difficulty": "easy",
+          "instance_count": 3,
+          "instances": [
+            "abz7",
+            "dmu02",
+            "ta31js"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_evaluations_easy.json"
+        },
+        {
+          "difficulty": "medium",
+          "instance_count": 3,
+          "instances": [
+            "abz9",
+            "dmu01",
+            "ta34js"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_evaluations_medium.json"
+        },
+        {
+          "difficulty": "hard",
+          "instance_count": 3,
+          "instances": [
+            "abz8",
+            "dmu43",
+            "ta33js"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_evaluations_hard.json"
+        }
+      ]
+    },
+    {
+      "source_experiment": "configs/difficulty_comparison/experiment_time.json",
+      "source_sha256": "d0804e440cfa48723770d1e278359b4cd25f2b93a87ef84c842594a2321eb319",
+      "instance_count": 12,
+      "presets": [
+        {
+          "difficulty": "toy",
+          "instance_count": 3,
+          "instances": [
+            "ta14js",
+            "ta17js",
+            "dmu14"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_time_toy.json"
+        },
+        {
+          "difficulty": "easy",
+          "instance_count": 3,
+          "instances": [
+            "abz7",
+            "dmu02",
+            "ta31js"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_time_easy.json"
+        },
+        {
+          "difficulty": "medium",
+          "instance_count": 3,
+          "instances": [
+            "abz9",
+            "dmu01",
+            "ta34js"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_time_medium.json"
+        },
+        {
+          "difficulty": "hard",
+          "instance_count": 3,
+          "instances": [
+            "abz8",
+            "dmu43",
+            "ta33js"
+          ],
+          "path": "configs/difficulty_comparison/by_difficulty/experiment_time_hard.json"
+        }
+      ]
+    }
+  ],
+  "planned_at": "2026-11-18T03:12:12.128733+00:00",
+  "design": "balanced_dimensions_three_instances_per_category",
+  "planned_runs_per_budget": 720,
+  "planned_total_runs": 1440,
+  "solver_binary_sha256": "98253b1c076be469a52952668e437ff7920afdea1600e4d40b5499335f669bd3",
+  "method_config_sha256": {
+    "configs/comparison/by_difficulty/experiment_evaluations_easy.json": "c0e9c61eba074c202f73ab6303b5b5a0be6650a6833f23cc61083cc59f393a60",
+    "configs/comparison/by_difficulty/experiment_evaluations_hard.json": "f55beffd1a4eac2ac360d1ca79befa974964128b26210e9bc5079802e38154e1",
+    "configs/comparison/by_difficulty/experiment_evaluations_toy.json": "f086c223e79a9404238dcc73e298424a0f78d228108a8ee22c25811047a48a81",
+    "configs/comparison/by_difficulty/experiment_time_easy.json": "01ce7f8787a996329fb48e983298c65760f22c9401a9f19de6040bfcf996cb6d",
+    "configs/comparison/by_difficulty/experiment_time_hard.json": "fcfd176bac42774b37aa5e871605c44793f6f2874b6053579f17c852bcb62e00",
+    "configs/comparison/by_difficulty/experiment_time_toy.json": "441effc1986649bec15de10b51265a0a7a475d3e8556070c5ff335e62c59db29",
+    "configs/comparison/by_difficulty/selection.json": "75ca266e9338110c3bf7e3e188afd5d68ffac6c229607898b57d497254baf11b",
+    "configs/comparison/evaluations/entropy_sa.json": "ad8f072a2ed41ac76d1e1d116a8f2f0fb89bcc74e14e21ad71c9658d79fa8d5b",
+    "configs/comparison/evaluations/ga.json": "2d3b47011ec040fc5180a90279ea907737485a41bab33995cf626cf148d16e65",
+    "configs/comparison/evaluations/periodic_sa.json": "aec6c2faf1a4432241647fc7e368702b1a8b0c46c2a63f5e6a3788badf5350d8",
+    "configs/comparison/time/entropy_sa.json": "1e3b73ff657d506dafc9564b81e3c58d9889b07acd2a4a9d12a45b887499b21f",
+    "configs/comparison/time/ga.json": "73f90cbc49cfc4c963c4792c50fd19852e5c9728f4a87c924f3d475a44c91bee",
+    "configs/comparison/time/periodic_sa.json": "d8ea94f2bdccf9a46c83d397605bee4addd0c9b7da42567eb2f07c7c8a60f2b5"
+  }
+}

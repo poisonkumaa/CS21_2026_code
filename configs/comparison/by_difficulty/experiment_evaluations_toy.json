@@ -1,0 +1,46 @@
+{
+  "instances": [
+    "benchmarks-main/jobshop/instances/text/FisherThompson1963/ft06.txt",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la01.txt",
+    "benchmarks-main/jobshop/instances/text/FisherThompson1963/ft10.txt",
+    "benchmarks-main/jobshop/instances/text/FisherThompson1963/ft20.txt",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la16.txt",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la21.txt",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la26.txt",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la36.txt",
+    "benchmarks-main/jobshop/instances/text/AdamsBalasZawack1988/abz5.txt",
+    "benchmarks-main/jobshop/instances/text/ApplegateCook1991/orb01.txt"
+  ],
+  "configs": [
+    "configs/comparison/evaluations/ga.json",
+    "configs/comparison/evaluations/periodic_sa.json",
+    "configs/comparison/evaluations/entropy_sa.json"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "timeout_seconds": 30,
+  "references": "benchmarks-main/jobshop/solutions/bks.json",
+  "trial_order_seed": 20261118,
+  "difficulty_catalog": "configs/benchmarks/catalog.json",
+  "difficulty_filter": "toy"
+}
