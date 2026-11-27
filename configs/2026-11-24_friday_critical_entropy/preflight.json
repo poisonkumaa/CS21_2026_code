@@ -1,0 +1,31 @@
+{
+  "toy_tests": "複数経路の和集合・非クリティカル機械辺の除外・0辺時の全対復帰・選抜順位の逆転・同点順序を検証",
+  "baseline_binary": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+  "experimental_binary": "99be1b07a4bcd9c340b166f7e196944fcb22b4abca7595c9fa90f2d92cfc30bb",
+  "timing_removed_identical": [
+    {
+      "mode": "entropy4",
+      "instance": "la37",
+      "seed": 456,
+      "evaluations": 1501
+    },
+    {
+      "mode": "entropy4",
+      "instance": "dmu03",
+      "seed": 789,
+      "evaluations": 1501
+    },
+    {
+      "mode": "random4",
+      "instance": "la37",
+      "seed": 456,
+      "evaluations": 1501
+    },
+    {
+      "mode": "random4",
+      "instance": "dmu03",
+      "seed": 789,
+      "evaluations": 1501
+    }
+  ]
+}

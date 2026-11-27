@@ -1,0 +1,136 @@
+{
+  "legacy_binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+  "new_binary_sha256": "aebd003ddf682bcd0ce1338b206dbe52a93d3191f1bbe4a2eb965294a1608f32",
+  "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+  "seed": 20,
+  "matched": [
+    {
+      "config": "ga",
+      "score": 1518,
+      "strict_updates": 16,
+      "history": 2632,
+      "sa_calls": 0,
+      "checked_fields": [
+        "status",
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements",
+        "history",
+        "sa_events",
+        "budget",
+        "config"
+      ]
+    },
+    {
+      "config": "entropy4",
+      "score": 1487,
+      "strict_updates": 25,
+      "history": 1789,
+      "sa_calls": 178,
+      "checked_fields": [
+        "status",
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements",
+        "history",
+        "sa_events",
+        "budget",
+        "config",
+        "elite_selection_counts"
+      ]
+    },
+    {
+      "config": "random4",
+      "score": 1473,
+      "strict_updates": 27,
+      "history": 1789,
+      "sa_calls": 178,
+      "checked_fields": [
+        "status",
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements",
+        "history",
+        "sa_events",
+        "budget",
+        "config",
+        "elite_selection_counts"
+      ]
+    },
+    {
+      "config": "trigger035",
+      "score": 1475,
+      "strict_updates": 20,
+      "history": 1743,
+      "sa_calls": 169,
+      "checked_fields": [
+        "status",
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements",
+        "history",
+        "sa_events",
+        "budget",
+        "config"
+      ]
+    },
+    {
+      "config": "periodic2",
+      "score": 1455,
+      "strict_updates": 33,
+      "history": 1727,
+      "sa_calls": 172,
+      "checked_fields": [
+        "status",
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements",
+        "history",
+        "sa_events",
+        "budget",
+        "config"
+      ]
+    },
+    {
+      "config": "fitness4",
+      "score": 1470,
+      "strict_updates": 23,
+      "history": 1789,
+      "sa_calls": 178,
+      "checked_fields": [
+        "status",
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements",
+        "history",
+        "sa_events",
+        "budget",
+        "config"
+      ]
+    },
+    {
+      "config": "sa",
+      "score": 1451,
+      "strict_updates": 36,
+      "history": 101,
+      "sa_calls": 1,
+      "checked_fields": [
+        "status",
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements",
+        "history",
+        "sa_events",
+        "budget",
+        "config"
+      ]
+    }
+  ]
+}

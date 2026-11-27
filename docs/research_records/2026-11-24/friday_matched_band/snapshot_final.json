@@ -1,0 +1,23 @@
+{
+  "snapshot_seeds": [
+    2,
+    13
+  ],
+  "fixed_budget": 900,
+  "counts": {
+    "updates": 280,
+    "opportunities": 176,
+    "entropy_draws": 70,
+    "quality_draws": 140,
+    "h_bands_checked": 455,
+    "top_k_membership_checked": 68,
+    "tracked_children": 224,
+    "random_draws": 70,
+    "random_bands_checked": 329
+  },
+  "binary_sha256": "e053371ad1c66e261809506e7ecde1e1ff38456a286c9556c6492a2b84e460dd",
+  "status": "passed",
+  "recorded_jst": "2026-11-24T20:22:07.813434+09:00",
+  "verification_seconds": 3.3846170001197606,
+  "script_sha256": "4f28cc9e380455caf3bafcc238263fe0a0a049b4d37c3f38493fe8c14377807d"
+}

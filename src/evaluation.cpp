@@ -198,6 +198,29 @@ std::string validate_schedule(const Instance& instance, const Individual& indivi
     return validate_schedule_impl(instance, individual);
 }
 
+static std::vector<Time> machine_job_starts(const Instance& instance, const Individual& individual) {
+    std::vector<Time> starts(operation_count(instance));
+    for (const ScheduledOperation& operation : individual.schedule) {
+        starts[static_cast<std::size_t>(operation.machine) * instance.jobs + operation.job] = operation.start;
+    }
+    return starts;
+}
+
+std::vector<unsigned char> machine_order_bits(const Instance& instance, const Individual& individual) {
+    const auto starts = machine_job_starts(instance, individual);
+    std::vector<unsigned char> bits;
+    bits.reserve(static_cast<std::size_t>(instance.machines) * instance.jobs * (instance.jobs - 1) / 2);
+    for (int machine = 0; machine < instance.machines; ++machine) {
+        const std::size_t base = static_cast<std::size_t>(machine) * instance.jobs;
+        for (int first = 0; first < instance.jobs; ++first) {
+            for (int second = first + 1; second < instance.jobs; ++second) {
+                bits.push_back(starts[base + first] < starts[base + second]);
+            }
+        }
+    }
+    return bits;
+}
+
 double normalized_entropy(const Instance& instance,
                           const std::vector<Individual>& population) {
     validate_instance(instance);
@@ -214,13 +237,7 @@ double normalized_entropy(const Instance& instance,
         if (!error.empty()) {
             throw std::invalid_argument("実行不可能なスケジュールのエントロピーは計算できません: " + error);
         }
-        std::vector<Time> current(operation_count(instance));
-        for (const ScheduledOperation& operation : individual.schedule) {
-            current[static_cast<std::size_t>(operation.machine) *
-                        static_cast<std::size_t>(instance.jobs) +
-                    static_cast<std::size_t>(operation.job)] = operation.start;
-        }
-        starts.push_back(std::move(current));
+        starts.push_back(machine_job_starts(instance, individual));
     }
     if (instance.jobs == 1 || population.size() == 1) {
         return 0.0;

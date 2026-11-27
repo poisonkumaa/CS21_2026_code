@@ -1,0 +1,17 @@
+{
+  "build/2026-11-24_friday_critical_entropy/jssp.exe": "99be1b07a4bcd9c340b166f7e196944fcb22b4abca7595c9fa90f2d92cfc30bb",
+  "configs/2026-11-24_friday_critical_entropy/source_identity.json": "4fa44ba65bec3e3109b5470121e35699d4fbd15908825193fd8c073af0b7c880",
+  "configs/2026-11-24_friday_new_instances/selection.json": "b4c19016f0b4086376f04b9481b80fd28c71c422602980891fbdf0f9debd833e",
+  "results/research_records/2026-11-24/friday_new_instances/manifest.json": "ba81caedc188ead0b20693511567411657b9d3ae9b54134faa6443b205c9858f",
+  "configs/2026-11-24_friday_critical_entropy/critical4.json": "4fa132c7be9aabf94297b8934b3afcc79d47594e46e454ebd3cb21d51c1e54ce",
+  "configs/2026-11-20_entropy_selection/entropy4.json": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+  "configs/2026-11-20_entropy_selection/random4.json": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+  "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt": "f720a68f44474a77c6b71122bcd07fc2fc2a0bb4a87a74f5bf569b3a2e61cd96",
+  "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt": "a5016b62c4989b3bf061259890f3e0cef2a2cbc3859aa180669e22b33644d6bf",
+  "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt": "8dcf88e83aa0f77aafce6b79174853f6f103556f6f2c32bd4fdd31cc03d19576",
+  "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt": "d9566e463e062a4f9a6f2af5ed294686a2571e567eaad3b02fb0089f7f7b0a58",
+  "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt": "01623ea01ed502de1cecbfef4fc51af421aa5b3726f3847edeec9d91a7de4a2e",
+  "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt": "3eb4ca89eb680fa852a9d98d0ced10489d1a37685d504e588864e350758429a6",
+  "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt": "8189d5e61c3a4fb083ccfb615346bf59542df6e5c087abe005f09791e28e62b6",
+  "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt": "6790f54095b75a11c412a9be3f2dc3c84ab47aee1c9c900be5200ed0575610c2"
+}

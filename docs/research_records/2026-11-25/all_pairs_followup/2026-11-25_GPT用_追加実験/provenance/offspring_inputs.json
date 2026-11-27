@@ -1,0 +1,709 @@
+{
+  "seeds": [
+    2026113000,
+    2026113001,
+    2026113002,
+    2026113003,
+    2026113004
+  ],
+  "workers": 3,
+  "trial_order_seed": 2026112501,
+  "trial_plan": [
+    {
+      "id": "run_001",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la29",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_002",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta10js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_003",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "dmu08",
+      "variant": "random4"
+    },
+    {
+      "id": "run_004",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "dmu08",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_005",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta10js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_006",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta22js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_007",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "yn3",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_008",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta22js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_009",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta20js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_010",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta20js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_011",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta18js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_012",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta18js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_013",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la29",
+      "variant": "random4"
+    },
+    {
+      "id": "run_014",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta18js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_015",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta22js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_016",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la23",
+      "variant": "random4"
+    },
+    {
+      "id": "run_017",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la29",
+      "variant": "random4"
+    },
+    {
+      "id": "run_018",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta10js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_019",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta20js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_020",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "dmu08",
+      "variant": "random4"
+    },
+    {
+      "id": "run_021",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "yn3",
+      "variant": "random4"
+    },
+    {
+      "id": "run_022",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la29",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_023",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "yn3",
+      "variant": "random4"
+    },
+    {
+      "id": "run_024",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta20js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_025",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta20js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_026",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta18js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_027",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta10js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_028",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta22js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_029",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta22js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_030",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "dmu08",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_031",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "yn3",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_032",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la29",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_033",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la23",
+      "variant": "random4"
+    },
+    {
+      "id": "run_034",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la29",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_035",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta22js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_036",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la23",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_037",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "yn3",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_038",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta10js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_039",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta10js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_040",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "dmu08",
+      "variant": "random4"
+    },
+    {
+      "id": "run_041",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la23",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_042",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta10js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_043",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta22js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_044",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta22js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_045",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la23",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_046",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la29",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_047",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta20js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_048",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta18js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_049",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la29",
+      "variant": "random4"
+    },
+    {
+      "id": "run_050",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "yn3",
+      "variant": "random4"
+    },
+    {
+      "id": "run_051",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "yn3",
+      "variant": "random4"
+    },
+    {
+      "id": "run_052",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la23",
+      "variant": "random4"
+    },
+    {
+      "id": "run_053",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la29",
+      "variant": "random4"
+    },
+    {
+      "id": "run_054",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la23",
+      "variant": "random4"
+    },
+    {
+      "id": "run_055",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta18js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_056",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "dmu08",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_057",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "dmu08",
+      "variant": "random4"
+    },
+    {
+      "id": "run_058",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "dmu08",
+      "variant": "random4"
+    },
+    {
+      "id": "run_059",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta20js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_060",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la23",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_061",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta22js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_062",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta18js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_063",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta10js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_064",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la29",
+      "variant": "random4"
+    },
+    {
+      "id": "run_065",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta10js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_066",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta20js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_067",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta18js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_068",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta18js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_069",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta20js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_070",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta10js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_071",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "yn3",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_072",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta22js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_073",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "la23",
+      "variant": "random4"
+    },
+    {
+      "id": "run_074",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113001,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "dmu08",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_075",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "seed": 2026113000,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "ta20js",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_076",
+      "instance": "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "ta18js",
+      "variant": "random4"
+    },
+    {
+      "id": "run_077",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/random4.json",
+      "name": "yn3",
+      "variant": "random4"
+    },
+    {
+      "id": "run_078",
+      "instance": "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "seed": 2026113002,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "la23",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_079",
+      "instance": "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "seed": 2026113004,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "dmu08",
+      "variant": "entropy4"
+    },
+    {
+      "id": "run_080",
+      "instance": "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "seed": 2026113003,
+      "config": "configs/2026-11-20_entropy_selection/entropy4.json",
+      "name": "yn3",
+      "variant": "entropy4"
+    }
+  ],
+  "inputs": {
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt": "f720a68f44474a77c6b71122bcd07fc2fc2a0bb4a87a74f5bf569b3a2e61cd96",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt": "a5016b62c4989b3bf061259890f3e0cef2a2cbc3859aa180669e22b33644d6bf",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt": "8dcf88e83aa0f77aafce6b79174853f6f103556f6f2c32bd4fdd31cc03d19576",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt": "d9566e463e062a4f9a6f2af5ed294686a2571e567eaad3b02fb0089f7f7b0a58",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt": "01623ea01ed502de1cecbfef4fc51af421aa5b3726f3847edeec9d91a7de4a2e",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt": "3eb4ca89eb680fa852a9d98d0ced10489d1a37685d504e588864e350758429a6",
+    "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt": "8189d5e61c3a4fb083ccfb615346bf59542df6e5c087abe005f09791e28e62b6",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt": "6790f54095b75a11c412a9be3f2dc3c84ab47aee1c9c900be5200ed0575610c2",
+    "configs/2026-11-20_entropy_selection/entropy4.json": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+    "configs/2026-11-20_entropy_selection/random4.json": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98"
+  },
+  "protocol_sha256": "84c0b7c36207c7e48f01916d3e4c26d6fc0014e7518fb76b588d66290c7f9ed1",
+  "run_script_sha256": "1881cf5e9b67f27c7a455eb2fb89839dbe754881b7aebd78f2ebfb600b3319c8",
+  "build": {
+    "original": {
+      "main.cpp": "ae542c5aff1d53e0b2219ebce8aafaab95965db317d0e8d925fad841a1aa0d88",
+      "vendor/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+      "src/elite_pool.cpp": "6979f2809d264b95cb9e6eaea16dcc6c67333edf8b07d21f6bf4ba0edf56614b",
+      "src/evaluation.cpp": "5dfbf89dd5a84920188138773cf7b6b5505770cfc0fb77b17f6efd3e9663a39d",
+      "src/io.cpp": "c16ba7aeb2a74672bbb8911bc23b00009f606cf3e128a175e7d3ddcdaaf4735f",
+      "src/search.cpp": "114645ed9abb254b48b262025897e96f59bec7e43c3b9b855aa3b873a8cb2251",
+      "src/elite_pool.hpp": "7dc6749c91c12ae0611748417d31b4fc2cde3eae83e62c558ec46b5a8857001c",
+      "src/evaluation.hpp": "6b85d8b9b94f1b232cd840ce2331eea578cca7015c0e6daf81cb7c1f2fa2195f",
+      "src/io.hpp": "366ef6f529f8cbdc0a7b5716c7157b305c6feed197f814350e2723e0e2abf30a",
+      "src/model.hpp": "39b98948c40ee31006c4b140bbf4eaf997c473bd5615ca49b6830e8ee33e29d8",
+      "src/search.hpp": "76c1c0c3a84b36d92ce25b903d9a01a9bcd6dc51a52d120dc78b1b6413317b2b",
+      "src/search_operators.hpp": "105e4143ca5de90b31ae29df4ab2c7a4b508741a5a99868389f7216f5dc761ab"
+    },
+    "variant_sha256": "2f4b81a55d571cc1f675bb494e6ec0c35d8b97dfa42b638d6545c535d09c3dd3",
+    "observer_sha256": "eb631262fce35724e5c14271a086932afd87542db53865400380e52fffaa8d63",
+    "generator_sha256": "822effe80c6c1711ae5773e3461e1a237846a8bd2a16d6fe07b4c6cb49fb918f",
+    "compiler": "g++.EXE (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0",
+    "flags": [
+      "-std=c++17",
+      "-O2",
+      "-DNDEBUG",
+      "-Wall",
+      "-Wextra",
+      "-Wshadow",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "-static"
+    ]
+  },
+  "standard_binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+  "references": {
+    "ta10js": 1241,
+    "la23": 1032,
+    "la29": 1152,
+    "dmu08": 3188,
+    "ta20js": 1348,
+    "ta18js": 1396,
+    "yn3": 892,
+    "ta22js": 1600
+  }
+}

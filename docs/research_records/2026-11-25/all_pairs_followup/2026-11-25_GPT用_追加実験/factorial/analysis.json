@@ -1,0 +1,1257 @@
+{
+  "overall": {
+    "conditions": {
+      "entropy4": {
+        "gap": 9.561483089059669,
+        "elapsed_seconds": 4.594033095,
+        "evaluations": 100001.0,
+        "ga_evaluations": 64401.0,
+        "sa_evaluations": 35600.0,
+        "sa_calls": 178.0,
+        "generations": 1787.0,
+        "mean_h": 0.04363493331625367
+      },
+      "random4": {
+        "gap": 10.269978727474495,
+        "elapsed_seconds": 4.0966677575,
+        "evaluations": 100001.0,
+        "ga_evaluations": 64401.0,
+        "sa_evaluations": 35600.0,
+        "sa_calls": 178.0,
+        "generations": 1787.0,
+        "mean_h": 0.027051311231684628
+      },
+      "ga_entropy4": {
+        "gap": 10.12062585267299,
+        "elapsed_seconds": 6.3220988275000005,
+        "evaluations": 100001.0,
+        "ga_evaluations": 100001.0,
+        "sa_evaluations": 0.0,
+        "sa_calls": 0.0,
+        "generations": 2776.0,
+        "mean_h": 0.04360835981245229
+      },
+      "ga_random4": {
+        "gap": 12.117598591626066,
+        "elapsed_seconds": 5.359329964166666,
+        "evaluations": 100001.0,
+        "ga_evaluations": 100001.0,
+        "sa_evaluations": 0.0,
+        "sa_calls": 0.0,
+        "generations": 2776.0,
+        "mean_h": 0.026513835795670414
+      }
+    },
+    "contrasts": {
+      "h_with_sa": {
+        "diff": -0.7084956384148261,
+        "ci95": [
+          -1.1235862086528168,
+          -0.2928069948793681
+        ],
+        "lower_equal_higher_pairs": [
+          71,
+          2,
+          47
+        ],
+        "lower_equal_higher_problems": [
+          7,
+          0,
+          1
+        ]
+      },
+      "h_without_sa": {
+        "diff": -1.9969727389530771,
+        "ci95": [
+          -2.467347521104111,
+          -1.5253280273426661
+        ],
+        "lower_equal_higher_pairs": [
+          91,
+          1,
+          28
+        ],
+        "lower_equal_higher_problems": [
+          8,
+          0,
+          0
+        ]
+      },
+      "sa_with_h": {
+        "diff": -0.5591427636133195,
+        "ci95": [
+          -0.9264445560665389,
+          -0.17708547094418703
+        ],
+        "lower_equal_higher_pairs": [
+          74,
+          3,
+          43
+        ],
+        "lower_equal_higher_problems": [
+          6,
+          0,
+          2
+        ]
+      },
+      "sa_with_random": {
+        "diff": -1.847619864151571,
+        "ci95": [
+          -2.2785622282499487,
+          -1.4264652453508428
+        ],
+        "lower_equal_higher_pairs": [
+          93,
+          2,
+          25
+        ],
+        "lower_equal_higher_problems": [
+          8,
+          0,
+          0
+        ]
+      },
+      "interaction": {
+        "diff": 1.2884771005382514,
+        "ci95": [
+          0.7013524269980423,
+          1.8797732906390057
+        ],
+        "lower_equal_higher_pairs": [
+          45,
+          1,
+          74
+        ],
+        "lower_equal_higher_problems": [
+          0,
+          0,
+          8
+        ]
+      }
+    }
+  },
+  "by_problem": {
+    "ta10js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 7.445608380338437,
+          "elapsed_seconds": 3.383071693333333,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.04998088012202105
+        },
+        "random4": {
+          "gap": 8.009669621273167,
+          "elapsed_seconds": 2.9257690199999993,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.03090605847660608
+        },
+        "ga_entropy4": {
+          "gap": 7.547676604888529,
+          "elapsed_seconds": 4.473901639999999,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.04919876667634816
+        },
+        "ga_random4": {
+          "gap": 10.233682514101531,
+          "elapsed_seconds": 4.204731733333334,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.029656067103020586
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -0.56406124093473,
+          "ci95": [
+            -1.692318023099651,
+            0.569433252753156
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h_without_sa": {
+          "diff": -2.6860059092130006,
+          "ci95": [
+            -3.395245769540693,
+            -1.9715283373623422
+          ],
+          "lower_equal_higher_pairs": [
+            15,
+            0,
+            0
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": -0.10206822455009404,
+          "ci95": [
+            -0.7144775718506581,
+            0.47273704002148803
+          ],
+          "lower_equal_higher_pairs": [
+            8,
+            0,
+            7
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_random": {
+          "diff": -2.224012892828364,
+          "ci95": [
+            -3.4058554928820834,
+            -0.9884501745903844
+          ],
+          "lower_equal_higher_pairs": [
+            12,
+            0,
+            3
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 2.12194466827827,
+          "ci95": [
+            0.8487778673113083,
+            3.389873757722256
+          ],
+          "lower_equal_higher_pairs": [
+            4,
+            1,
+            10
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "la23": {
+      "conditions": {
+        "entropy4": {
+          "gap": 1.03359173126615,
+          "elapsed_seconds": 2.0385427066666666,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.04929094206014373
+        },
+        "random4": {
+          "gap": 0.6201550387596899,
+          "elapsed_seconds": 2.02968358,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.028002702741438124
+        },
+        "ga_entropy4": {
+          "gap": 1.8087855297157627,
+          "elapsed_seconds": 3.1001881266666667,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.050739123536237773
+        },
+        "ga_random4": {
+          "gap": 2.6033591731266146,
+          "elapsed_seconds": 2.4235052,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.028570478085486524
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": 0.41343669250646,
+          "ci95": [
+            -0.355297157622739,
+            1.2080103359173124
+          ],
+          "lower_equal_higher_pairs": [
+            5,
+            2,
+            8
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        },
+        "h_without_sa": {
+          "diff": -0.7945736434108527,
+          "ci95": [
+            -1.847545219638243,
+            0.2583979328165375
+          ],
+          "lower_equal_higher_pairs": [
+            8,
+            1,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": -0.7751937984496123,
+          "ci95": [
+            -1.5180878552971577,
+            -0.06459948320413442
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            3,
+            3
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_random": {
+          "diff": -1.983204134366925,
+          "ci95": [
+            -2.7648578811369506,
+            -1.1498708010335918
+          ],
+          "lower_equal_higher_pairs": [
+            12,
+            1,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 1.2080103359173127,
+          "ci95": [
+            0.0839793281653747,
+            2.3514211886304905
+          ],
+          "lower_equal_higher_pairs": [
+            6,
+            0,
+            9
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "la29": {
+      "conditions": {
+        "entropy4": {
+          "gap": 9.872685185185185,
+          "elapsed_seconds": 3.3393484666666664,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.0580802299517912
+        },
+        "random4": {
+          "gap": 10.416666666666664,
+          "elapsed_seconds": 2.7770258200000004,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.03250215764597175
+        },
+        "ga_entropy4": {
+          "gap": 10.277777777777779,
+          "elapsed_seconds": 4.489830080000001,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.06035399166247979
+        },
+        "ga_random4": {
+          "gap": 11.956018518518517,
+          "elapsed_seconds": 3.8747036533333334,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.0326322813600402
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -0.5439814814814815,
+          "ci95": [
+            -1.7476851851851853,
+            0.625
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h_without_sa": {
+          "diff": -1.6782407407407407,
+          "ci95": [
+            -3.2349537037037033,
+            4.459395815576097e-17
+          ],
+          "lower_equal_higher_pairs": [
+            11,
+            0,
+            4
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": -0.40509259259259267,
+          "ci95": [
+            -1.533564814814815,
+            0.7349537037037038
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_random": {
+          "diff": -1.5393518518518516,
+          "ci95": [
+            -2.7314814814814814,
+            -0.20818865740742004
+          ],
+          "lower_equal_higher_pairs": [
+            11,
+            0,
+            4
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 1.134259259259259,
+          "ci95": [
+            -0.9665798611111112,
+            3.096064814814815
+          ],
+          "lower_equal_higher_pairs": [
+            4,
+            0,
+            11
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "dmu08": {
+      "conditions": {
+        "entropy4": {
+          "gap": 10.575073191133416,
+          "elapsed_seconds": 6.415912593333333,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.03542056103580796
+        },
+        "random4": {
+          "gap": 10.999581764951902,
+          "elapsed_seconds": 5.335680653333332,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.023709347729877886
+        },
+        "ga_entropy4": {
+          "gap": 10.426599749058969,
+          "elapsed_seconds": 8.428669946666666,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.03516636315718837
+        },
+        "ga_random4": {
+          "gap": 12.860727728983688,
+          "elapsed_seconds": 6.84753836,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.022707884578702486
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -0.424508573818486,
+          "ci95": [
+            -1.7774989544123798,
+            0.9117524048515264
+          ],
+          "lower_equal_higher_pairs": [
+            6,
+            0,
+            9
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h_without_sa": {
+          "diff": -2.434127979924718,
+          "ci95": [
+            -3.9230970305311588,
+            -1.110414052697616
+          ],
+          "lower_equal_higher_pairs": [
+            13,
+            0,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": 0.14847344207444577,
+          "ci95": [
+            -0.6545378502718529,
+            1.0225846925972395
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        },
+        "sa_with_random": {
+          "diff": -1.8611459640317856,
+          "ci95": [
+            -3.2099539941447093,
+            -0.6210790464240905
+          ],
+          "lower_equal_higher_pairs": [
+            13,
+            0,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 2.0096194061062316,
+          "ci95": [
+            0.3722291928063573,
+            3.5570890840652445
+          ],
+          "lower_equal_higher_pairs": [
+            3,
+            0,
+            12
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "ta20js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 11.829871414441149,
+          "elapsed_seconds": 5.272878980000001,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.041942988845413066
+        },
+        "random4": {
+          "gap": 13.120672601384767,
+          "elapsed_seconds": 4.268382553333334,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.02758413795942278
+        },
+        "ga_entropy4": {
+          "gap": 12.42828882294758,
+          "elapsed_seconds": 6.698912773333334,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.04005140538028911
+        },
+        "ga_random4": {
+          "gap": 14.520276953511372,
+          "elapsed_seconds": 5.7684719,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.025759195983459625
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -1.2908011869436202,
+          "ci95": [
+            -2.6112759643916914,
+            -0.15331355093966373
+          ],
+          "lower_equal_higher_pairs": [
+            13,
+            0,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h_without_sa": {
+          "diff": -2.091988130563798,
+          "ci95": [
+            -3.6993076162215623,
+            -0.46488625123639965
+          ],
+          "lower_equal_higher_pairs": [
+            10,
+            0,
+            5
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": -0.5984174085064293,
+          "ci95": [
+            -1.8348170128585555,
+            0.7764589515331354
+          ],
+          "lower_equal_higher_pairs": [
+            10,
+            0,
+            5
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_random": {
+          "diff": -1.3996043521266075,
+          "ci95": [
+            -2.626112759643917,
+            -0.23244312561819977
+          ],
+          "lower_equal_higher_pairs": [
+            11,
+            0,
+            4
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 0.8011869436201778,
+          "ci95": [
+            -1.0138476755687438,
+            2.6805143422354107
+          ],
+          "lower_equal_higher_pairs": [
+            8,
+            0,
+            7
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "ta18js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 11.642788920725884,
+          "elapsed_seconds": 4.379823766666666,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.04375200283814525
+        },
+        "random4": {
+          "gap": 12.779369627507164,
+          "elapsed_seconds": 4.173351686666667,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.02655376593832836
+        },
+        "ga_entropy4": {
+          "gap": 12.9512893982808,
+          "elapsed_seconds": 6.209949826666667,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.042593243708697756
+        },
+        "ga_random4": {
+          "gap": 15.659025787965618,
+          "elapsed_seconds": 5.101522013333334,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.02618906496136165
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -1.1365807067812799,
+          "ci95": [
+            -2.5978987583572106,
+            0.26265520534861514
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h_without_sa": {
+          "diff": -2.7077363896848134,
+          "ci95": [
+            -3.844317096466094,
+            -1.528175740210124
+          ],
+          "lower_equal_higher_pairs": [
+            13,
+            0,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": -1.3085004775549187,
+          "ci95": [
+            -2.631327602674307,
+            -0.02865329512893977
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_random": {
+          "diff": -2.8796561604584534,
+          "ci95": [
+            -3.9016236867239735,
+            -1.8624641833810889
+          ],
+          "lower_equal_higher_pairs": [
+            13,
+            1,
+            1
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 1.571155682903534,
+          "ci95": [
+            -0.20546800382043923,
+            3.26647564469914
+          ],
+          "lower_equal_higher_pairs": [
+            5,
+            0,
+            10
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "yn3": {
+      "conditions": {
+        "entropy4": {
+          "gap": 11.26307922272048,
+          "elapsed_seconds": 5.697905,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.03347315327789783
+        },
+        "random4": {
+          "gap": 12.272047832585947,
+          "elapsed_seconds": 5.570935206666666,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.021878826362600898
+        },
+        "ga_entropy4": {
+          "gap": 12.974588938714499,
+          "elapsed_seconds": 8.45485932,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.03574633346576102
+        },
+        "ga_random4": {
+          "gap": 13.99103139013453,
+          "elapsed_seconds": 7.32267268,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.02245489219570986
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -1.0089686098654709,
+          "ci95": [
+            -1.8983557548579972,
+            -0.02989536621823614
+          ],
+          "lower_equal_higher_pairs": [
+            11,
+            0,
+            4
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h_without_sa": {
+          "diff": -1.01644245142003,
+          "ci95": [
+            -2.5112107623318383,
+            0.5007473841554559
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": -1.7115097159940211,
+          "ci95": [
+            -2.900037369207773,
+            -0.44095665171898357
+          ],
+          "lower_equal_higher_pairs": [
+            12,
+            0,
+            3
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_random": {
+          "diff": -1.7189835575485801,
+          "ci95": [
+            -2.862481315396114,
+            -0.47832585949177875
+          ],
+          "lower_equal_higher_pairs": [
+            11,
+            0,
+            4
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 0.007473841554559058,
+          "ci95": [
+            -1.860986547085202,
+            1.868460388639761
+          ],
+          "lower_equal_higher_pairs": [
+            8,
+            0,
+            7
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "ta22js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 12.829166666666667,
+          "elapsed_seconds": 6.224781553333333,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.0371387083988093
+        },
+        "random4": {
+          "gap": 13.941666666666666,
+          "elapsed_seconds": 5.692513539999999,
+          "evaluations": 100001.0,
+          "ga_evaluations": 64401.0,
+          "sa_evaluations": 35600.0,
+          "sa_calls": 178.0,
+          "generations": 1787.0,
+          "mean_h": 0.02527349299923111
+        },
+        "ga_entropy4": {
+          "gap": 12.55,
+          "elapsed_seconds": 8.720478906666667,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.035017650912616334
+        },
+        "ga_random4": {
+          "gap": 15.116666666666667,
+          "elapsed_seconds": 7.331494173333332,
+          "evaluations": 100001.0,
+          "ga_evaluations": 100001.0,
+          "sa_evaluations": 0.0,
+          "sa_calls": 0.0,
+          "generations": 2776.0,
+          "mean_h": 0.024140822097582393
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -1.1125,
+          "ci95": [
+            -2.3291666666666666,
+            0.041666666666666664
+          ],
+          "lower_equal_higher_pairs": [
+            9,
+            0,
+            6
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h_without_sa": {
+          "diff": -2.566666666666667,
+          "ci95": [
+            -3.8291666666666666,
+            -1.2541666666666667
+          ],
+          "lower_equal_higher_pairs": [
+            12,
+            0,
+            3
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "sa_with_h": {
+          "diff": 0.2791666666666667,
+          "ci95": [
+            -0.7,
+            1.325
+          ],
+          "lower_equal_higher_pairs": [
+            8,
+            0,
+            7
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        },
+        "sa_with_random": {
+          "diff": -1.175,
+          "ci95": [
+            -2.7333333333333334,
+            0.30416666666666664
+          ],
+          "lower_equal_higher_pairs": [
+            10,
+            0,
+            5
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        },
+        "interaction": {
+          "diff": 1.4541666666666666,
+          "ci95": [
+            -0.17916666666666667,
+            3.1083333333333334
+          ],
+          "lower_equal_higher_pairs": [
+            7,
+            0,
+            8
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "sources": {
+    "all_pairs_extension": {
+      "manifest_sha256": "11aaf3de49c93fa2976073127841b017871a8d85f66f4c54ef3d01148cca05f5",
+      "timing": {
+        "solver_search_successful": {
+          "measured_runs": 240,
+          "sum_seconds": 1042.8841023000002,
+          "mean_seconds": 4.34535042625
+        },
+        "solver_process_measured": {
+          "measured_runs": 240,
+          "sum_seconds": 1071.6200141008012,
+          "mean_seconds": 4.4650833920866715
+        },
+        "workers": 3,
+        "batch_started_at": "2026-11-24T20:04:52.805853+00:00",
+        "batch_finished_at": "2026-11-24T20:11:10.939895+00:00",
+        "batch_wall_seconds": 378.14131650002673
+      }
+    },
+    "ga_only_factorial": {
+      "manifest_sha256": "bcf93a28256b25fff24d0f6fe797813c8059f808576b1e4a02b9d23d9b3c548e",
+      "timing": {
+        "solver_search_successful": {
+          "measured_runs": 240,
+          "sum_seconds": 1401.771455000001,
+          "mean_seconds": 5.840714395833333
+        },
+        "solver_process_measured": {
+          "measured_runs": 240,
+          "sum_seconds": 1432.6704949997365,
+          "mean_seconds": 5.969460395832235
+        },
+        "workers": 4,
+        "batch_started_at": "2026-11-24T20:05:07.007537+00:00",
+        "batch_finished_at": "2026-11-24T20:11:24.405317+00:00",
+        "batch_wall_seconds": 377.3971528999973
+      }
+    }
+  },
+  "problems": [
+    "ta10js",
+    "la23",
+    "la29",
+    "dmu08",
+    "ta20js",
+    "ta18js",
+    "yn3",
+    "ta22js"
+  ],
+  "seeds": [
+    2026113000,
+    2026113001,
+    2026113002,
+    2026113003,
+    2026113004,
+    2026113005,
+    2026113006,
+    2026113007,
+    2026113008,
+    2026113009,
+    2026113010,
+    2026113011,
+    2026113012,
+    2026113013,
+    2026113014
+  ],
+  "trials": 480,
+  "blocks": 120,
+  "bootstrap": {
+    "resamples": 20000,
+    "seed": 112427,
+    "unit": "固定問題内の対応する全条件のseed"
+  }
+}

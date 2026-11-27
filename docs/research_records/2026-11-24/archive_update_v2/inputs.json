@@ -1,0 +1,59 @@
+{
+  "recorded_jst": "2026-11-24T15:37:38.632483+09:00",
+  "brief": "1124_CODEX_JSSP_ENTROPY_FOLLOWUP_20261124.md",
+  "source_sha256": "b412f0e1a077afeb29f7eb080ffa1d9417da4ee22ce24c5bc041c779a9ec0b7e",
+  "old_pilot_manifest_sha256": "b8460c982c72d2455f219ec8d25312cbd544a6fec776bb6b7cf9bbcaf90e48b5",
+  "old_binary_sha256": "aebd003ddf682bcd0ce1338b206dbe52a93d3191f1bbe4a2eb965294a1608f32",
+  "instances": [
+    {
+      "path": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\instances\\text\\Lawrence1984\\la37.txt",
+      "sha256": "ca0f6dd48433271de6e1e3f1123ecdeedd4f664cff4c414994a04a13c3fc9e00"
+    },
+    {
+      "path": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\instances\\text\\DemirkolMehtaUzsoy1998\\dmu03.txt",
+      "sha256": "c12f38870d502bb0b5cadc1fcd3939d8a2d377a3e6d53e66c0a64c888c40f083"
+    },
+    {
+      "path": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\instances\\text\\DemirkolMehtaUzsoy1998\\dmu13.txt",
+      "sha256": "0c2f610dd2dcf453efc430fe6ee470920e979da695ea09df955d8413b2fc12ef"
+    }
+  ],
+  "references": {
+    "la37": {
+      "value": 1397,
+      "kind": "optimal",
+      "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+      "lower_bound": 1397,
+      "upper_bound": 1397,
+      "dataset_status": "closed"
+    },
+    "dmu03": {
+      "value": 2731,
+      "kind": "optimal",
+      "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+      "lower_bound": 2731,
+      "upper_bound": 2731,
+      "dataset_status": "closed"
+    },
+    "dmu13": {
+      "value": 3681,
+      "kind": "optimal",
+      "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+      "lower_bound": 3681,
+      "upper_bound": 3681,
+      "dataset_status": "closed"
+    }
+  },
+  "reference_file": {
+    "path": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+    "sha256": "91317ab35c938007ee4dc73b85fe609a05146298272749d3191ab2e60f6d30c2"
+  },
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "diagnostic_manifest_config_sha256": "156d57255ce31ca0c4958a409fcb587d549eb48f6bb1128b5f4d11f0a8e8404d"
+}

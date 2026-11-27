@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from visualizer.report import render_html  # noqa: E402
+from visualizer.data import detail_methods, load_single  # noqa: E402
 from visualizer.visualizer import checked_output, generate, reference_conflicts  # noqa: E402
 
 
@@ -92,6 +93,42 @@ class VisualizerExportTests(unittest.TestCase):
             checked_output(ROOT / "results" / "visualized", [self.input])
         with self.assertRaisesRegex(ValueError, "別のディレクトリ"):
             checked_output(self.output, [self.output / "original.json"])
+
+    def test_single_stagnation_result_exports_all_details_without_extending_comparison(self):
+        self.record["method"] = self.record["config"]["method"] = "ga_stagnation_sa"
+        self.record["config"]["entropy_threshold"] = 0.35
+        self.record["budget"].update(ga_evaluations=3, sa_evaluations=1, sa_calls=1)
+        self.record["history"][-1].update(generation_complete=True, entropy_before_sa=0.3,
+                                           entropy_after_sa=0.25, sa_applied=True)
+        self.input.write_text(json.dumps(self.record), encoding="utf-8")
+        before = self.input.read_bytes()
+        loaded = load_single(self.input)
+        self.assertEqual(detail_methods(loaded), ("ga_stagnation_sa",))
+        # An experiment with comparative analysis must retain the historical trio.
+        self.assertEqual(detail_methods({**loaded, "analysis": {}}),
+                         ("ga", "ga_periodic_sa", "ga_entropy_sa"))
+        process = subprocess.run(
+            [sys.executable, str(ROOT / "visualizer" / "visualizer.py"),
+             "--input", str(self.input), "--output-dir", str(self.output)],
+            cwd=self.input.parent, capture_output=True, text=True, encoding="utf-8", errors="replace",
+            timeout=90,
+        )
+        self.assertEqual(process.returncode, 0, process.stdout + process.stderr)
+        report = json.loads((self.output / "report.json").read_text(encoding="utf-8"))
+        assets = {asset["kind"]: asset for asset in report["assets"]}
+        self.assertEqual(set(assets), {"convergence", "entropy", "schedule"})
+        self.assertEqual(len(report["assets"]), 3)
+        self.assertEqual(assets["schedule"]["method"], "ga_stagnation_sa")
+        self.assertEqual(assets["entropy"]["representatives"][0]["method"], "ga_stagnation_sa")
+        self.assertEqual(assets["entropy"]["representatives"][0]["observed_sa_markers"], 1)
+        self.assertIn("発動条件に使いません", assets["entropy"]["caption"])
+        self.assertIsNone(report["experiments"][0]["analysis"])
+        self.assertIsNone(report["experiments"][0]["benchmark"])
+        for asset in assets.values():
+            self.assertIn("Stagnation SA", (self.output / asset["svg"]).read_text(encoding="utf-8"))
+            self.assertEqual((self.output / asset["png"]).read_bytes()[:8], b"\x89PNG\r\n\x1a\n")
+        self.assertNotIn("Entropy threshold", (self.output / assets["entropy"]["svg"]).read_text(encoding="utf-8"))
+        self.assertEqual(self.input.read_bytes(), before)
 
     def test_invalid_result_leaves_previous_report_unchanged(self):
         previous = self.output / "index.html"

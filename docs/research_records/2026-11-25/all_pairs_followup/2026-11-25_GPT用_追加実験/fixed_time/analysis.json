@@ -1,0 +1,418 @@
+{
+  "overall": {
+    "conditions": {
+      "entropy4": {
+        "gap": 9.071406891373602,
+        "elapsed_seconds": 3.000135465,
+        "evaluations": 155421.525,
+        "ga_evaluations": 99981.15,
+        "sa_evaluations": 55440.375,
+        "sa_calls": 277.275,
+        "generations": 2775.75
+      },
+      "random4": {
+        "gap": 10.05962059987731,
+        "elapsed_seconds": 3.00014464,
+        "evaluations": 160404.275,
+        "ga_evaluations": 103202.725,
+        "sa_evaluations": 57201.55,
+        "sa_calls": 286.075,
+        "generations": 2865.3
+      }
+    },
+    "contrasts": {
+      "h_with_sa": {
+        "diff": -0.9882137085037073,
+        "ci95": [
+          -1.6154821026737247,
+          -0.3703799094628613
+        ],
+        "lower_equal_higher_pairs": [
+          27,
+          2,
+          11
+        ],
+        "lower_equal_higher_problems": [
+          7,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "by_problem": {
+    "ta10js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 7.864625302175665,
+          "elapsed_seconds": 3.00003126,
+          "evaluations": 192907.0,
+          "ga_evaluations": 124078.4,
+          "sa_evaluations": 68828.6,
+          "sa_calls": 344.2,
+          "generations": 3445.0
+        },
+        "random4": {
+          "gap": 7.977437550362611,
+          "elapsed_seconds": 3.00004444,
+          "evaluations": 202899.4,
+          "ga_evaluations": 130513.4,
+          "sa_evaluations": 72386.0,
+          "sa_calls": 362.0,
+          "generations": 3623.8
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -0.11281224818694606,
+          "ci95": [
+            -1.7727639000805802,
+            1.9661563255439163
+          ],
+          "lower_equal_higher_pairs": [
+            3,
+            0,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "la23": {
+      "conditions": {
+        "entropy4": {
+          "gap": 0.058139534883720936,
+          "elapsed_seconds": 3.0000427800000002,
+          "evaluations": 294499.6,
+          "ga_evaluations": 189419.6,
+          "sa_evaluations": 105080.0,
+          "sa_calls": 525.4,
+          "generations": 5260.4
+        },
+        "random4": {
+          "gap": 0.6007751937984496,
+          "elapsed_seconds": 3.00012514,
+          "evaluations": 264810.2,
+          "ga_evaluations": 170330.2,
+          "sa_evaluations": 94480.0,
+          "sa_calls": 472.4,
+          "generations": 4730.2
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -0.5426356589147286,
+          "ci95": [
+            -0.7170542635658915,
+            -0.2713178294573643
+          ],
+          "lower_equal_higher_pairs": [
+            4,
+            1,
+            0
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "la29": {
+      "conditions": {
+        "entropy4": {
+          "gap": 8.90625,
+          "elapsed_seconds": 3.00006724,
+          "evaluations": 196068.4,
+          "ga_evaluations": 126108.4,
+          "sa_evaluations": 69960.0,
+          "sa_calls": 349.8,
+          "generations": 3501.8
+        },
+        "random4": {
+          "gap": 11.440972222222223,
+          "elapsed_seconds": 3.0001145399999998,
+          "evaluations": 197763.2,
+          "ga_evaluations": 127203.2,
+          "sa_evaluations": 70560.0,
+          "sa_calls": 352.8,
+          "generations": 3532.0
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -2.5347222222222223,
+          "ci95": [
+            -3.663194444444444,
+            -1.1284722222222223
+          ],
+          "lower_equal_higher_pairs": [
+            4,
+            1,
+            0
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "dmu08": {
+      "conditions": {
+        "entropy4": {
+          "gap": 10.244667503136764,
+          "elapsed_seconds": 3.0001347800000002,
+          "evaluations": 105266.6,
+          "ga_evaluations": 67756.4,
+          "sa_evaluations": 37510.2,
+          "sa_calls": 187.6,
+          "generations": 1880.4
+        },
+        "random4": {
+          "gap": 10.89711417816813,
+          "elapsed_seconds": 3.0001871400000004,
+          "evaluations": 115714.0,
+          "ga_evaluations": 74495.4,
+          "sa_evaluations": 41218.6,
+          "sa_calls": 206.4,
+          "generations": 2067.8
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -0.6524466750313676,
+          "ci95": [
+            -2.277289836888331,
+            1.3425345043914683
+          ],
+          "lower_equal_higher_pairs": [
+            3,
+            0,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "ta20js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 11.409495548961425,
+          "elapsed_seconds": 3.00000456,
+          "evaluations": 116075.0,
+          "ga_evaluations": 74667.4,
+          "sa_evaluations": 41407.6,
+          "sa_calls": 207.2,
+          "generations": 2072.2
+        },
+        "random4": {
+          "gap": 14.094955489614241,
+          "elapsed_seconds": 3.0001929,
+          "evaluations": 124788.4,
+          "ga_evaluations": 80300.6,
+          "sa_evaluations": 44487.8,
+          "sa_calls": 222.6,
+          "generations": 2229.0
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -2.6854599406528186,
+          "ci95": [
+            -5.919881305637982,
+            0.07418397626112758
+          ],
+          "lower_equal_higher_pairs": [
+            4,
+            0,
+            1
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "ta18js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 11.93409742120344,
+          "elapsed_seconds": 3.0000726999999996,
+          "evaluations": 130493.2,
+          "ga_evaluations": 83958.6,
+          "sa_evaluations": 46534.6,
+          "sa_calls": 232.8,
+          "generations": 2330.6
+        },
+        "random4": {
+          "gap": 12.421203438395414,
+          "elapsed_seconds": 3.00005128,
+          "evaluations": 151891.4,
+          "ga_evaluations": 97731.4,
+          "sa_evaluations": 54160.0,
+          "sa_calls": 270.8,
+          "generations": 2713.2
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -0.4871060171919771,
+          "ci95": [
+            -2.3782234957020054,
+            1.4040114613180517
+          ],
+          "lower_equal_higher_pairs": [
+            3,
+            0,
+            2
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "yn3": {
+      "conditions": {
+        "entropy4": {
+          "gap": 10.291479820627805,
+          "elapsed_seconds": 3.00053784,
+          "evaluations": 102550.0,
+          "ga_evaluations": 65967.6,
+          "sa_evaluations": 36582.4,
+          "sa_calls": 183.0,
+          "generations": 1831.0
+        },
+        "random4": {
+          "gap": 11.5695067264574,
+          "elapsed_seconds": 3.0002034199999996,
+          "evaluations": 122513.2,
+          "ga_evaluations": 78833.2,
+          "sa_evaluations": 43680.0,
+          "sa_calls": 218.4,
+          "generations": 2188.4
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": -1.2780269058295965,
+          "ci95": [
+            -2.9147982062780273,
+            0.0672645739910314
+          ],
+          "lower_equal_higher_pairs": [
+            4,
+            0,
+            1
+          ],
+          "lower_equal_higher_problems": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "ta22js": {
+      "conditions": {
+        "entropy4": {
+          "gap": 11.8625,
+          "elapsed_seconds": 3.00019256,
+          "evaluations": 105512.4,
+          "ga_evaluations": 67892.8,
+          "sa_evaluations": 37619.6,
+          "sa_calls": 188.2,
+          "generations": 1884.6
+        },
+        "random4": {
+          "gap": 11.475,
+          "elapsed_seconds": 3.0002382599999997,
+          "evaluations": 102854.4,
+          "ga_evaluations": 66214.4,
+          "sa_evaluations": 36640.0,
+          "sa_calls": 183.2,
+          "generations": 1838.0
+        }
+      },
+      "contrasts": {
+        "h_with_sa": {
+          "diff": 0.3875,
+          "ci95": [
+            -1.0625,
+            1.8375
+          ],
+          "lower_equal_higher_pairs": [
+            2,
+            0,
+            3
+          ],
+          "lower_equal_higher_problems": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "sources": {
+    "equal_time_8": {
+      "manifest_sha256": "f5301effbc5e6348ad28bc202971fad2cfd4d4d5998e938efb6ee3aa4ca492d4",
+      "timing": {
+        "solver_search_successful": {
+          "measured_runs": 80,
+          "sum_seconds": 240.01120419999987,
+          "mean_seconds": 3.0001400525
+        },
+        "solver_process_measured": {
+          "measured_runs": 80,
+          "sum_seconds": 243.70291530177929,
+          "mean_seconds": 3.0462864412722412
+        },
+        "workers": 1,
+        "batch_started_at": "2026-11-24T20:11:45.070796+00:00",
+        "batch_finished_at": "2026-11-24T20:15:53.605654+00:00",
+        "batch_wall_seconds": 248.5438202000223
+      }
+    }
+  },
+  "problems": [
+    "ta10js",
+    "la23",
+    "la29",
+    "dmu08",
+    "ta20js",
+    "ta18js",
+    "yn3",
+    "ta22js"
+  ],
+  "seeds": [
+    2026113000,
+    2026113001,
+    2026113002,
+    2026113003,
+    2026113004
+  ],
+  "trials": 80,
+  "blocks": 40,
+  "bootstrap": {
+    "resamples": 20000,
+    "seed": 112427,
+    "unit": "固定問題内の対応する全条件のseed"
+  }
+}

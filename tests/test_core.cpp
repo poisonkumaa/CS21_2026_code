@@ -190,6 +190,9 @@ void test_entropy() {
     jssp::validate_instance(instance);
     const auto first = jssp::decode(instance, {0, 0, 1, 1});
     const auto second = jssp::decode(instance, {1, 1, 0, 0});
+    require(jssp::machine_order_bits(instance, first) == std::vector<unsigned char>({1, 1}) &&
+            jssp::machine_order_bits(instance, second) == std::vector<unsigned char>({0, 0}),
+            "エリート選択のビット列は機械上のジョブ対順序を表す必要があります。");
     require_near(jssp::normalized_entropy(instance, {first, second}), 1.0,
                  "前後関係の頻度が同じ場合、エントロピーは最大です。");
     const double expected = -0.25 * std::log2(0.25) - 0.75 * std::log2(0.75);

@@ -5,17 +5,21 @@ from __future__ import annotations
 import itertools
 import os
 import random
+import shutil
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from aggregate import aggregate_results, load_references
 from benchmark_catalog import load_catalog
 from cli_ja import JapaneseArgumentParser, format_error
-from common import (ROOT, environment_metadata, file_hash, is_finite_number, is_int, read_instance,
+from common import (POOL_METHODS, ROOT, environment_metadata, file_hash, is_finite_number, is_int, read_instance,
                     read_json, resolve_path, success_errors, utc_now, write_json)
+from research_records import JST, reserve_dated_directory
 
 
 def _text(value: str | bytes | None) -> str:
@@ -108,10 +112,81 @@ def difficulty_snapshot(experiment: dict[str, Any]) -> tuple[dict[str, Any] | No
     return catalog, path
 
 
-def run_experiment(experiment_path: Path, output_dir: Path,
-                   executable: Path | None = None) -> dict[str, Any]:
+def resume_manifest(source: Path, current: dict[str, Any]) -> str:
+    old = read_json(source / "manifest.json")
+    # Older manifests already have a unique config path but no display label.
+    if isinstance(old, dict):
+        for trial in old.get("trial_plan", []):
+            if isinstance(trial, dict) and isinstance(trial.get("config"), str):
+                trial.setdefault("variant", Path(trial["config"]).stem)
+    for key in ("schema_version", "experiment", "experiment_file", "executable", "instances",
+                "configs", "references_file", "references", "difficulty_catalog_file",
+                "workers", "trial_plan", "trial_order_seed"):
+        if old.get(key) != current[key]:
+            raise ValueError(f"再開元と今回の実験条件・入力ハッシュが一致しません：{key}")
+    artifacts = [current["experiment_file"], current["executable"], *current["instances"],
+                 *current["configs"], current["references_file"], current["difficulty_catalog_file"]]
+    if any(a is not None and not a.get("sha256") for a in artifacts):
+        raise ValueError("再開には実行ファイル・実験計画・問題・設定等のハッシュが必要です")
+    return file_hash(source / "manifest.json")
+
+
+def matches_requested_config(record: dict[str, Any], requested: dict[str, Any]) -> bool:
+    # Historical full logs omit the false default, including when explicitly requested.
+    effective = {"pool_compact_log": False, **record.get("config", {})}
+    return all(effective.get(key) == value for key, value in requested.items())
+
+
+def reuse_trial(source: Path, destination: Path, trial: dict[str, Any],
+                hashes: dict[Path, dict[str, Any]], manifest: dict[str, Any],
+                instance: dict[str, Any], config: dict[str, Any]) -> str | None:
+    """Copy only an intact, successful, independently validated trial; keep its origin untouched."""
+    rid = trial["run_id"]
+    record_path = source / (rid + ".json")
+    if not record_path.is_file():
+        return "検証済み試行の保存前"
+    raw_path = source / "raw" / (rid + ".json")
+    expected = {"instance_sha256": hashes[Path(trial["instance"])]["sha256"],
+                "config_sha256": hashes[Path(trial["config"])]["sha256"],
+                "experiment_sha256": manifest["experiment_file"]["sha256"],
+                "binary_sha256": manifest["executable"]["sha256"], "requested_seed": trial["seed"],
+                "requested_method": config["method"], "raw_result": "raw/" + rid + ".json",
+                "instance_path": trial["instance"], "config_path": trial["config"]}
+    try:
+        record = read_json(record_path)
+        if record.get("status") != "ok" or record.get("validation", {}).get("valid") is not True:
+            return "再開元で未成功"
+        meta = record["run_metadata"]
+        if record["run_id"] != rid or any(meta.get(k) != v for k, v in expected.items()):
+            return "再開元の試行ID・条件・入力ハッシュの不一致"
+        if meta.get("raw_sha256") and meta["raw_sha256"] != file_hash(raw_path):
+            return "再開元のソルバー出力ハッシュの不一致"
+        raw = read_json(raw_path)
+        if (not isinstance(raw, dict) or any(record.get(k) != v for k, v in raw.items())
+                or not matches_requested_config(raw, config)):
+            return "再開元の生データと検証済み試行・設定の不一致"
+        errors = success_errors(raw, instance, expected_seed=trial["seed"],
+                                expected_method=config["method"])
+        if errors:
+            return "再開元の独立検証失敗：" + "、".join(errors)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
+        return "再開元の記録を確認できません：" + format_error(error)
+    # Destination is newly and exclusively allocated; never modify the source archive.
+    for path in (raw_path, record_path):
+        target = destination / path.relative_to(source)
+        with path.open("rb") as original, target.open("xb") as copy:
+            shutil.copyfileobj(original, copy)
+    return None
+
+
+def run_experiment(experiment_path: Path, output_dir: Path | None = None,
+                   executable: Path | None = None, *, workers: int = 1,
+                   resume_dir: Path | None = None) -> dict[str, Any]:
+    batch_started = datetime.now(timezone.utc)
+    batch_timer = time.perf_counter()
+    if not is_int(workers, 1):
+        raise ValueError("並行して実行する試行数には1以上の整数を指定してください")
     experiment_path = resolve_path(experiment_path)
-    output_dir = resolve_path(output_dir)
     executable = resolve_path(executable or (ROOT / "build" /
                               ("jssp.exe" if os.name == "nt" else "jssp")))
     experiment = _manifest(experiment_path)
@@ -120,7 +195,17 @@ def run_experiment(experiment_path: Path, output_dir: Path,
     difficulty_catalog, difficulty_path = difficulty_snapshot(experiment)
     # Refuse any existing directory, including an empty directory, so a repeated
     # command can never replace old experimental records.
-    output_dir.mkdir(parents=True, exist_ok=False)
+    if output_dir is None:
+        name = experiment_path.stem
+        if experiment_path.is_relative_to(ROOT / "configs"):
+            parts = experiment_path.relative_to(ROOT / "configs").with_suffix("").parts
+            name = "-".join(parts[:-1] if len(parts) > 1 and parts[-1] == "experiment" else parts)
+        output_dir = reserve_dated_directory(ROOT / "results/research_records", name, when=batch_started)
+    else:
+        output_dir = resolve_path(output_dir)
+        output_dir.mkdir(parents=True, exist_ok=False)
+    resume_dir = resolve_path(resume_dir) if resume_dir is not None else None
+    print(f"実験の保存先: {output_dir}", flush=True)
     raw_dir = output_dir / "raw"
     raw_dir.mkdir()
     environment = environment_metadata()
@@ -167,11 +252,12 @@ def run_experiment(experiment_path: Path, output_dir: Path,
         random.Random(trial_order_seed).shuffle(trials)
     trial_plan = [
         {"run_id": f"run_{index:06d}", "instance": str(instance_path),
-         "config": str(config_path), "seed": seed}
+         "config": str(config_path), "variant": config_path.stem, "seed": seed}
         for index, (instance_path, config_path, seed) in enumerate(trials, start=1)
     ]
     manifest = {
         "schema_version": 1, "created_at": utc_now(),
+        "created_at_jst": batch_started.astimezone(JST).isoformat(),
         "experiment": experiment, "experiment_file": _file_info(experiment_path),
         "executable": executable_info,
         "instances": [artifacts[path] for path in instances],
@@ -182,11 +268,16 @@ def run_experiment(experiment_path: Path, output_dir: Path,
         "difficulty_catalog_file": _file_info(difficulty_path) if difficulty_path else None,
         "difficulty_catalog": difficulty_catalog,
         "run_count": len(trials),
+        "workers": workers,
         "trial_order_seed": trial_order_seed,
         "trial_plan": trial_plan,
     }
+    if resume_dir is not None:
+        manifest["resume_source"] = {"directory": str(resume_dir),
+                                     "manifest_sha256": resume_manifest(resume_dir, manifest)}
     write_json(output_dir / "manifest.json", manifest)
-    for index, (instance_path, config_path, seed) in enumerate(trials, start=1):
+    def run_trial(item: tuple[int, tuple[Path, Path, int]]) -> str:
+        index, (instance_path, config_path, seed) = item
         run_id = f"run_{index:06d}"
         raw_output = raw_dir / f"{run_id}.json"
         output = output_dir / f"{run_id}.json"
@@ -199,6 +290,7 @@ def run_experiment(experiment_path: Path, output_dir: Path,
                    "--output", str(raw_output)]
         started = utc_now()
         timer = time.perf_counter()
+        solver_process_elapsed: float | None = None
         returncode: int | None = None
         stdout, stderr = "", ""
         error_kind: str | None = None
@@ -207,8 +299,10 @@ def run_experiment(experiment_path: Path, output_dir: Path,
             error_kind = "invalid_input"
             error_messages = [message for message in (input_error, config_error) if message]
         else:
+            process_started = time.perf_counter()
             try:
                 completed = run_solver(command, float(experiment["timeout_seconds"]))
+                solver_process_elapsed = time.perf_counter() - process_started
                 returncode, stdout, stderr = completed.returncode, completed.stdout, completed.stderr
                 try:
                     payload = read_json(raw_output)
@@ -224,6 +318,9 @@ def run_experiment(experiment_path: Path, output_dir: Path,
                 elif error_kind is None and record.get("status") == "ok":
                     error_messages = success_errors(record, instance, expected_seed=seed,
                                                     expected_method=method)
+                    if method in POOL_METHODS or config.get("log_improvement_details"):
+                        if not matches_requested_config(record, config):
+                            error_messages.append("実際のソルバー設定が計画の設定と一致しません")
                     if error_messages:
                         error_kind = "validation_error"
                 elif error_kind is None and record.get("status") == "no_solution":
@@ -234,6 +331,7 @@ def run_experiment(experiment_path: Path, output_dir: Path,
                     error_kind = "solver_error"
                     error_messages = [f"ソルバーがエラーを返しました（status: {record.get('status', '未指定')}）"]
             except subprocess.TimeoutExpired as error:
+                solver_process_elapsed = time.perf_counter() - process_started
                 error_kind = "timeout"
                 error_messages = [f"制限時間の{experiment['timeout_seconds']}秒以内に処理が終了しませんでした"]
                 stdout, stderr = _text(error.stdout), _text(error.stderr)
@@ -250,47 +348,90 @@ def run_experiment(experiment_path: Path, output_dir: Path,
         elif record.get("status") == "ok":
             record["validation"] = {"valid": True, "independent_schedule_check": True,
                                     "errors": []}
+            if method in POOL_METHODS or config.get("log_improvement_details"):
+                record["validation"]["independent_chromosome_decode"] = True
         record["run_id"] = run_id
         record["run_metadata"] = {
             "instance_name": instance_path.stem,
             "instance_path": str(instance_path),
             "instance_sha256": artifacts[instance_path]["sha256"],
             "requested_method": method,
+            "variant": config_path.stem,
             "config_path": str(config_path),
             "config_sha256": artifacts[config_path]["sha256"],
             "requested_seed": seed,
             "binary_sha256": executable_info["sha256"],
             "experiment_sha256": manifest["experiment_file"]["sha256"],
             "raw_result": raw_output.relative_to(output_dir).as_posix(),
+            "raw_sha256": file_hash(raw_output) if raw_output.is_file() else None,
             "environment_file": "environment.json",
         }
         record["execution"] = {
             "started_at": started, "finished_at": utc_now(),
             "process_elapsed_seconds": elapsed,
+            "solver_process_elapsed_seconds": solver_process_elapsed,
             "command": command, "working_directory": str(ROOT),
             "returncode": returncode, "stdout": _text(stdout), "stderr": _text(stderr),
             "timeout_seconds": experiment["timeout_seconds"],
         }
         write_json(output, record)
-        print(f"[{index}/{len(trials)}] {instance_path.stem} / {method} / "
-              f"seed={seed}: {record['status']}", flush=True)
+        return f"[{index}/{len(trials)}] {instance_path.stem} / {config_path.stem} / seed={seed}: {record['status']}"
+
+    indexed_trials = []
+    reused = []
+    pending_reasons = {}
+    for index, trial in enumerate(trials, start=1):
+        if resume_dir is not None:
+            ip, cp, _ = trial
+            reason = reuse_trial(resume_dir, output_dir, trial_plan[index - 1], artifacts, manifest,
+                                 input_cache[ip][0], config_cache[cp][0])
+            rid = trial_plan[index - 1]["run_id"]
+            if reason is None:
+                reused.append(rid)
+                continue
+            pending_reasons[rid] = reason
+        indexed_trials.append((index, trial))
+    if resume_dir is not None:
+        write_json(output_dir / "resume.json", {"source": manifest["resume_source"],
+                   "checked_reused_runs": reused, "new_or_repeated": pending_reasons})
+        print(f"元試行を照合して{len(reused)}件を再利用、残り{len(indexed_trials)}件を実行します。", flush=True)
+    if workers == 1:
+        for trial in indexed_trials:
+            print(run_trial(trial), flush=True)
+    else:
+        with ThreadPoolExecutor(max_workers=workers) as executor:
+            for message in executor.map(run_trial, indexed_trials):
+                print(message, flush=True)
     summary = aggregate_results(output_dir, references)
+    summary["timing"].update({
+        "workers": workers,
+        "batch_started_at": batch_started.isoformat(),
+        "batch_finished_at": utc_now(),
+        "batch_wall_seconds": time.perf_counter() - batch_timer,
+    })
+    if resume_dir is not None:
+        summary["timing"].update({"reused_runs": len(reused), "executed_runs": len(indexed_trials),
+                                  "batch_wall_scope": "この再開処理の入力照合・コピー・残り試行実行・集計"})
     write_json(output_dir / "summary.json", summary)
     print(f"集計結果: {output_dir / 'summary.json'} "
-          f"（成功{summary['successful_runs']}件 / 全{summary['total_runs']}件）", flush=True)
+          f"（成功{summary['successful_runs']}件 / 全{summary['total_runs']}件、"
+          f"実経過{summary['timing']['batch_wall_seconds']:.2f}秒、並列数{workers}）", flush=True)
     return summary
 
 
 def main() -> int:
     parser = JapaneseArgumentParser(description="問題・手法・seedの組み合わせごとに実験を実行し、結果とエラーをJSONに保存します。")
     parser.add_argument("--experiment", required=True, help="実験設定のJSONファイル")
-    parser.add_argument("--output-dir", required=True, help="新規作成する結果の保存先")
+    parser.add_argument("--output-dir", help="新規作成する結果の保存先。省略時はresults/research_records/日本時間の日付/実験名に保存し、同日の再実行には連番を付けます")
     parser.add_argument("--executable", help="ソルバーの実行ファイル")
+    parser.add_argument("--resume-dir", help="既存の実験から検証済み試行だけを引き継ぎ、新規フォルダで残りを再開します")
+    parser.add_argument("--workers", type=int, default=1, help="並行して実行する試行数（既定1）。時間比較には1を使用します")
     arguments = parser.parse_args()
     try:
         summary = run_experiment(resolve_path(arguments.experiment),
-                                 resolve_path(arguments.output_dir),
-                                 resolve_path(arguments.executable) if arguments.executable else None)
+                                 resolve_path(arguments.output_dir) if arguments.output_dir else None,
+                                 resolve_path(arguments.executable) if arguments.executable else None,
+                                 workers=arguments.workers, resume_dir=arguments.resume_dir)
         return 0 if summary["failed_runs"] == 0 else 1
     except (OSError, ValueError) as error:
         print(f"実験の実行に失敗しました：{format_error(error)}", file=sys.stderr)

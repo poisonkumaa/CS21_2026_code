@@ -23,7 +23,7 @@ void write_result(const std::string& path, const Json& value, bool overwrite);
 bool same_path(const std::string& first, const std::string& second);
 Instance load_instance(const std::string& path);
 SearchConfig load_config(const std::string& path);
-Json config_json(const SearchConfig& config);
+Json config_json(const SearchConfig& config, bool include_optional_defaults = false);
 Json result_json(const Instance& instance, const SearchConfig& config,
                  std::uint32_t seed, const SearchResult& result);
 } // namespace jssp

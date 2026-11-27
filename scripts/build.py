@@ -13,18 +13,18 @@ from cli_ja import JapaneseArgumentParser, format_error
 
 
 def build(mode: str = "release", compiler: str | None = None,
-          tests: bool = False) -> Path:
+          tests: bool = False, output_dir: Path | None = None) -> Path:
     requested = compiler or "g++"
     compiler_path = shutil.which(requested)
     if compiler_path is None:
         raise ValueError(f"C++コンパイラが見つかりません。--compilerまたはPATHを確認してください：{requested}")
     source_names = (["tests/test_core.cpp", "src/evaluation.cpp"] if tests else
-                    ["main.cpp", "src/evaluation.cpp", "src/search.cpp", "src/io.cpp"])
+                    ["main.cpp", "src/evaluation.cpp", "src/search.cpp", "src/elite_pool.cpp", "src/io.cpp"])
     sources = [ROOT / name for name in source_names]
     for path in [*sources, ROOT / "vendor/nlohmann/json.hpp"]:
         if not path.is_file():
             raise ValueError(f"必要なソースファイルが見つかりません：{path}")
-    build_dir = ROOT / "build"
+    build_dir = ROOT / (output_dir or "build")
     build_dir.mkdir(exist_ok=True)
     stem = "test_core" if tests else "jssp"
     if mode == "debug":
@@ -78,9 +78,10 @@ def main() -> int:
     parser.add_argument("--mode", choices=("debug", "release"), default="release")
     parser.add_argument("--compiler", help="コンパイラの実行ファイルのパスまたはコマンド（既定値: g++）")
     parser.add_argument("--tests", action="store_true", help="コア処理の単体テストをビルドします")
+    parser.add_argument("--output-dir", type=Path, help="別のディレクトリにビルドして既存の実行ファイルを保持します")
     arguments = parser.parse_args()
     try:
-        build(arguments.mode, arguments.compiler, arguments.tests)
+        build(arguments.mode, arguments.compiler, arguments.tests, arguments.output_dir)
         return 0
     except (OSError, ValueError, subprocess.SubprocessError) as error:
         print(f"ビルドに失敗しました：{format_error(error)}", file=sys.stderr)

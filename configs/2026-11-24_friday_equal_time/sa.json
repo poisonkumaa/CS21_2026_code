@@ -1,0 +1,11 @@
+{
+  "method": "sa",
+  "max_generations": 2147483647,
+  "max_evaluations": 0,
+  "time_limit_seconds": 3.0,
+  "stop_at_lower_bound": false,
+  "sa_initial_temperature": 10,
+  "sa_min_temperature": 0.01,
+  "log_interval": 10000,
+  "log_best_improvements": true
+}

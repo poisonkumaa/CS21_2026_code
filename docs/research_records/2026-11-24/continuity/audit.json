@@ -1,0 +1,47 @@
+{
+  "started_jst": "2026-11-24T14:55:35.372266+09:00",
+  "finished_jst": "2026-11-24T14:55:47.340290+09:00",
+  "wall_seconds": 11.968399100005627,
+  "solver_sha256": "aebd003ddf682bcd0ce1338b206dbe52a93d3191f1bbe4a2eb965294a1608f32",
+  "instance_sha256": "0cc5ca77665766f7829c20722a9439800ee2b34e8271ed9f0ca98c41b0c3ab3b",
+  "oracle_source_sha256": "2eaaa46ebfec994197035997ddedbf7b9babe541bf81fc272533aa5557376d26",
+  "audit_script_sha256": "5c170f33f4e7202a0768c3bdafb161c1339f9b136d6149656f65830b4b0c181f",
+  "compiler": "g++",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-I.",
+    "-Ivendor",
+    "-static"
+  ],
+  "seed": 3,
+  "checks": [
+    {
+      "variant": "elite_pool_sa_band_entropy",
+      "initial_fingerprint": "bb4bcac6c8053772",
+      "moves": 100,
+      "checked_chunks": 10,
+      "continued_boundaries": 6,
+      "worsening_moves": 6,
+      "continuations_with_worse_current": 2
+    },
+    {
+      "variant": "elite_pool_sa_band_random",
+      "initial_fingerprint": "bb4bcac6c8053772",
+      "moves": 100,
+      "checked_chunks": 10,
+      "continued_boundaries": 6,
+      "worsening_moves": 6,
+      "continuations_with_worse_current": 2
+    },
+    {
+      "variant": "elite_multistart_sa_band_entropy",
+      "initial_fingerprint": "bb4bcac6c8053772",
+      "moves": 496,
+      "checked_chunks": 50,
+      "continued_boundaries": 46,
+      "worsening_moves": 10,
+      "continuations_with_worse_current": 3
+    }
+  ]
+}

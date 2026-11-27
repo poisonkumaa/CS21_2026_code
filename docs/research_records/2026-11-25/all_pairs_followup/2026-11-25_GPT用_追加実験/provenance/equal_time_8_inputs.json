@@ -1,0 +1,722 @@
+{
+  "schema_version": 1,
+  "created_at_jst": "2026-11-25T05:11:45.070796+09:00",
+  "experiment": {
+    "instances": [
+      "benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt"
+    ],
+    "configs": [
+      "configs/2026-11-24_friday_equal_time/entropy4.json",
+      "configs/2026-11-24_friday_equal_time/random4.json"
+    ],
+    "seeds": [
+      2026113000,
+      2026113001,
+      2026113002,
+      2026113003,
+      2026113004
+    ],
+    "timeout_seconds": 60,
+    "references": "benchmarks-main/jobshop/solutions/bks.json",
+    "trial_order_seed": 2026112511,
+    "difficulty_catalog": "configs/benchmarks/catalog.json"
+  },
+  "experiment_file": {
+    "path": "原本ID：configs/2026-11-25_equal_time_8/experiment.json",
+    "sha256": "4c9e13fe342fed59227a7f78b6afd79e9f7d7a5d03c5b734116a536587a962ac"
+  },
+  "executable": {
+    "path": "原本ID：build/jssp.exe",
+    "sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6"
+  },
+  "instances": [
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "sha256": "f720a68f44474a77c6b71122bcd07fc2fc2a0bb4a87a74f5bf569b3a2e61cd96"
+    },
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "sha256": "a5016b62c4989b3bf061259890f3e0cef2a2cbc3859aa180669e22b33644d6bf"
+    },
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "sha256": "8dcf88e83aa0f77aafce6b79174853f6f103556f6f2c32bd4fdd31cc03d19576"
+    },
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "sha256": "d9566e463e062a4f9a6f2af5ed294686a2571e567eaad3b02fb0089f7f7b0a58"
+    },
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "sha256": "01623ea01ed502de1cecbfef4fc51af421aa5b3726f3847edeec9d91a7de4a2e"
+    },
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "sha256": "3eb4ca89eb680fa852a9d98d0ced10489d1a37685d504e588864e350758429a6"
+    },
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "sha256": "8189d5e61c3a4fb083ccfb615346bf59542df6e5c087abe005f09791e28e62b6"
+    },
+    {
+      "path": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "sha256": "6790f54095b75a11c412a9be3f2dc3c84ab47aee1c9c900be5200ed0575610c2"
+    }
+  ],
+  "configs": [
+    {
+      "path": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "sha256": "78864311d855ceb62a5287f47632d8fa9b979eca0d6589d2db9d842f63942101"
+    },
+    {
+      "path": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "sha256": "5048046c8435bcdd47eb7c10f88e9574a8ce97e24768928a306ba273bc182e5e"
+    }
+  ],
+  "references": {
+    "ta10js": {
+      "value": 1241,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 1241,
+      "upper_bound": 1241,
+      "dataset_status": "closed"
+    },
+    "la23": {
+      "value": 1032,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 1032,
+      "upper_bound": 1032,
+      "dataset_status": "closed"
+    },
+    "la29": {
+      "value": 1152,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 1152,
+      "upper_bound": 1152,
+      "dataset_status": "closed"
+    },
+    "dmu08": {
+      "value": 3188,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 3188,
+      "upper_bound": 3188,
+      "dataset_status": "closed"
+    },
+    "ta20js": {
+      "value": 1348,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 1348,
+      "upper_bound": 1348,
+      "dataset_status": "closed"
+    },
+    "ta18js": {
+      "value": 1396,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 1396,
+      "upper_bound": 1396,
+      "dataset_status": "closed"
+    },
+    "yn3": {
+      "value": 892,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 892,
+      "upper_bound": 892,
+      "dataset_status": "closed"
+    },
+    "ta22js": {
+      "value": 1600,
+      "kind": "optimal",
+      "source": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+      "lower_bound": 1600,
+      "upper_bound": 1600,
+      "dataset_status": "closed"
+    }
+  },
+  "references_file": {
+    "path": "原本ID：benchmarks-main/jobshop/solutions/bks.json",
+    "sha256": "91317ab35c938007ee4dc73b85fe609a05146298272749d3191ab2e60f6d30c2"
+  },
+  "difficulty_catalog_file": {
+    "path": "原本ID：configs/benchmarks/catalog.json",
+    "sha256": "d51feed582b8883368ae2fc9caf30819385f8b6eff02a70382520615246def57"
+  },
+  "workers": 1,
+  "trial_order_seed": 2026112511,
+  "run_count": 80,
+  "trial_plan": [
+    {
+      "run_id": "run_000001",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000002",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000003",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000004",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000005",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000006",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000007",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000008",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000009",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000010",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000011",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000012",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000013",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000014",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000015",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000016",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000017",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000018",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000019",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000020",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000021",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000022",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000023",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000024",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000025",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000026",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000027",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000028",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000029",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000030",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000031",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000032",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000033",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000034",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000035",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000036",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000037",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000038",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000039",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000040",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000041",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000042",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000043",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000044",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000045",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000046",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000047",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000048",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000049",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000050",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000051",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000052",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000053",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000054",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta10js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000055",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000056",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000057",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000058",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000059",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000060",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000061",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000062",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000063",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000064",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000065",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000066",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta20js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000067",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000068",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000069",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000070",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/YamadaNakano1992/yn3.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000071",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000072",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000073",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000074",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la29.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113002
+    },
+    {
+      "run_id": "run_000075",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta18js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/random4.json",
+      "variant": "random4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000076",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113003
+    },
+    {
+      "run_id": "run_000077",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113000
+    },
+    {
+      "run_id": "run_000078",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Taillard1993/ta22js.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    },
+    {
+      "run_id": "run_000079",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu08.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113004
+    },
+    {
+      "run_id": "run_000080",
+      "instance": "原本ID：benchmarks-main/jobshop/instances/text/Lawrence1984/la23.txt",
+      "config": "原本ID：configs/2026-11-24_friday_equal_time/entropy4.json",
+      "variant": "entropy4",
+      "seed": 2026113001
+    }
+  ]
+}

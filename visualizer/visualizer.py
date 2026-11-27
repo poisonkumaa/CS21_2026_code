@@ -3,10 +3,8 @@
 from __future__ import annotations
 
 import json
-import os
 from pathlib import Path
 import sys
-import tempfile
 from typing import Any
 import webbrowser
 
@@ -19,6 +17,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from common import file_hash, read_json, resolve_path, utc_now  # noqa: E402
 from cli_ja import JapaneseArgumentParser, format_error
 from benchmark_catalog import load_catalog
+from report_records import dated_report
 if __package__:
     from .benchmark import benchmark_comparison
     from .data import load_experiment, load_single
@@ -71,6 +70,10 @@ def checked_output(value: str | Path, inputs: list[Path]) -> Path:
         raise ValueError("visualizer/outputに別のディレクトリへのリンクは使用できません")
     if not output.is_relative_to(allowed):
         raise ValueError(f"出力先はvisualizer/outputまたはその配下を指定してください：{output}")
+    parts = output.relative_to(allowed).parts
+    if any(a.lower() == "records" and len(b) == 10 and b[4:5] == "-" and b[7:8] == "-"
+           and c.split("_", 1)[0].isdigit() for a, b, c in zip(parts, parts[1:], parts[2:])):
+        raise ValueError("日付付きの保存記録は出力先に指定できません。元のビューアのフォルダを指定してください。")
     for source in inputs:
         source = source.resolve()
         if source == output or source.is_relative_to(output) or (source.is_dir() and output.is_relative_to(source)):
@@ -159,12 +162,8 @@ def generate(inputs: list[Path], output: Path, *, instances: list[str] | None = 
         "experiments": [], "assets": [], "reference_conflicts": reference_conflicts(experiments),
         "difficulty_catalog_file": {"path": str(catalog_path), "sha256": file_hash(catalog_path)},
     }
-    output.mkdir(parents=True, exist_ok=True)
-    # Complete rendering before replacing an existing report. Never delete user files.
-    with tempfile.TemporaryDirectory(prefix=".render-", dir=output) as temporary:
-        staging = Path(temporary).resolve()
-        if not staging.is_relative_to(output) or staging == output:
-            raise ValueError("一時出力先が指定した出力ディレクトリの配下にありません")
+    with dated_report(output, "overview") as (staging, published):
+        report["record_directory"] = str(published)
         for experiment in experiments:
             available = sorted({run["record"]["instance"]["name"] for run in experiment["runs"]})
             selected = [name for name in available if not instances or name in instances]
@@ -194,23 +193,8 @@ def generate(inputs: list[Path], output: Path, *, instances: list[str] | None = 
             report["experiments"].append(public_experiment)
         (staging / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
         (staging / "index.html").write_text(render_html(report), encoding="utf-8")
-        sources = sorted(path for path in staging.rglob("*") if path.is_file())
-        # Check every destination before any file is replaced, including linked artifacts.
-        destinations = []
-        for source in sources:
-            target = output / source.relative_to(staging)
-            if not target.resolve().is_relative_to(output):
-                raise ValueError(f"出力先が指定したディレクトリの外部を参照しています：{target}")
-            if target.is_symlink() or (target.exists() and (not target.is_file() or target.stat().st_nlink > 1)):
-                raise ValueError(f"リンクまたは通常ファイル以外の出力先は上書きできません：{target}")
-            destinations.append((source, target))
-        # Publish HTML last so it only references completed assets.
-        destinations.sort(key=lambda pair: pair[1].name == "index.html")
-        for source, target in destinations:
-            target.parent.mkdir(parents=True, exist_ok=True)
-            os.replace(source, target)
     print(f"{len(report['assets'])}点の図を保存しました（PNG + SVG）。", flush=True)
-    print(f"レポート: {output / 'index.html'}", flush=True)
+    print(f"レポート: {published / 'index.html'}", flush=True)
     for experiment in report["experiments"]:
         if experiment["analysis"]:
             quality = experiment["analysis"]["quality"]
@@ -220,8 +204,127 @@ def generate(inputs: list[Path], output: Path, *, instances: list[str] | None = 
     return report
 
 
+def _sa_diagnostics(argv: list[str]) -> int:
+    if __package__:
+        from .sa_diagnostics import main as diagnostics_main
+    else:
+        from sa_diagnostics import main as diagnostics_main
+    return diagnostics_main(argv)
+
+
+def _is_sa_pair_archive(path: Path) -> bool:
+    if not path.is_dir():
+        return False
+    try:
+        summary = read_json(path / "summary.json")
+    except (OSError, ValueError):
+        return False
+    groups = summary.get("groups") if isinstance(summary, dict) else None
+    if not isinstance(groups, list) or not all(isinstance(group, dict) for group in groups):
+        return False
+    return {group.get("method") for group in groups if isinstance(group.get("method"), str)} == {
+        "ga_entropy_sa", "ga_stagnation_sa",
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
-    parser = JapaneseArgumentParser(description="保存済みのJSSP実験結果を可視化し、visualizer/outputに出力します。")
+    argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["overview"]:
+        if __package__:
+            from .research_overview import main as overview_main
+        else:
+            from research_overview import main as overview_main
+        return overview_main(argv[1:])
+    if argv[:1] == ["generations"]:
+        if __package__:
+            from .generation_report import main as generations_main
+        else:
+            from generation_report import main as generations_main
+        return generations_main(argv[1:])
+    if argv[:1] == ["all-pairs"]:
+        if __package__:
+            from .all_pairs_followup import main as followup_main
+        else:
+            from all_pairs_followup import main as followup_main
+        return followup_main(argv[1:])
+    if argv[:1] == ["friday"]:
+        if __package__:
+            from .friday_briefing import main as friday_main
+        else:
+            from friday_briefing import main as friday_main
+        return friday_main(argv[1:])
+    if argv[:1] == ["friday-matched-band"]:
+        if __package__:
+            from .friday_matched_band import main as matched_main
+        else:
+            from friday_matched_band import main as matched_main
+        return matched_main(argv[1:])
+    if argv[:1] == ["friday-long"]:
+        if __package__:
+            from .friday_generational_long import main as friday_long_main
+        else:
+            from friday_generational_long import main as friday_long_main
+        return friday_long_main(argv[1:])
+    if argv[:1] == ["entropy-schedule"]:
+        if __package__:
+            from .entropy_schedule import main as entropy_schedule_main
+        else:
+            from entropy_schedule import main as entropy_schedule_main
+        return entropy_schedule_main(argv[1:])
+    if argv[:1] == ["long-sa"]:
+        if __package__:
+            from .long_sa import main as long_sa_main
+        else:
+            from long_sa import main as long_sa_main
+        return long_sa_main(argv[1:])
+    if argv[:1] == ["archive-update-v2"]:
+        if __package__:
+            from .archive_update_v2 import main as archive_update_main
+        else:
+            from archive_update_v2 import main as archive_update_main
+        return archive_update_main(argv[1:])
+    if argv[:1] == ["sa-diagnostics"]:
+        return _sa_diagnostics(argv[1:])
+    if argv[:1] == ["sa-only"]:
+        if __package__:
+            from .sa_only_comparison import main as sa_only_main
+        else:
+            from sa_only_comparison import main as sa_only_main
+        return sa_only_main(argv[1:])
+    if argv[:1] == ["sa-cooling"]:
+        if __package__:
+            from .sa_cooling_comparison import main as cooling_main
+        else:
+            from sa_cooling_comparison import main as cooling_main
+        return cooling_main(argv[1:])
+    if argv[:1] == ["hybrid-budget"]:
+        if __package__:
+            from .hybrid_budget_comparison import main as hybrid_budget_main
+        else:
+            from hybrid_budget_comparison import main as hybrid_budget_main
+        return hybrid_budget_main(argv[1:])
+    if argv[:1] == ["plateau"]:
+        if __package__:
+            from .plateau_comparison import main as plateau_main
+        else:
+            from plateau_comparison import main as plateau_main
+        return plateau_main(argv[1:])
+    if argv[:1] == ["entropy-elite-sa"]:
+        if __package__:
+            from .entropy_elite_sa_report import main as elite_sa_main
+        else:
+            from entropy_elite_sa_report import main as elite_sa_main
+        return elite_sa_main(argv[1:])
+    if argv[:1] == ["entropy-selection"]:
+        if __package__:
+            from .entropy_selection_report import main as selection_main
+        else:
+            from entropy_selection_report import main as selection_main
+        return selection_main(argv[1:])
+    parser = JapaneseArgumentParser(
+        description="保存済みのJSSP実験結果を可視化し、visualizer/outputに出力します。",
+        epilog="H選抜の確率比較は entropy-schedule --help、長時間の単独SA比較は long-sa --help、帯更新の診断は archive-update-v2 --help、保存集団更新と継続SAは entropy-elite-sa --help、エントロピーと多様性の比較は entropy-selection --help、停滞・再改善は plateau --help、予算比較は hybrid-budget --help、冷却比較は sa-cooling --help、5方式比較は sa-only --help、発動条件比較は sa-diagnostics --help を参照してください。",
+    )
     parser.add_argument("--input", "--input-dir", nargs="+", metavar="PATH",
                         help="manifest.jsonを含む実験結果ディレクトリ、または個別のソルバー結果JSON")
     parser.add_argument("--output-dir", default="visualizer/output",
@@ -236,11 +339,17 @@ def main(argv: list[str] | None = None) -> int:
     arguments = parser.parse_args(argv)
     try:
         inputs = [resolve_path(value) for value in arguments.input] if arguments.input else default_inputs()
+        if arguments.input:
+            sa_archives = [_is_sa_pair_archive(path) for path in inputs]
+            if all(sa_archives):
+                return _sa_diagnostics(argv)
+            if any(sa_archives):
+                raise ValueError("SA発動条件の2手法比較と3手法比較は、それぞれの実験フォルダを指定して開いてください。")
         output = checked_output(arguments.output_dir, inputs)
-        generate(inputs, output, instances=arguments.instance, seed=arguments.seed,
-                 difficulty_catalog=resolve_path(arguments.difficulty_catalog))
+        report = generate(inputs, output, instances=arguments.instance, seed=arguments.seed,
+                          difficulty_catalog=resolve_path(arguments.difficulty_catalog))
         if arguments.open:
-            webbrowser.open((output / "index.html").as_uri())
+            webbrowser.open((Path(report["record_directory"]) / "index.html").as_uri())
         return 0
     except ImportError as error:
         print(f"可視化に必要なライブラリを読み込めません：{format_error(error)}\nインストールコマンド: python -m pip install -r visualizer/requirements.txt", file=sys.stderr)

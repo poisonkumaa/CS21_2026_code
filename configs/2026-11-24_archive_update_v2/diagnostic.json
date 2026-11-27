@@ -1,0 +1,24 @@
+{
+  "instances": [
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu03.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu13.txt"
+  ],
+  "configs": [
+    "configs/2026-11-24_archive_update_v2/v1_entropy.json",
+    "configs/2026-11-24_archive_update_v2/v1_random.json",
+    "configs/2026-11-24_archive_update_v2/v2_entropy.json",
+    "configs/2026-11-24_archive_update_v2/v2_random.json"
+  ],
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "timeout_seconds": 240,
+  "references": "benchmarks-main/jobshop/solutions/bks.json",
+  "trial_order_seed": 2026112421,
+  "difficulty_catalog": "configs/benchmarks/catalog.json"
+}

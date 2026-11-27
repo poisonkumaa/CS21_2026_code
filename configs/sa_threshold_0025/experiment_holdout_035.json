@@ -1,0 +1,45 @@
+{
+  "instances": [
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta01js.txt",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta35js.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu03.txt",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta12js.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu15.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu04.txt",
+    "benchmarks-main/jobshop/instances/text/Taillard1993/ta11js.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu05.txt",
+    "benchmarks-main/jobshop/instances/text/StorerWuVaccari1992/swv06.txt",
+    "benchmarks-main/jobshop/instances/text/StorerWuVaccari1992/swv09.txt",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu13.txt"
+  ],
+  "configs": [
+    "configs/comparison/evaluations/entropy_sa.json"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "timeout_seconds": 30,
+  "references": "benchmarks-main/jobshop/solutions/bks.json",
+  "trial_order_seed": 20261118,
+  "difficulty_catalog": "configs/benchmarks/catalog.json"
+}

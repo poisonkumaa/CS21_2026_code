@@ -1,0 +1,27 @@
+{
+  "created_jst": "2026-11-24T14:58:03.346839+09:00",
+  "pilot_manifest_sha256": "b8460c982c72d2455f219ec8d25312cbd544a6fec776bb6b7cf9bbcaf90e48b5",
+  "pilot_validated_runs": 60,
+  "matched_initializations": 15,
+  "workers": 1,
+  "pilot_batch_seconds": 113.33376120007597,
+  "search_median_seconds": {
+    "dmu03/elite_multistart_continuous": 0.8174922,
+    "dmu03/elite_sa_entropy": 1.0376976,
+    "dmu03/elite_sa_random": 0.8526394,
+    "dmu03/single_sa": 0.9194012,
+    "dmu13/elite_multistart_continuous": 1.4478931,
+    "dmu13/elite_sa_entropy": 1.6073475,
+    "dmu13/elite_sa_random": 1.66275,
+    "dmu13/single_sa": 1.3457462,
+    "la37/elite_multistart_continuous": 0.6032613,
+    "la37/elite_sa_entropy": 0.6683102,
+    "la37/elite_sa_random": 0.7039227,
+    "la37/single_sa": 0.6420473
+  },
+  "limit_seconds": 2.0,
+  "main_estimated_serial_search_seconds": 976.3381240000002,
+  "main_ideal_wall_seconds_at_8_workers": 122.04226550000003,
+  "main_estimated_raw_and_checked_bytes": 1466932200,
+  "estimation": "同じ作業数の予備問題の中央値から推定。8並列値は理想値で、起動・検証・I/O・負荷競合を含まない。"
+}

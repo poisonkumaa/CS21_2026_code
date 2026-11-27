@@ -1,0 +1,281 @@
+{
+  "recorded_jst": "2026-11-24T14:57:48.660396+09:00",
+  "binary_sha256": "aebd003ddf682bcd0ce1338b206dbe52a93d3191f1bbe4a2eb965294a1608f32",
+  "instance": "ft06",
+  "instance_sha256": "0cc5ca77665766f7829c20722a9439800ee2b34e8271ed9f0ca98c41b0c3ab3b",
+  "fixed_config": {
+    "method": "elite_pool_sa",
+    "initial_candidates": 8,
+    "archive_size": 8,
+    "active_chains": 2,
+    "sa_chunk_evaluations": 3,
+    "chain_lifetime_evaluations": 10,
+    "archive_band_size": 4,
+    "initial_archive_selection": "band_entropy",
+    "archive_selection": "band_entropy",
+    "crossover_rate": 1.0,
+    "mutation_rate": 1.0,
+    "max_evaluations": 650,
+    "time_limit_seconds": 0,
+    "stop_at_lower_bound": false,
+    "sa_initial_temperature": 10.0,
+    "sa_min_temperature": 0.01,
+    "log_interval": 100,
+    "log_best_improvements": true,
+    "pool_debug_snapshots": true
+  },
+  "purpose": "境界を通る開発用入力での実装検証。研究の勝敗集計には加えない。",
+  "zero_budget_timeout": [
+    {
+      "method": "elite_pool_sa",
+      "seed": 0,
+      "limit_seconds": 1e-12,
+      "returncode": 3,
+      "status": "no_solution",
+      "reason": "time_limit",
+      "makespan": null,
+      "evaluations": 0,
+      "elapsed_seconds": 0.0001007
+    },
+    {
+      "method": "elite_multistart_sa",
+      "seed": 0,
+      "limit_seconds": 1e-12,
+      "returncode": 3,
+      "status": "no_solution",
+      "reason": "time_limit",
+      "makespan": null,
+      "evaluations": 0,
+      "elapsed_seconds": 8.36e-05
+    },
+    {
+      "method": "sa",
+      "seed": 0,
+      "limit_seconds": 1e-12,
+      "returncode": 3,
+      "status": "no_solution",
+      "reason": "time_limit",
+      "makespan": null,
+      "evaluations": 0,
+      "elapsed_seconds": 7.4e-06
+    }
+  ],
+  "archive_trials": [
+    {
+      "seed": 0,
+      "overrides": {},
+      "counts": {
+        "bands": 777,
+        "narrow_band": 777,
+        "tied_maximum": 13,
+        "children_checked": 56,
+        "same_source_distinct_chromosomes": 1
+      },
+      "examples": {
+        "tied_maximum": {
+          "round": 2,
+          "selected_slot": 1,
+          "scores": [
+            0.044444444444444446,
+            0.26666666666666666,
+            0.26666666666666666
+          ],
+          "tied_indices": [
+            1,
+            2
+          ],
+          "selected_index": 1
+        },
+        "same_source_distinct_chromosomes": {
+          "child_id": 14,
+          "round_at_start": 15,
+          "parents": [
+            [
+              11,
+              "a4717589d008571d"
+            ],
+            [
+              11,
+              "a1a82b43ac613f55"
+            ]
+          ]
+        }
+      },
+      "best": 58,
+      "rounds": 112,
+      "evaluation_count": 650
+    },
+    {
+      "seed": 4,
+      "overrides": {},
+      "counts": {
+        "bands": 553,
+        "narrow_band": 553,
+        "tied_maximum": 2,
+        "all_rejected": 10,
+        "children_checked": 56
+      },
+      "examples": {
+        "tied_maximum": {
+          "round": 32,
+          "selected_slot": 1,
+          "scores": [
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "tied_indices": [
+            0,
+            1
+          ],
+          "selected_index": 0
+        },
+        "all_rejected": {
+          "round": 44,
+          "old_worst": 65,
+          "proposed": [
+            69,
+            69
+          ]
+        }
+      },
+      "best": 58,
+      "rounds": 112,
+      "evaluation_count": 650
+    },
+    {
+      "seed": 6,
+      "overrides": {},
+      "counts": {
+        "bands": 763,
+        "narrow_band": 763,
+        "tied_maximum": 4,
+        "all_rejected": 1,
+        "children_checked": 56,
+        "same_source_distinct_chromosomes": 1
+      },
+      "examples": {
+        "tied_maximum": {
+          "round": 6,
+          "selected_slot": 1,
+          "scores": [
+            0.16666666666666666,
+            0.05555555555555555,
+            0.16666666666666666
+          ],
+          "tied_indices": [
+            0,
+            2
+          ],
+          "selected_index": 0
+        },
+        "all_rejected": {
+          "round": 96,
+          "old_worst": 71,
+          "proposed": [
+            73,
+            72
+          ]
+        },
+        "same_source_distinct_chromosomes": {
+          "child_id": 11,
+          "round_at_start": 7,
+          "parents": [
+            [
+              9,
+              "a50a5d50e975276d"
+            ],
+            [
+              9,
+              "90261ed1b2b9af5d"
+            ]
+          ]
+        }
+      },
+      "best": 57,
+      "rounds": 112,
+      "evaluation_count": 650
+    },
+    {
+      "seed": 0,
+      "overrides": {
+        "initial_candidates": 2
+      },
+      "counts": {
+        "under_capacity": 8,
+        "bands": 742,
+        "tied_maximum": 4,
+        "narrow_band": 742,
+        "children_checked": 58,
+        "same_source_distinct_chromosomes": 3
+      },
+      "examples": {
+        "tied_maximum": {
+          "round": 8,
+          "selected_slot": 1,
+          "scores": [
+            0.08888888888888889,
+            0.08888888888888889
+          ],
+          "tied_indices": [
+            0,
+            1
+          ],
+          "selected_index": 0
+        },
+        "same_source_distinct_chromosomes": {
+          "child_id": 2,
+          "round_at_start": 3,
+          "parents": [
+            [
+              1,
+              "1936924804d1b4cd"
+            ],
+            [
+              1,
+              "8814a72b59d39575"
+            ]
+          ]
+        }
+      },
+      "best": 58,
+      "rounds": 116,
+      "evaluation_count": 650
+    },
+    {
+      "seed": 0,
+      "overrides": {
+        "archive_size": 1,
+        "active_chains": 1,
+        "initial_candidates": 3
+      },
+      "counts": {
+        "all_rejected": 96,
+        "children_checked": 58,
+        "single_parent": 58
+      },
+      "examples": {
+        "all_rejected": {
+          "round": 16,
+          "old_worst": 59,
+          "proposed": [
+            69
+          ]
+        }
+      },
+      "best": 59,
+      "rounds": 231,
+      "evaluation_count": 650
+    }
+  ],
+  "archive_counts": {
+    "bands": 2835,
+    "narrow_band": 2835,
+    "tied_maximum": 23,
+    "children_checked": 284,
+    "same_source_distinct_chromosomes": 5,
+    "all_rejected": 107,
+    "under_capacity": 8,
+    "single_parent": 58
+  },
+  "wall_seconds": 2.466927499976009
+}

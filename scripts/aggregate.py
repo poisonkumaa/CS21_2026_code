@@ -7,9 +7,10 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from common import (is_finite_number, json_hash, read_json, resolve_path,
+from common import (ROOT, is_finite_number, json_hash, read_json, resolve_path,
                     success_errors, utc_now, write_json)
 from cli_ja import JapaneseArgumentParser, format_error
+from research_records import reserve_dated_directory
 
 
 def load_references(path: Path | None) -> dict[str, Any]:
@@ -63,6 +64,11 @@ def statistics_for(values: list[int] | list[float]) -> dict[str, Any]:
     }
 
 
+def timing_totals(values: list[float]) -> dict[str, Any]:
+    return {"measured_runs": len(values), "sum_seconds": sum(values) if values else None,
+            "mean_seconds": statistics.mean(values) if values else None}
+
+
 def aggregate_results(input_dir: Path,
                       references: dict[str, Any] | None = None) -> dict[str, Any]:
     references = references or {}
@@ -74,6 +80,8 @@ def aggregate_results(input_dir: Path,
     groups: dict[tuple[str, str, str], dict[str, Any]] = {}
     failures: list[dict[str, Any]] = []
     total_successes = 0
+    search_seconds: list[float] = []
+    process_seconds: list[float] = []
     for path in paths:
         payload: Any = None
         try:
@@ -98,16 +106,23 @@ def aggregate_results(input_dir: Path,
         if key not in groups:
             groups[key] = {
                 "instance": name, "method": method, "config_sha256": config_hash,
+                "variant": metadata.get("variant") or (Path(metadata["config_path"]).stem
+                           if isinstance(metadata.get("config_path"), str) else method),
                 "total_runs": 0, "successful_runs": 0, "failed_runs": 0,
                 "_makespans": [], "_elapsed": [],
             }
         group = groups[key]
         group["total_runs"] += 1
+        execution = record.get("execution")
+        process_elapsed = execution.get("solver_process_elapsed_seconds") if isinstance(execution, dict) else None
+        if is_finite_number(process_elapsed):
+            process_seconds.append(process_elapsed)
         if not errors:
             total_successes += 1
             group["successful_runs"] += 1
             group["_makespans"].append(record["result"]["makespan"])
             group["_elapsed"].append(record["budget"]["elapsed_seconds"])
+            search_seconds.append(record["budget"]["elapsed_seconds"])
         else:
             group["failed_runs"] += 1
             failure = {"file": path.name, "run_id": record.get("run_id", path.stem),
@@ -137,6 +152,10 @@ def aggregate_results(input_dir: Path,
         "total_runs": len(paths),
         "successful_runs": total_successes,
         "failed_runs": len(paths) - total_successes,
+        "timing": {
+            "solver_search_successful": timing_totals(search_seconds),
+            "solver_process_measured": timing_totals(process_seconds),
+        },
         "groups": rendered_groups,
         "failures": failures,
     }
@@ -145,18 +164,21 @@ def aggregate_results(input_dir: Path,
 def main() -> int:
     parser = JapaneseArgumentParser(description="実験結果を問題・手法ごとに集計します。異なる問題のmakespanは混合しません。")
     parser.add_argument("--input-dir", required=True, help="run_*.jsonを保存した入力ディレクトリ")
-    parser.add_argument("--output", required=True, help="集計結果JSONの保存先")
+    parser.add_argument("--output", help="新規の集計結果JSONの保存先。省略時はresults/research_recordsの日付別フォルダに保存します")
     parser.add_argument("--references", help="既知最適値・既知最良値のJSONファイル")
     arguments = parser.parse_args()
     try:
-        input_dir, output = resolve_path(arguments.input_dir), resolve_path(arguments.output)
-        if output.name.startswith("run_") and output.suffix.lower() == ".json":
+        input_dir = resolve_path(arguments.input_dir)
+        output = resolve_path(arguments.output) if arguments.output else None
+        if output and output.name.startswith("run_") and output.suffix.lower() == ".json":
             raise ValueError("集計結果の出力名に、試行結果用のrun_*.json形式は使用できません")
         references = load_references(resolve_path(arguments.references) if arguments.references else None)
         summary = aggregate_results(input_dir, references)
-        output.parent.mkdir(parents=True, exist_ok=True)
-        # A summary is derived data; explicitly naming it permits regeneration.
-        write_json(output, summary, overwrite=True)
+        if output is None:
+            output = reserve_dated_directory(ROOT / "results/research_records", input_dir.name + "-summary") / "summary.json"
+        else:
+            output.parent.mkdir(parents=True, exist_ok=True)
+        write_json(output, summary)
         print(f"成功した試行: {summary['successful_runs']} / {summary['total_runs']}。集計結果を保存しました: {output}")
         return 0
     except (OSError, ValueError) as error:

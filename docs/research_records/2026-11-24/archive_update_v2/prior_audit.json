@@ -1,0 +1,74 @@
+{
+  "recorded_jst": "2026-11-24T15:40:58.988545+09:00",
+  "audit_seconds": 46.5305060998071,
+  "audit": {
+    "pilot": {
+      "runs": 60,
+      "distinct_problems": 3,
+      "mean_gap_pct": {
+        "elite_sa_entropy": 12.935372734381495,
+        "elite_sa_random": 12.504605046015659,
+        "elite_multistart_continuous": 9.758288029544344,
+        "single_sa": 8.786116149756236
+      },
+      "entropy_wins_ties_losses": [
+        6,
+        0,
+        9
+      ],
+      "post_initial_updates_checked": 7170,
+      "worst_changed": 0,
+      "manifest_sha256": "b8460c982c72d2455f219ec8d25312cbd544a6fec776bb6b7cf9bbcaf90e48b5",
+      "mean_h": {
+        "elite_sa_entropy": 0.26637188132663,
+        "elite_sa_random": 0.2488221894272633,
+        "elite_multistart_continuous": 0.3022470845082774
+      },
+      "higher_h_pairs": 13,
+      "higher_h_problems": 3
+    },
+    "main": {
+      "runs": 960,
+      "distinct_problems": 12,
+      "mean_gap_pct": {
+        "elite_sa_entropy": 14.38432330099005,
+        "elite_sa_random": 14.380925912636476,
+        "elite_multistart_continuous": 11.353747071677242,
+        "single_sa": 9.700071943568776
+      },
+      "entropy_wins_ties_losses": [
+        105,
+        34,
+        101
+      ],
+      "post_initial_updates_checked": 114720,
+      "worst_changed": 0,
+      "manifest_sha256": "ac0d91599e42146f8e858220e184e368fc0a9b03dfbce452cc87f3ad8cf6a8a3",
+      "mean_h": {
+        "elite_sa_entropy": 0.3002128697044488,
+        "elite_sa_random": 0.2853690931967244,
+        "elite_multistart_continuous": 0.33911396883391326
+      },
+      "higher_h_pairs": 211,
+      "higher_h_problems": 12
+    },
+    "time": {
+      "runs": 60,
+      "distinct_problems": 3,
+      "mean_gap_pct": {
+        "elite_sa_entropy": 13.329879322342276,
+        "elite_sa_random": 12.661170231566048,
+        "elite_multistart_continuous": 10.278188363845915,
+        "single_sa": 9.601884686021112
+      },
+      "entropy_wins_ties_losses": [
+        4,
+        4,
+        7
+      ],
+      "post_initial_updates_checked": 6544,
+      "worst_changed": 0,
+      "manifest_sha256": "534934c5f0956ffb1f89ef058c3d0feee92fd7ed480ec6e8c1d1ebad0e5f0642"
+    }
+  }
+}

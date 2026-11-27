@@ -161,6 +161,93 @@ def read_instance(path: Path) -> dict[str, Any]:
             "operations": operations}
 
 
+POOL_METHODS = ("elite_pool_sa", "elite_multistart_sa")
+
+
+def elite_budget_errors(payload: dict[str, Any]) -> list[str]:
+    """Check the independent accounting totals of continuous SA and its chunks."""
+    logs = payload.get("elite_pool")
+    budget = payload["budget"]
+    if not isinstance(logs, dict):
+        return ["新方式の保存集団・SA区間の記録（elite_pool）がありません"]
+    fields = ("initial_candidate_evaluations", "child_evaluations", "sa_neighbor_evaluations",
+              "initial_evaluations", "rounds_completed", "replacements")
+    if not all(is_int(logs.get(k)) for k in fields):
+        return ["新方式の評価数内訳・完了一巡数・入替数が不正です"]
+    if (budget["ga_evaluations"] != logs["initial_candidate_evaluations"] + logs["child_evaluations"]
+            or budget["sa_evaluations"] != logs["sa_neighbor_evaluations"]
+            or budget["evaluations"] != budget["ga_evaluations"] + budget["sa_evaluations"]
+            or not logs["initial_candidate_evaluations"] <= logs["initial_evaluations"] <= budget["evaluations"]):
+        return ["初期・子・SA近傍の評価内訳と全体予算が一致しません"]
+    if payload.get("config", {}).get("pool_compact_log") is True:
+        if payload["config"].get("archive_policy_schedule"):
+            rounds, children = logs.get("rounds"), logs.get("children")
+            if (logs.get("chunks") != [] or not isinstance(rounds, list) or not isinstance(children, list)
+                    or len(rounds) != logs["rounds_completed"] + int(logs.get("initial_state") is not None)
+                    or len(children) != logs["child_evaluations"]):
+                return ["選抜スケジュールの巡・子の記録数が評価内訳と一致しません"]
+        elif any(logs.get(key) != [] for key in ("rounds", "children", "chunks")):
+            return ["軽量記録に詳細履歴が混在しています"]
+        totals = logs.get("chunk_totals")
+        keys = ("chunks", "neighbors", "accepted", "worsening_accepted", "improving_accepted", "best_improvements")
+        if not isinstance(totals, dict) or not all(is_int(totals.get(key)) for key in keys):
+            return ["軽量記録のSA区間合計がありません。または件数が不正です"]
+        if (totals["chunks"] != budget["sa_calls"] or totals["neighbors"] != budget["sa_evaluations"]
+                or totals["worsening_accepted"] + totals["improving_accepted"] > totals["accepted"]
+                or totals["accepted"] > totals["neighbors"] or totals["best_improvements"] > totals["improving_accepted"]
+                or logs["child_evaluations"] != logs["replacements"]):
+            return ["軽量記録のSA区間・受理件数または子の生成数が予算内訳と一致しません"]
+        return []
+    chunks = logs.get("chunks")
+    if not isinstance(chunks, list):
+        return ["SAの区間記録がありません"]
+    moves = 0
+    for c in chunks:
+        if (not isinstance(c, dict) or not all(is_int(c.get(k)) for k in
+                ("n_before", "n_after", "accepted", "worsening_accepted", "best_improvements"))
+                or not 0 <= c["worsening_accepted"] <= c["accepted"] <= c["n_after"] - c["n_before"]):
+            return ["SA区間の累積評価・受理・悪化受理の件数が不正です"]
+        moves += c["n_after"] - c["n_before"]
+    if moves != budget["sa_evaluations"] or len(chunks) != budget["sa_calls"]:
+        return ["SA区間の近傍評価数の合計が予算内訳と一致しません"]
+    rounds = logs.get("rounds")
+    initialized = logs.get("initial_state") is not None
+    if not isinstance(rounds, list) or len(rounds) != logs["rounds_completed"] + int(initialized):
+        return ["保存集団の記録数が初期選抜・完了一巡の数と一致しません"]
+    return []
+
+
+def chromosome_errors(payload: dict[str, Any], instance: dict[str, Any]) -> list[str]:
+    """Independently decode the final chromosome and compare every operation."""
+    jobs, machines = instance["jobs"], instance["machines"]
+    chromosome = payload.get("chromosome")
+    if not isinstance(chromosome, list) or len(chromosome) != jobs * machines:
+        return ["最終染色体の長さが工程数と一致しません"]
+    steps = [0] * jobs
+    ready = [0] * jobs
+    occupied: list[list[tuple[int, int]]] = [[] for _ in range(machines)]
+    operations = {(op["job"], op["step"]): op for op in payload["schedule"]}
+    for job in chromosome:
+        if not is_int(job) or job >= jobs or steps[job] >= machines:
+            return ["最終染色体に不正なジョブ番号または出現回数があります"]
+        step = steps[job]
+        machine, duration = instance["operations"][job][step]
+        start = ready[job]
+        slots = occupied[machine]
+        i = 0
+        while i < len(slots) and start + duration > slots[i][0]:
+            start = max(start, slots[i][1])
+            i += 1
+        end = start + duration
+        op = operations[(job, step)]
+        if (op["machine"], op["start"], op["end"]) != (machine, start, end):
+            return ["最終染色体の独立復号が保存された工程表と一致しません"]
+        slots.insert(i, (start, end))
+        ready[job] = end
+        steps[job] += 1
+    return []
+
+
 def success_errors(payload: Any, instance: dict[str, Any] | None = None,
                    *, expected_seed: int | None = None,
                    expected_method: str | None = None) -> list[str]:
@@ -280,4 +367,16 @@ def success_errors(payload: Any, instance: dict[str, Any] | None = None,
     validation = payload.get("validation")
     if isinstance(validation, dict) and validation.get("valid") is False:
         errors.append("実験実行時の結果検証に失敗しています")
+    if not errors and method in POOL_METHODS:
+        errors.extend(elite_budget_errors(payload))
+    if not errors and (method in POOL_METHODS or payload["config"].get("log_improvement_details")):
+        config = payload["config"]
+        limit = config.get("max_evaluations", 0)
+        reason = result["termination_reason"]
+        if not is_int(limit) or (limit and budget["evaluations"] > limit):
+            errors.append("実評価数が指定した評価予算と整合しません")
+        elif reason == "evaluation_limit" and budget["evaluations"] != limit:
+            errors.append("評価上限を終了理由とした試行の実評価数が予算と一致しません")
+        if instance is not None:
+            errors.extend(chromosome_errors(payload, instance))
     return errors

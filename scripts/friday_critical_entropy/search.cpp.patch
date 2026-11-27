@@ -1,0 +1,72 @@
+--- a/search.cpp
++++ b/search.cpp
+@@ -1,6 +1,7 @@
+ #include "search.hpp"
+ 
+ #include "evaluation.hpp"
++#include "critical_entropy.hpp"
+ #include "elite_pool.hpp"
+ #include "search_operators.hpp"
+ 
+@@ -167,10 +168,16 @@
+             return;
+         }
+         next.push_back(population_.front());
+-        const bool use_entropy = config_.elite_selection == "band_entropy";
++        const bool use_critical = config_.elite_selection == "band_critical_entropy";
++        const bool use_entropy = use_critical || config_.elite_selection == "band_entropy";
++        const auto pairs = use_critical ? critical_entropy::critical_pairs(instance_, next.front())
++                                        : critical_entropy::Features{};
++        auto bits_of = [&](int index) {
++            return critical_entropy::projected_bits(instance_, population_[index], pairs);
++        };
+         std::vector<int> ones;
+         if (use_entropy) {
+-            const auto bits = machine_order_bits(instance_, next.front());
++            const auto bits = bits_of(0);
+             ones.assign(bits.begin(), bits.end());
+         }
+         std::vector<int> candidates(config_.elite_band_size);
+@@ -183,32 +190,8 @@
+             int chosen = candidates.front();
+             ++result_.elite_band_decisions;
+             if (use_entropy) {
+-                const int size = slot + 1;
+-                std::vector<double> weights(size / 2 + 1);
+-                for (int i = 1; i <= size / 2; ++i) {
+-                    const double p = static_cast<double>(i) / size;
+-                    weights[i] = -p * std::log2(p) - (1 - p) * std::log2(1 - p);
+-                }
+-                double best_score = -1;
+-                std::vector<unsigned char> best_bits;
+-                std::vector<int> histogram(weights.size());
+-                for (int candidate : candidates) {
+-                    auto bits = machine_order_bits(instance_, population_[candidate]);
+-                    std::fill(histogram.begin(), histogram.end(), 0);
+-                    for (std::size_t i = 0; i < ones.size(); ++i) {
+-                        const int count = ones[i] + bits[i];
+-                        ++histogram[std::min(count, size - count)];
+-                    }
+-                    // The number of pairs is common to all candidates.
+-                    const double score = std::inner_product(histogram.begin(), histogram.end(), weights.begin(), 0.0);
+-                    if (score > best_score) {
+-                        best_score = score;
+-                        chosen = candidate;
+-                        best_bits = std::move(bits);
+-                    }
+-                }
++                chosen = critical_entropy::choose_band(candidates, ones, slot + 1, bits_of);
+                 if (chosen != candidates.front()) ++result_.elite_entropy_gains;
+-                for (std::size_t i = 0; i < ones.size(); ++i) ones[i] += best_bits[i];
+             }
+             next.push_back(population_[chosen]);
+         }
+@@ -612,7 +595,7 @@
+     require(config.elite_count >= 0 && config.elite_count < config.population_size,
+             "elite_count は0以上、population_size 未満にしてください。");
+     require(config.elite_selection == "fitness" || config.elite_selection == "band_random" ||
+-            config.elite_selection == "band_entropy", "elite_selection の指定が不正です。");
++            config.elite_selection == "band_entropy" || config.elite_selection == "band_critical_entropy", "elite_selection の指定が不正です。");
+     require(config.elite_band_size >= 1, "elite_band_size は1以上にしてください。");
+     if (config.elite_selection != "fitness") {
+         require(config.method != "sa" && config.elite_count >= 2 &&

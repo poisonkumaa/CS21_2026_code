@@ -1,0 +1,49 @@
+{
+  "planned_at": "2026-11-24T18:39:53.014621+09:00",
+  "workers": 6,
+  "expected_runs": 60,
+  "budgets": [
+    1000000
+  ],
+  "input_sha256": {
+    "configs/2026-11-24_entropy_schedule/a_always_h.json": "ad4a2c072b41083ceae8c5df423fed50f7c1c4969f6f91b4f06ee5e494a5bf04",
+    "configs/2026-11-24_entropy_schedule/b_quality.json": "d6f95044397ba57f04e37ff8bb9e205570014765ecc0e7f4709a0c8a807fa52d",
+    "configs/2026-11-24_entropy_schedule/c_half.json": "6def4a1e24d2133d0e172ef13284fcaeccc125ffe8bd98473541c2e0e3733d7b",
+    "configs/2026-11-24_entropy_schedule/d_linear.json": "bd863c0ca0778fce6019557e78957f0e302c0663e6e1f7b56fea706164e3236c",
+    "configs/2026-11-24_entropy_schedule/experiment.json": "696af921439c6feb5ea7a905f2ad22a399e24a6e761112dbd08b97a5709360f3",
+    "configs/2026-11-24_entropy_schedule/protocol.md": "7a745738d1f9b5bc44a2832f01248be700d1fa285fe75890bafd6d4c53a8cd25",
+    "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt": "ca0f6dd48433271de6e1e3f1123ecdeedd4f664cff4c414994a04a13c3fc9e00",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu03.txt": "c12f38870d502bb0b5cadc1fcd3939d8a2d377a3e6d53e66c0a64c888c40f083",
+    "benchmarks-main/jobshop/instances/text/DemirkolMehtaUzsoy1998/dmu13.txt": "0c2f610dd2dcf453efc430fe6ee470920e979da695ea09df955d8413b2fc12ef",
+    "benchmarks-main/jobshop/solutions/bks.json": "91317ab35c938007ee4dc73b85fe609a05146298272749d3191ab2e60f6d30c2",
+    "configs/benchmarks/catalog.json": "d51feed582b8883368ae2fc9caf30819385f8b6eff02a70382520615246def57",
+    "configs/2026-11-24_long_sa_v2/1m/v2_entropy.json": "f8dbab38a63d5c36a18eee0e9df456ec285f1822cd27296a4fac2274ae5ba765"
+  },
+  "baselines": {
+    "la37": {
+      "value": 1397,
+      "kind": "optimal",
+      "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+      "lower_bound": 1397,
+      "upper_bound": 1397,
+      "dataset_status": "closed"
+    },
+    "dmu03": {
+      "value": 2731,
+      "kind": "optimal",
+      "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+      "lower_bound": 2731,
+      "upper_bound": 2731,
+      "dataset_status": "closed"
+    },
+    "dmu13": {
+      "value": 3681,
+      "kind": "optimal",
+      "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+      "lower_bound": 3681,
+      "upper_bound": 3681,
+      "dataset_status": "closed"
+    }
+  },
+  "prior_manifest": "results/research_records/2026-11-24/long_sa_v2_1m/manifest.json"
+}

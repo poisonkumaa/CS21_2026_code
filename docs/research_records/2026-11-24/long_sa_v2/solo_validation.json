@@ -1,0 +1,55 @@
+{
+  "source_manifest_sha256": "b8460c982c72d2455f219ec8d25312cbd544a6fec776bb6b7cf9bbcaf90e48b5",
+  "old_binary_sha256": "aebd003ddf682bcd0ce1338b206dbe52a93d3191f1bbe4a2eb965294a1608f32",
+  "binary_sha256": "d56ab9fc2587d07f6f64e934cd8e190527418f50d81e1c7feeda4a3921e1d284",
+  "old_log_interval": 100,
+  "new_log_interval": 10000,
+  "vectors": [
+    {
+      "instance": "dmu03",
+      "seed": 100,
+      "evaluations": 100000,
+      "strict_points": 38,
+      "makespan": 3030,
+      "source_run": "run_000048",
+      "normalized_fields": [
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements(evaluations,makespan,chain_id,stage)",
+        "sa_events(excluding timing)"
+      ]
+    },
+    {
+      "instance": "dmu13",
+      "seed": 100,
+      "evaluations": 100000,
+      "strict_points": 71,
+      "makespan": 4153,
+      "source_run": "run_000049",
+      "normalized_fields": [
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements(evaluations,makespan,chain_id,stage)",
+        "sa_events(excluding timing)"
+      ]
+    },
+    {
+      "instance": "la37",
+      "seed": 100,
+      "evaluations": 100000,
+      "strict_points": 26,
+      "makespan": 1492,
+      "source_run": "run_000058",
+      "normalized_fields": [
+        "result",
+        "chromosome",
+        "schedule",
+        "best_improvements(evaluations,makespan,chain_id,stage)",
+        "sa_events(excluding timing)"
+      ]
+    }
+  ],
+  "verification_seconds": 7.474301200127229
+}

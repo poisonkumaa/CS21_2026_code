@@ -1,6 +1,30 @@
 # 結果の可視化
 
-`visualizer.py` は保存済みの結果JSONから図と閲覧用レポートを生成します。ソルバーの再実行は不要です。すべての出力をこのフォルダ内の `output/` に保存します。
+[研究結果の総合HTML](output/research_overview/index.html) には、初期の難易度別実験から11月26日の単独SA比較まで、表・図・主要な数値のCSVを埋め込んでいます。HTMLだけをコピーしても閲覧できます。「研究フォルダ内の資料」へのリンクを使う場合は元の場所から開いてください。
+
+研究フォルダで `python visualizer/visualizer.py overview --open` を実行すると、保存済みの集計から再生成して開きます。内容を更新した際は `output/research_overview/records/` に日付版を追加し、固定の入口に最新版を表示します。
+
+`visualizer.py` は保存済みの結果JSONから図と閲覧用レポートを生成します。ソルバーの再実行は不要です。2026年11月20日以降、従来の各ビューアを生成すると、その出力先の `records/YYYY-MM-DD/時刻_識別子_種類/` に新しい版を追加します。日付・時刻は日本時間です。`--open` は今回生成した版を開きます。
+
+長時間試行で最良スコアがいつ更新されたかは `python visualizer/visualizer.py plateau --open` で確認できます。問題・seedを選ぶと、GA単独・単独SA・GA＋SAの更新を評価回数に沿って追えます。[長時間試行の結果](output/plateau_comparison/index.html)
+
+エントロピーをエリート選択に使った11月20日の結果は `python visualizer/visualizer.py entropy-selection --open` で再描画できます。GA系各方式の全体集団H、最良Gap、難易度別の成績、停滞・近傍検査、計算時間を表示します。[実験記録と当日の保存版](../docs/research_records/2026-11-20/entropy_selection.md)
+
+GA＋SAの定期型・エントロピー型2種類と単独SAを比較するには、研究フォルダで `python visualizer/visualizer.py hybrid-budget --open` を実行します。総評価回数を増やしたときと、探索時間を延ばしたときのGapを難易度別に確認できます。[GA＋SAの探索予算比較](output/hybrid_budget_comparison/index.html)
+
+現在の単独SAの[冷却方式・探索予算の比較](output/sa_cooling_comparison/index.html)は、研究フォルダから `python visualizer/visualizer.py sa-cooling --open` で再生成できます。100万近傍までの結果と、時間制限ごとの実評価数およびスコアを確認できます。
+
+以前の[再加熱するSA単独とGA系4方式の比較](output/sa_only_comparison/index.html)は `python visualizer/visualizer.py sa-only --open` で再生成できます。
+
+Hの閾値0.35と0.025を直接比較する場合は、[閾値別の結果ビューア](output/sa_diagnostics/threshold_0025/index.html)を開きます。ページの最初の図は同じ問題・seedでの新旧差、その下は0.025と停滞・間隔のみの方式の発動記録です。研究フォルダから `python visualizer/threshold_comparison.py` で再生成できます。
+
+SA発動条件の2手法比較は、研究フォルダから次のコマンドで開けます。
+
+```powershell
+python visualizer/visualizer.py sa-diagnostics --open
+```
+
+既定の入力は `results/sa_trigger_evaluations` です。全seedを集計し、各問題で最小の対応seedを発動時のグラフに表示します。`--seed 5` のように指定すると図の対象を切り替えられます。[診断ビューア](output/sa_diagnostics/index.html) では、図に表示したseedを含め、問題とseedを選んで個々のSA呼出しを確認できます。[実験条件と結果](../docs/sa_trigger_diagnostics.md)
 
 ## まず使う
 
@@ -10,7 +34,7 @@
 python visualizer/visualizer.py --open
 ```
 
-`results/difficulty_balanced_evaluations` と `results/difficulty_balanced_time` の両方で全試行が成功・集計済みなら、この新しい難易度別実験を読み込み、[output/index.html](output/index.html) をブラウザで開きます。`--open` を外すと生成だけ行います。VS Codeの「タスクの実行 → JSSP: visualize results」からも実行できます。
+`results/difficulty_balanced_evaluations` と `results/difficulty_balanced_time` の両方で全試行が成功・集計済みなら、この難易度別実験を読み込み、日付別の `index.html` をブラウザで開きます。`--open` を外すと生成だけ行います。VS Codeの「タスクの実行 → JSSP: visualize results」からも実行できます。
 
 新しい2条件がまだ完了していない場合は、旧比較の `results/comparison_evaluations` と `results/comparison_time` を使います。それもない場合は、`results/initial_verification`、`build/ft06_result.json` の順に入力を探します。別の実験を見たい場合は `--input` で指定してください。
 
@@ -53,7 +77,9 @@ visualizer/
 
 `index.html` はダブルクリックで開けます。サーバー・ネット接続・外部CDNは不要です。他のPCに渡す場合は `output` フォルダごとコピーしてください。卒論に使う図は各図の **PNG / SVG** リンクから取り出せます。SVGは拡大しても文字・線が劣化しません。
 
-再実行すると同名の生成物を更新します。生成が完了してからファイルを入れ替え、入力JSONは変更しません。以前の図のうち新しいレポートから参照されなくなったものは自動削除しません。別の結果を残すには `--output-dir visualizer/output/別名` を使います。出力はGit管理対象外です。
+以前の固定パス（例 `output/index.html`、`output/plateau_comparison/index.html`）にはその時点の記録が残ります。新しい保存先で最初のレポートを作成するときは、日付付きの版に加えて固定パスにも初回分を配置します。既存の途中生成物と名前が重なる場合は日付付きの版だけを保存します。同日中に複数回生成しても各版は別のフォルダです。コンソールに表示された版のフォルダにはHTML・図・閲覧用JSONが揃い、フォルダごとコピーして閲覧できます。出力はGit管理対象外です。
+
+停滞比較の元データ `archive.json`・`extension.json` を再集計した場合も、それぞれ日時付きで保存します。`plateau` は種類ごとに直近の完了版（初回は従来の固定ファイル）を読み、そのときの2ファイルをレポートに同梱します。
 
 ## 図の読み方
 
@@ -101,3 +127,10 @@ python -m unittest discover -s tests -p "test_*visualizer*.py" -v
 ```
 
 生成時のPython・ライブラリのバージョン、可視化コードのSHA-256、入力のmanifestまたは単一JSONのSHA-256を `report.json` に保存します。
+
+
+## 2026年11月24日の発表用比較
+
+研究フォルダで `python visualizer/visualizer.py friday --open` を実行すると、世代交代型の再現試験、未使用問題、時間・評価回数別比較、保存集団型の親と子の診断をまとめて読める。図表と文章はローカルで開ける。先頭の要旨をPDFにも出す場合は `--pdf` を追加する。更新版は `visualizer/output/friday_briefing/records/` に日付別で保存する。
+
+100万評価の世代交代型の生ログは `python visualizer/visualizer.py friday-long --open`、保存集団型の親子の図は `python visualizer/visualizer.py friday-matched-band` で再描画できる。

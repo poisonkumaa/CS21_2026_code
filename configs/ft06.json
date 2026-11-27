@@ -1,0 +1,6 @@
+{
+  "instances": ["benchmarks-main/jobshop/instances/text/FisherThompson1963/ft06.txt"],
+  "configs": ["configs/entropy_sa.json"],
+  "seeds": [0],
+  "references": "benchmarks-main/jobshop/solutions/bks.json"
+}

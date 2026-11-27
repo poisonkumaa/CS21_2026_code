@@ -1,0 +1,17 @@
+{
+  "recorded_jst": "2026-11-24T15:57:02.276814+09:00",
+  "files": {
+    "configs/2026-11-24_long_sa_v2/1m/experiment.json": "5697e8149722f60c66f7d5b75c9437ea5e43a02792eada6b23a0ea9145fc3e94",
+    "configs/2026-11-24_long_sa_v2/1m/single_sa.json": "26d127b994731f32073c9981a7609c8e9087238886608dbe4d57f692cdd6e911",
+    "configs/2026-11-24_long_sa_v2/1m/v2_entropy.json": "f8dbab38a63d5c36a18eee0e9df456ec285f1822cd27296a4fac2274ae5ba765",
+    "configs/2026-11-24_long_sa_v2/1m/v2_random.json": "2583f6d4ad364ec4bd63a855f078f31185b55a0debf532e0ba1d9dc905758f97",
+    "configs/2026-11-24_long_sa_v2/8m/experiment.json": "026b58753bc6639784b0c1b9fb66a06622b83e463b297a0a6c4b4bbfa440b700",
+    "configs/2026-11-24_long_sa_v2/8m/single_sa.json": "490db5cd3fbd6a8fbcdbbf393e6eb60022a245c827600f67cea22fb9c1c1573c",
+    "configs/2026-11-24_long_sa_v2/8m/v2_entropy.json": "04f9f352888436e3a4f66403f7cc2b14b27988ea872c940e9e656c5ae7490b3f",
+    "configs/2026-11-24_long_sa_v2/8m/v2_random.json": "b7b3aa6fb83338fb10e4ebb56abf6eb168677adf91124665cf804f4ce0b24b7e",
+    "configs/2026-11-24_long_sa_v2/protocol.md": "d609345575d6b6f08bc185913f6d9ce3f7bc6c4a265403217f7e6df2308c9394"
+  },
+  "budget_total": 405000000,
+  "baseline_records": 45,
+  "new_runs": 90
+}

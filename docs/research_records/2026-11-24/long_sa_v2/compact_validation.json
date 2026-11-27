@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "scope": "10万評価の固定予算で初期状態、評価別最良値、SA件数と最終工程表を再照合",
+  "original_binary_sha256": "10992d7586eeea67fba5a01a51306013855e54828f9b879de860ef940715574f",
+  "binary_sha256": "d56ab9fc2587d07f6f64e934cd8e190527418f50d81e1c7feeda4a3921e1d284",
+  "wall_seconds": 3.5729950999375433,
+  "trials": [
+    {
+      "instance": "la37",
+      "seed": 100,
+      "variant": "v2_random",
+      "matched_evaluations": 100000,
+      "improvement_events": 47,
+      "makespan": 1449,
+      "initial_fingerprint": "ad4af22c5e3d3831",
+      "matched_chunk_totals": {
+        "chunks": 1000,
+        "neighbors": 99912,
+        "accepted": 44004,
+        "improving_accepted": 1016,
+        "worsening_accepted": 415,
+        "best_improvements": 769
+      },
+      "full_log_bytes": 955932,
+      "compact_log_bytes": 45295,
+      "full_log_sha256": "31cba132a8ef1f8a201f2efa07ab12197ef1c6487110ce332a0efeb364599851",
+      "compact_log_sha256": "4aeeb88e003735e6828c9fad0f572c57f550eea67d42ca84cd98641271c41370"
+    },
+    {
+      "instance": "la37",
+      "seed": 100,
+      "variant": "v2_entropy",
+      "matched_evaluations": 100000,
+      "improvement_events": 32,
+      "makespan": 1499,
+      "initial_fingerprint": "ad4af22c5e3d3831",
+      "matched_chunk_totals": {
+        "chunks": 1000,
+        "neighbors": 99912,
+        "accepted": 44352,
+        "improving_accepted": 1116,
+        "worsening_accepted": 399,
+        "best_improvements": 908
+      },
+      "full_log_bytes": 965753,
+      "compact_log_bytes": 40473,
+      "full_log_sha256": "c8a3486171fcbffe92de8aa8ccae9bfecc98baf5ab8a7faf9f88b30ce1ef5709",
+      "compact_log_sha256": "d02c9c5748f76535df5ac60ba9f68640bc94ddd027ee3a465002ac274d8bb11e"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ int main(int argc, char** argv) {
                     "入力: 標準JSSPテキスト。先頭にジョブ数・機械数、その後に機械番号と処理時間の組を指定します。\n"
                     "機械番号は0始まりです。--output を省略するとJSONを標準出力に出します。\n"
                     "出力先の親フォルダは先に作成してください。既存結果の上書きには --force が必要です。\n"
-                    "設定の手法名: ga、ga_periodic_sa、ga_entropy_sa。\n"
+                    "設定の手法名: ga、sa、ga_periodic_sa、ga_entropy_sa、ga_stagnation_sa、elite_pool_sa、elite_multistart_sa。\n"
                     "パラメータの詳細は configs/ と docs/implementation.md を参照してください。\n");
                 return 0;
             }

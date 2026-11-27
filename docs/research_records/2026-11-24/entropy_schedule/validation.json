@@ -1,0 +1,162 @@
+{
+  "stage": "ft06",
+  "cases": [
+    {
+      "seed": 2,
+      "variant": "a_always_h",
+      "makespan": 55,
+      "initial_fingerprint": "fe6befd1150c79c3",
+      "counts": {
+        "h_bands_checked": 483,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 68,
+        "entropy_draws": 70,
+        "quality_draws": 0
+      }
+    },
+    {
+      "seed": 2,
+      "variant": "b_quality",
+      "makespan": 55,
+      "initial_fingerprint": "fe6befd1150c79c3",
+      "counts": {
+        "h_bands_checked": 7,
+        "top_k_membership_checked": 37,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 37,
+        "entropy_draws": 0,
+        "quality_draws": 70
+      }
+    },
+    {
+      "seed": 2,
+      "variant": "c_half",
+      "makespan": 55,
+      "initial_fingerprint": "fe6befd1150c79c3",
+      "counts": {
+        "h_bands_checked": 203,
+        "top_k_membership_checked": 25,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 53,
+        "entropy_draws": 39,
+        "quality_draws": 31
+      }
+    },
+    {
+      "seed": 2,
+      "variant": "d_linear",
+      "makespan": 55,
+      "initial_fingerprint": "fe6befd1150c79c3",
+      "counts": {
+        "h_bands_checked": 266,
+        "top_k_membership_checked": 14,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 51,
+        "entropy_draws": 41,
+        "quality_draws": 29
+      }
+    },
+    {
+      "seed": 13,
+      "variant": "a_always_h",
+      "makespan": 58,
+      "initial_fingerprint": "de9fef33ed31fdea",
+      "counts": {
+        "h_bands_checked": 476,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 67,
+        "entropy_draws": 70,
+        "quality_draws": 0
+      }
+    },
+    {
+      "seed": 13,
+      "variant": "b_quality",
+      "makespan": 55,
+      "initial_fingerprint": "de9fef33ed31fdea",
+      "counts": {
+        "h_bands_checked": 7,
+        "top_k_membership_checked": 29,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 29,
+        "entropy_draws": 0,
+        "quality_draws": 70
+      }
+    },
+    {
+      "seed": 13,
+      "variant": "c_half",
+      "makespan": 55,
+      "initial_fingerprint": "de9fef33ed31fdea",
+      "counts": {
+        "h_bands_checked": 182,
+        "top_k_membership_checked": 30,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 55,
+        "entropy_draws": 32,
+        "quality_draws": 38
+      }
+    },
+    {
+      "seed": 13,
+      "variant": "d_linear",
+      "makespan": 55,
+      "initial_fingerprint": "de9fef33ed31fdea",
+      "counts": {
+        "h_bands_checked": 175,
+        "top_k_membership_checked": 20,
+        "tracked_children": 56,
+        "updates": 70,
+        "opportunities": 44,
+        "entropy_draws": 29,
+        "quality_draws": 41
+      }
+    }
+  ],
+  "counts": {
+    "h_bands_checked": 1799,
+    "tracked_children": 448,
+    "updates": 560,
+    "opportunities": 404,
+    "entropy_draws": 281,
+    "quality_draws": 279,
+    "top_k_membership_checked": 155
+  },
+  "seed_count": 2,
+  "old_binary_sha256": "d56ab9fc2587d07f6f64e934cd8e190527418f50d81e1c7feeda4a3921e1d284",
+  "binary_sha256": "94fabe2a5c00de34fe2ceb82bcebe241664bde3347a9f799404d88da1a76e41f",
+  "ft06_sha256": "0cc5ca77665766f7829c20722a9439800ee2b34e8271ed9f0ca98c41b0c3ab3b",
+  "settings": {
+    "method": "elite_pool_sa",
+    "initial_candidates": 12,
+    "archive_size": 8,
+    "active_chains": 4,
+    "sa_chunk_evaluations": 3,
+    "chain_lifetime_evaluations": 14,
+    "archive_band_size": 4,
+    "initial_archive_selection": "band_entropy",
+    "archive_selection": "band_entropy",
+    "crossover_rate": 1.0,
+    "mutation_rate": 0.2,
+    "max_evaluations": 900,
+    "time_limit_seconds": 0,
+    "stop_at_lower_bound": false,
+    "sa_initial_temperature": 10.0,
+    "sa_min_temperature": 0.01,
+    "log_interval": 100,
+    "log_best_improvements": true,
+    "archive_update_rule": "band_selected_only_v2",
+    "pool_debug_snapshots": true
+  },
+  "status": "passed",
+  "recorded_jst": "2026-11-24T18:42:33.377025+09:00",
+  "verification_seconds": 3.311264199903235,
+  "script_sha256": "305ccb5993ad8a7b98e418fe390f29845dfba5cd5eabbb8328a0c80984069be6"
+}

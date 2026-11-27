@@ -161,6 +161,16 @@ def instance_runs(experiment: dict[str, Any], instance: str) -> list[dict[str, A
             if wrapper["record"]["instance"]["name"] == instance]
 
 
+def detail_methods(experiment: dict[str, Any]) -> tuple[str, ...]:
+    """Include standalone methods when plotting a single solver record."""
+    runs = experiment.get("runs", [])
+    if experiment.get("analysis") is None and len(runs) == 1:
+        method = runs[0]["record"].get("method")
+        if method in ("sa", "ga_stagnation_sa"):
+            return (method,)
+    return METHODS
+
+
 def select_representative(runs: list[dict[str, Any]], method: str,
                           seed: int | None = None) -> dict[str, Any] | None:
     """Choose the best makespan, then lowest seed/path, within the chosen method."""
@@ -212,7 +222,7 @@ def history_warnings(record: dict[str, Any]) -> list[str]:
         if error:
             warnings.append(f"{axis}の曲線を表示できません: {error}")
     history = record.get("history")
-    if isinstance(history, list) and history:
+    if isinstance(history, list) and history and record.get("method") != "sa":
         if any(isinstance(entry, dict) and entry.get("generation_complete") is False
                for entry in history):
             warnings.append("未完了世代のエントロピーは前の個体群の値である可能性があるため、省略します。")

@@ -1,0 +1,308 @@
+{
+  "recorded_jst": "2026-11-24T15:42:02.935581+09:00",
+  "purpose": "人工例とft06短試行による更新規則の監査",
+  "old_binary_sha256": "aebd003ddf682bcd0ce1338b206dbe52a93d3191f1bbe4a2eb965294a1608f32",
+  "new_binary_sha256": "10992d7586eeea67fba5a01a51306013855e54828f9b879de860ef940715574f",
+  "instance": "ft06",
+  "instance_sha256": "0cc5ca77665766f7829c20722a9439800ee2b34e8271ed9f0ca98c41b0c3ab3b",
+  "script_sha256": "325da6a64b5c895c10b602649b278e18ac11f1878b0bbd082c670e5beff32ea6",
+  "compiler_version": "g++.EXE (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0\nCopyright (C) 2018 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "flags": [
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-O2",
+    "-DNDEBUG",
+    "-static"
+  ],
+  "base_config": {
+    "method": "elite_pool_sa",
+    "initial_candidates": 4,
+    "archive_size": 8,
+    "active_chains": 4,
+    "sa_chunk_evaluations": 3,
+    "chain_lifetime_evaluations": 10,
+    "archive_band_size": 4,
+    "initial_archive_selection": "band_entropy",
+    "archive_selection": "band_entropy",
+    "crossover_rate": 1.0,
+    "mutation_rate": 1.0,
+    "max_evaluations": 650,
+    "time_limit_seconds": 0,
+    "stop_at_lower_bound": false,
+    "sa_initial_temperature": 10.0,
+    "sa_min_temperature": 0.01,
+    "log_interval": 100,
+    "log_best_improvements": true,
+    "pool_debug_snapshots": true
+  },
+  "synthetic_rank_examples": [
+    {
+      "candidates": 12,
+      "rule": "v1",
+      "branches": 8,
+      "distinct_archives": 8,
+      "worst_rank_frequencies": {
+        "12": 8
+      },
+      "worst_retained_branches": 8
+    },
+    {
+      "candidates": 12,
+      "rule": "v2",
+      "branches": 16384,
+      "distinct_archives": 120,
+      "worst_rank_frequencies": {
+        "8": 1536,
+        "9": 4608,
+        "10": 6144,
+        "11": 4096
+      },
+      "worst_retained_branches": 0
+    },
+    {
+      "candidates": 9,
+      "rule": "v2",
+      "branches": 128,
+      "distinct_archives": 8,
+      "worst_rank_frequencies": {
+        "8": 64,
+        "9": 64
+      },
+      "worst_retained_branches": 64
+    }
+  ],
+  "tied_worst_example": {
+    "candidate_makespans": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      11
+    ],
+    "rule": "v2",
+    "branches": 16384,
+    "worst_value_retained_branches": 4096
+  },
+  "short_cases": [
+    {
+      "initial_candidates": 12,
+      "seed": 0,
+      "selection": "band_entropy",
+      "old_wall_seconds": 1.220091899856925,
+      "old_v1_best": 58,
+      "runs": [
+        {
+          "rule": "band_whole_v1",
+          "best": 58,
+          "wall_seconds": 1.1271540001034737,
+          "evaluations": 650,
+          "initial_fingerprint": "55152ed90dc9723c",
+          "rounds": 56,
+          "identical_chunks_before_first_child": 24,
+          "counts": {
+            "neighbor_evaluations": 585,
+            "duplicate_entries": 91,
+            "entropy_bands": 392,
+            "chain_snapshots": 224,
+            "updates_with_tied_makespans": 55,
+            "parents_checked": 106
+          }
+        },
+        {
+          "rule": "band_selected_only_v2",
+          "best": 57,
+          "wall_seconds": 0.4843111999798566,
+          "evaluations": 650,
+          "initial_fingerprint": "55152ed90dc9723c",
+          "rounds": 56,
+          "identical_chunks_before_first_child": 24,
+          "counts": {
+            "neighbor_evaluations": 585,
+            "duplicate_entries": 106,
+            "entropy_bands": 378,
+            "chain_snapshots": 224,
+            "updates_with_tied_makespans": 53,
+            "at_or_under_capacity": 2,
+            "under_capacity": 0,
+            "parents_checked": 106
+          }
+        }
+      ],
+      "v1_regression_match": true
+    },
+    {
+      "initial_candidates": 12,
+      "seed": 0,
+      "selection": "band_random",
+      "old_wall_seconds": 0.5169078002218157,
+      "old_v1_best": 58,
+      "runs": [
+        {
+          "rule": "band_whole_v1",
+          "best": 58,
+          "wall_seconds": 0.530985499965027,
+          "evaluations": 650,
+          "initial_fingerprint": "55152ed90dc9723c",
+          "rounds": 56,
+          "identical_chunks_before_first_child": 24,
+          "counts": {
+            "neighbor_evaluations": 585,
+            "duplicate_entries": 109,
+            "entropy_bands": 7,
+            "chain_snapshots": 224,
+            "updates_with_tied_makespans": 55,
+            "random_bands": 385,
+            "parents_checked": 106
+          }
+        },
+        {
+          "rule": "band_selected_only_v2",
+          "best": 57,
+          "wall_seconds": 0.48494879994541407,
+          "evaluations": 650,
+          "initial_fingerprint": "55152ed90dc9723c",
+          "rounds": 56,
+          "identical_chunks_before_first_child": 24,
+          "counts": {
+            "neighbor_evaluations": 585,
+            "duplicate_entries": 142,
+            "entropy_bands": 7,
+            "chain_snapshots": 224,
+            "updates_with_tied_makespans": 27,
+            "random_bands": 189,
+            "at_or_under_capacity": 28,
+            "under_capacity": 0,
+            "all_rejected_rounds": 4,
+            "parents_checked": 106
+          }
+        }
+      ],
+      "v1_regression_match": true
+    },
+    {
+      "initial_candidates": 2,
+      "seed": 4,
+      "selection": "band_entropy",
+      "old_wall_seconds": 0.5901967999525368,
+      "old_v1_best": 59,
+      "runs": [
+        {
+          "rule": "band_whole_v1",
+          "best": 59,
+          "wall_seconds": 0.5536267999559641,
+          "evaluations": 650,
+          "initial_fingerprint": "9708061a99084426",
+          "rounds": 117,
+          "identical_chunks_before_first_child": 8,
+          "counts": {
+            "neighbor_evaluations": 590,
+            "duplicate_entries": 151,
+            "at_or_under_capacity": 44,
+            "under_capacity": 13,
+            "chain_snapshots": 234,
+            "all_rejected_rounds": 20,
+            "updates_with_tied_makespans": 73,
+            "entropy_bands": 511,
+            "parents_checked": 116
+          }
+        },
+        {
+          "rule": "band_selected_only_v2",
+          "best": 58,
+          "wall_seconds": 0.6243620000313967,
+          "evaluations": 650,
+          "initial_fingerprint": "9708061a99084426",
+          "rounds": 117,
+          "identical_chunks_before_first_child": 8,
+          "counts": {
+            "neighbor_evaluations": 590,
+            "duplicate_entries": 172,
+            "at_or_under_capacity": 37,
+            "under_capacity": 13,
+            "chain_snapshots": 234,
+            "all_rejected_rounds": 8,
+            "updates_with_tied_makespans": 80,
+            "entropy_bands": 560,
+            "parents_checked": 116
+          }
+        }
+      ],
+      "v1_regression_match": true
+    },
+    {
+      "initial_candidates": 2,
+      "seed": 4,
+      "selection": "band_random",
+      "old_wall_seconds": 0.5349906000774354,
+      "old_v1_best": 55,
+      "runs": [
+        {
+          "rule": "band_whole_v1",
+          "best": 55,
+          "wall_seconds": 0.5170009001158178,
+          "evaluations": 650,
+          "initial_fingerprint": "9708061a99084426",
+          "rounds": 117,
+          "identical_chunks_before_first_child": 8,
+          "counts": {
+            "neighbor_evaluations": 590,
+            "duplicate_entries": 178,
+            "at_or_under_capacity": 55,
+            "under_capacity": 13,
+            "chain_snapshots": 234,
+            "all_rejected_rounds": 24,
+            "updates_with_tied_makespans": 62,
+            "random_bands": 434,
+            "parents_checked": 116
+          }
+        },
+        {
+          "rule": "band_selected_only_v2",
+          "best": 55,
+          "wall_seconds": 0.494927299907431,
+          "evaluations": 650,
+          "initial_fingerprint": "9708061a99084426",
+          "rounds": 117,
+          "identical_chunks_before_first_child": 8,
+          "counts": {
+            "neighbor_evaluations": 590,
+            "duplicate_entries": 218,
+            "at_or_under_capacity": 81,
+            "under_capacity": 13,
+            "chain_snapshots": 234,
+            "all_rejected_rounds": 23,
+            "updates_with_tied_makespans": 36,
+            "random_bands": 252,
+            "parents_checked": 116
+          }
+        }
+      ],
+      "v1_regression_match": true
+    }
+  ],
+  "status": "passed",
+  "counts": {
+    "neighbor_evaluations": 4700,
+    "duplicate_entries": 1167,
+    "entropy_bands": 1855,
+    "chain_snapshots": 1832,
+    "updates_with_tied_makespans": 441,
+    "parents_checked": 888,
+    "at_or_under_capacity": 247,
+    "under_capacity": 52,
+    "random_bands": 1260,
+    "all_rejected_rounds": 79
+  },
+  "wall_seconds": 8.616817200090736
+}

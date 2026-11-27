@@ -1,0 +1,346 @@
+{
+  "date_jst": "2026-11-25T05:09:18.322465+09:00",
+  "analysis_seconds_before_writing_report": 120.63802529987879,
+  "script_sha256": "0f2bb55f1b3d7bbd15b025c3581bf2179bd884b5c186fccf4a245767a5fee08c",
+  "cohorts": {
+    "discovery": {
+      "manifest": "results/research_records/2026-11-20/entropy_elite_100k/manifest.json",
+      "manifest_sha256": "007004a268231227201c71ade5ea365233f1c496196515db8e2cadd134440bd1",
+      "seeds": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "instances": [
+        "la37",
+        "ta01js",
+        "ta35js",
+        "dmu03",
+        "ta12js",
+        "dmu15",
+        "dmu04",
+        "ta11js",
+        "dmu05",
+        "swv06",
+        "swv09",
+        "dmu13"
+      ],
+      "verified_raw_outputs": 480,
+      "all": {
+        "pairs": 240,
+        "wins": 150,
+        "ties": 1,
+        "losses": 89,
+        "h_gap": 11.693383168543832,
+        "random_gap": 12.402544917460956,
+        "delta_gap_pp": -0.7091617489171226,
+        "min": -9.021462349945436,
+        "q25": -2.273170161062413,
+        "median": -0.7860550226747822,
+        "q75": 0.800560235197443,
+        "max": 7.371601208459214,
+        "win_mean_pp": -2.217560102805346,
+        "loss_mean_pp": 1.8251145582100272,
+        "h_evaluations": 100001,
+        "random_evaluations": 100001,
+        "h_seconds": 6.206286649166667,
+        "random_seconds": 5.244364046666667,
+        "problem_wtl": [
+          11,
+          0,
+          1
+        ],
+        "delta_gap_pp_ci95": [
+          -1.0161080056648444,
+          -0.39144522018574035
+        ],
+        "delta_mean_h": 0.01730772463557917,
+        "delta_mean_h_ci95": [
+          0.016371934729577296,
+          0.018233461172315283
+        ]
+      }
+    },
+    "repeat": {
+      "manifest": "results/research_records/2026-11-24/friday_generational/manifest.json",
+      "manifest_sha256": "edbd5ca9cbe9669b9ceddebb0cd06145ecd1b0c3956f1300c22c6e00bab37e62",
+      "seeds": [
+        2026112700,
+        2026112701,
+        2026112702,
+        2026112703,
+        2026112704,
+        2026112705,
+        2026112706,
+        2026112707,
+        2026112708,
+        2026112709
+      ],
+      "instances": [
+        "la37",
+        "ta01js",
+        "ta35js",
+        "dmu03",
+        "ta12js",
+        "dmu15",
+        "dmu04",
+        "ta11js",
+        "dmu05",
+        "swv06",
+        "swv09",
+        "dmu13"
+      ],
+      "verified_raw_outputs": 240,
+      "all": {
+        "pairs": 120,
+        "wins": 73,
+        "ties": 0,
+        "losses": 47,
+        "h_gap": 11.71058475180275,
+        "random_gap": 12.464780889891419,
+        "delta_gap_pp": -0.7541961380886683,
+        "min": -7.190332326283986,
+        "q25": -2.215500352508309,
+        "median": -0.6883609079712447,
+        "q75": 0.689932553339732,
+        "max": 5.821665438467207,
+        "win_mean_pp": -2.2866262066303955,
+        "loss_mean_pp": 1.6259612024123113,
+        "h_evaluations": 100001,
+        "random_evaluations": 100001,
+        "h_seconds": 7.008514926666667,
+        "random_seconds": 6.0265697575,
+        "problem_wtl": [
+          11,
+          0,
+          1
+        ],
+        "delta_gap_pp_ci95": [
+          -1.1708974007389668,
+          -0.3355258732495762
+        ],
+        "delta_mean_h": 0.018363870519827588,
+        "delta_mean_h_ci95": [
+          0.017113589934205014,
+          0.01961204607995806
+        ]
+      }
+    },
+    "heldout": {
+      "manifest": "results/research_records/2026-11-24/friday_new_instances/manifest.json",
+      "manifest_sha256": "ba81caedc188ead0b20693511567411657b9d3ae9b54134faa6443b205c9858f",
+      "seeds": [
+        2026112700,
+        2026112701,
+        2026112702,
+        2026112703,
+        2026112704
+      ],
+      "instances": [
+        "ta10js",
+        "la23",
+        "la29",
+        "dmu08",
+        "ta20js",
+        "ta18js",
+        "yn3",
+        "ta22js"
+      ],
+      "verified_raw_outputs": 80,
+      "all": {
+        "pairs": 40,
+        "wins": 26,
+        "ties": 3,
+        "losses": 11,
+        "h_gap": 9.639313532155722,
+        "random_gap": 10.33649732305339,
+        "delta_gap_pp": -0.697183790897669,
+        "min": -6.379821958456974,
+        "q25": -2.1959541362566934,
+        "median": -0.6742518663188868,
+        "q75": 0.33399398666272706,
+        "max": 4.147982062780269,
+        "win_mean_pp": -2.0669819543351693,
+        "loss_mean_pp": 2.3503799251643316,
+        "h_evaluations": 100001,
+        "random_evaluations": 100001,
+        "h_seconds": 5.37957702,
+        "random_seconds": 4.77677274,
+        "problem_wtl": [
+          6,
+          0,
+          2
+        ],
+        "delta_gap_pp_ci95": [
+          -1.4100138382705858,
+          0.02621306147685642
+        ],
+        "delta_mean_h": 0.01700867718101471,
+        "delta_mean_h_ci95": [
+          0.015106960468333045,
+          0.018949953477449166
+        ]
+      }
+    },
+    "million": {
+      "manifest": "results/research_records/2026-11-24/friday_generational_long/manifest.json",
+      "manifest_sha256": "31e9b68149558e8bc563d58f96ff3b94ebbe95f74dd0aa4225ac6fa59b35c0fe",
+      "seeds": [
+        2026112700,
+        2026112701,
+        2026112702,
+        2026112703,
+        2026112704
+      ],
+      "instances": [
+        "la37",
+        "dmu03",
+        "dmu04",
+        "swv06"
+      ],
+      "verified_raw_outputs": 40,
+      "all": {
+        "pairs": 20,
+        "wins": 13,
+        "ties": 1,
+        "losses": 6,
+        "h_gap": 9.617547087214177,
+        "random_gap": 10.234746207994323,
+        "delta_gap_pp": -0.6171991207801464,
+        "min": -5.218956208758247,
+        "q25": -2.183249821045097,
+        "median": -0.6292873450121474,
+        "q75": 0.521786891248627,
+        "max": 4.87073810415886,
+        "win_mean_pp": -2.03627042113196,
+        "loss_mean_pp": 2.354588843185425,
+        "h_evaluations": 1000001,
+        "random_evaluations": 1000001,
+        "h_seconds": 51.6846013,
+        "random_seconds": 47.92224177,
+        "problem_wtl": [
+          2,
+          0,
+          2
+        ],
+        "delta_gap_pp_ci95": [
+          -1.5091492433319305,
+          0.3007754001347093
+        ]
+      }
+    },
+    "timed": {
+      "manifest": "results/research_records/2026-11-24/friday_equal_time/manifest.json",
+      "manifest_sha256": "1cf4ed5594c6a5322d5adb366e2a9faa630bee709ec8a8d78f5900e0c51c042a",
+      "seeds": [
+        2026112700,
+        2026112701,
+        2026112702,
+        2026112703,
+        2026112704
+      ],
+      "instances": [
+        "la37",
+        "dmu03",
+        "dmu04",
+        "swv06"
+      ],
+      "verified_raw_outputs": 40,
+      "all": {
+        "pairs": 20,
+        "wins": 9,
+        "ties": 0,
+        "losses": 11,
+        "h_gap": 11.926510489404125,
+        "random_gap": 12.225962064908545,
+        "delta_gap_pp": -0.2994515755044202,
+        "min": -4.919016196760648,
+        "q25": -1.7236744952501921,
+        "median": 0.46528274874731546,
+        "q75": 1.0252654705236175,
+        "max": 3.2222629073599407,
+        "win_mean_pp": -2.2681579514325083,
+        "loss_mean_pp": 1.3113081866185612,
+        "h_evaluations": 131511.35,
+        "random_evaluations": 156869.5,
+        "h_seconds": 3.00006268,
+        "random_seconds": 3.000071735,
+        "problem_wtl": [
+          3,
+          0,
+          1
+        ],
+        "delta_gap_pp_ci95": [
+          -1.2213344990738264,
+          0.52828915731253
+        ]
+      }
+    }
+  },
+  "without_swv06": {
+    "pairs": 15,
+    "wins": 8,
+    "ties": 1,
+    "losses": 6,
+    "h_gap": 8.040352724963833,
+    "random_gap": 7.971463250331164,
+    "delta_gap_pp": 0.06888947463267012,
+    "min": -3.2971150243536904,
+    "q25": -1.8712549075399374,
+    "median": -0.35790980672870454,
+    "q75": 1.5012815818381542,
+    "max": 4.87073810415886,
+    "win_mean_pp": -1.6367738674528125,
+    "loss_mean_pp": 2.354588843185425,
+    "h_evaluations": 1000001,
+    "random_evaluations": 1000001,
+    "h_seconds": 50.819749540000004,
+    "random_seconds": 45.68408813333333,
+    "problem_wtl": [
+      1,
+      0,
+      2
+    ],
+    "delta_gap_pp_ci95": [
+      -1.0094056602045265,
+      1.2229604322611674
+    ]
+  },
+  "swv06_contribution": -0.6688662267546489,
+  "historical_batch_runs": {
+    "friday_generational": 360,
+    "friday_new_instances": 80,
+    "friday_generational_long": 60,
+    "friday_equal_time": 60,
+    "friday_matched_band_1m": 90,
+    "friday_critical_entropy": 60,
+    "friday_critical_transfer": 120
+  },
+  "paired_gap_sign": "H minus same-band random",
+  "bootstrap": {
+    "numpy_version": "2.1.3",
+    "rng_seed": 112427,
+    "repeats": 20000,
+    "rng": "default_rng/PCG64",
+    "unit": "問題固定、各問題内で対応seedを復元抽出。問題等重み。",
+    "quantile": "linear"
+  },
+  "figure": "../figures/historical_gap.png"
+}

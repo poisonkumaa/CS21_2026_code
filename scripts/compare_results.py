@@ -9,8 +9,9 @@ import statistics
 import sys
 from typing import Any
 
-from common import (file_hash, is_finite_number, is_int, json_hash, read_json,
+from common import (ROOT, file_hash, is_finite_number, is_int, json_hash, read_json,
                     resolve_path, success_errors, utc_now, write_json)
+from research_records import reserve_dated_directory
 from cli_ja import JapaneseArgumentParser, format_error
 
 
@@ -491,17 +492,21 @@ def render_plot(report: dict[str, Any], output_dir: Path) -> None:
         instance_axis.grid(axis="y", alpha=0.2)
         difference_axis.grid(axis="x", alpha=0.2)
     figure.suptitle("JSSP: GA / Periodic SA / Entropy SA\nComplete matched triplets; descriptive comparison, no confidence intervals", fontsize=17)
-    figure.savefig(output_dir / "comparison.png", dpi=220, facecolor="white")
-    figure.savefig(output_dir / "comparison.svg", facecolor="white")
-    plt.close(figure)
+    try:
+        for suffix in ("png", "svg"):
+            with (output_dir / f"comparison.{suffix}").open("xb") as image:
+                figure.savefig(image, format=suffix, dpi=220, facecolor="white")
+    finally:
+        plt.close(figure)
 
 
-def compare(input_dirs: list[Path], output_dir: Path) -> dict[str, Any]:
+def compare(input_dirs: list[Path], output_dir: Path | None = None) -> dict[str, Any]:
     inputs = [resolve_path(path) for path in input_dirs]
-    output_dir = resolve_path(output_dir)
+    parent = ROOT / "visualizer/output/research_records"
+    destination = resolve_path(output_dir) if output_dir is not None else parent
     if len(set(inputs)) != len(inputs):
         raise ValueError("同じ入力ディレクトリが複数回指定されています")
-    if any(output_dir == path or output_dir.is_relative_to(path) for path in inputs):
+    if any(destination == path or destination.is_relative_to(path) for path in inputs):
         raise ValueError("比較結果の出力先は、入力実験ディレクトリの外に指定してください")
     datasets = [analyze_directory(path) for path in inputs]
     reference_versions: dict[str, dict[str, Any]] = defaultdict(dict)
@@ -517,13 +522,19 @@ def compare(input_dirs: list[Path], output_dir: Path) -> dict[str, Any]:
         "reference_conflicts": {name: list(values.values()) for name, values in reference_versions.items() if len(values) > 1},
         "experiments": datasets,
     }
-    output_dir.mkdir(parents=True, exist_ok=True)
+    if output_dir is None:
+        output_dir = reserve_dated_directory(parent, "comparison")
+    else:
+        output_dir = destination
+        output_dir.mkdir(parents=True, exist_ok=True)
     for name in ("comparison.json", "comparison.md", "comparison.png", "comparison.svg"):
         target = output_dir / name
-        if target.is_symlink() or (target.exists() and target.stat().st_nlink > 1):
-            raise ValueError(f"リンクされた出力ファイルへの上書きはできません: {target}")
-    write_json(output_dir / "comparison.json", report, overwrite=True)
-    (output_dir / "comparison.md").write_text(markdown_report(report), encoding="utf-8")
+        if target.is_symlink() or target.exists():
+            raise ValueError(f"既存の比較記録があります。新しい保存先を指定するか、--output-dirを省略してください：{target}")
+    report["output_directory"] = str(output_dir)
+    write_json(output_dir / "comparison.json", report)
+    with (output_dir / "comparison.md").open("x", encoding="utf-8") as handle:
+        handle.write(markdown_report(report))
     render_plot(report, output_dir)
     return report
 
@@ -531,11 +542,12 @@ def compare(input_dirs: list[Path], output_dir: Path) -> dict[str, Any]:
 def main() -> int:
     parser = JapaneseArgumentParser(description="同じ問題・seedで3手法の結果が揃う組を比較します。異なる予算は分けて集計します。")
     parser.add_argument("--input-dir", nargs="+", required=True, help="比較する実験結果ディレクトリ（複数指定可）")
-    parser.add_argument("--output-dir", required=True, help="比較JSON・説明文・図の保存先")
+    parser.add_argument("--output-dir", help="比較JSON・説明文・図の保存先。省略時はvisualizer/output/research_recordsの日付別フォルダに保存します")
     arguments = parser.parse_args()
     try:
-        report = compare([Path(path) for path in arguments.input_dir], Path(arguments.output_dir))
-        print(f"comparison.json・comparison.md・comparison.png・comparison.svgを保存しました: {resolve_path(arguments.output_dir)}")
+        report = compare([Path(path) for path in arguments.input_dir],
+                         Path(arguments.output_dir) if arguments.output_dir else None)
+        print(f"comparison.json・comparison.md・comparison.png・comparison.svgを保存しました: {report['output_directory']}")
         for dataset in report["experiments"]:
             quality = dataset["quality"]
             print(f"{dataset['budget']['label']}: 3手法の結果が揃った組は {quality['complete_triplets']} / {quality['expected_triplets']} 組です")

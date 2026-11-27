@@ -1,0 +1,223 @@
+{
+  "method": "Independent run JSON field extraction; H integrated from jumps after completed initialization; paired per seed then equal weight per problem.",
+  "counted": "For each completed post-initial archive update C = 1 + preceding archive_size + proposals - gate_rejected - duplicates. For C>8, consume entire bands of min(4, pending-r+1), starting with C-1 pending candidates and 7 non-global slots. Count potential choices, not necessarily a different random vs entropy outcome.",
+  "started_jst": "2026-11-24T15:05:47.504991+09:00",
+  "finished_jst": "2026-11-24T15:05:54.736179+09:00",
+  "wall_seconds": 7.227041600039229,
+  "phases": {
+    "main": {
+      "trials": 960,
+      "initial_agree": 240,
+      "equalweight_gap": {
+        "elite_sa_random": 14.380925912636476,
+        "elite_multistart_continuous": 11.353747071677242,
+        "elite_sa_entropy": 14.38432330099005,
+        "single_sa": 9.700071943568776
+      },
+      "mean_h": {
+        "elite_sa_random": 0.2853690931967243,
+        "elite_multistart_continuous": 0.33911396883391337,
+        "elite_sa_entropy": 0.3002128697044488
+      },
+      "mean_evaluations": {
+        "elite_sa_random": 100000,
+        "elite_multistart_continuous": 100000,
+        "elite_sa_entropy": 100000,
+        "single_sa": 100000
+      },
+      "pairs": [
+        105,
+        34,
+        101
+      ],
+      "problem_pairs": [
+        6,
+        0,
+        6
+      ],
+      "by_problem": {
+        "dmu03": [
+          0.4210911753936287,
+          0.013409961815070776,
+          8,
+          1,
+          11
+        ],
+        "dmu04": [
+          0.10490820532034358,
+          0.013631957695607533,
+          11,
+          0,
+          9
+        ],
+        "dmu05": [
+          -0.22371771553292047,
+          0.010375366100827213,
+          11,
+          1,
+          8
+        ],
+        "dmu13": [
+          -0.30154849225753805,
+          0.009761292658670939,
+          10,
+          3,
+          7
+        ],
+        "dmu15": [
+          0.21986239904277446,
+          0.007505458257094472,
+          7,
+          1,
+          12
+        ],
+        "la37": [
+          -0.042949176807446456,
+          0.01271676972049036,
+          7,
+          6,
+          7
+        ],
+        "swv06": [
+          -0.02399520095981007,
+          0.03958966833053529,
+          7,
+          4,
+          9
+        ],
+        "swv09": [
+          0.11782477341389778,
+          0.02394439660845947,
+          10,
+          3,
+          7
+        ],
+        "ta01js": [
+          -0.15434606011372587,
+          0.012174170512278778,
+          11,
+          4,
+          5
+        ],
+        "ta11js": [
+          0.025792188651435576,
+          0.013882666406726082,
+          7,
+          6,
+          7
+        ],
+        "ta12js": [
+          -0.1719092904169698,
+          0.01030720275863312,
+          7,
+          3,
+          10
+        ],
+        "ta35js": [
+          0.06975585450921695,
+          0.010826407228299643,
+          9,
+          2,
+          9
+        ]
+      },
+      "selection_opportunities": {
+        "elite_sa_random": {
+          "completed_updates": 57360,
+          "candidate_count_sum": 638099,
+          "retained_slots_all": 458880,
+          "retained_slots_excluding_global": 401520,
+          "rounds_with_choices": 57354,
+          "nontrivial_selection_slots": 74688,
+          "rounds_save_all": 6
+        },
+        "elite_sa_entropy": {
+          "completed_updates": 57360,
+          "candidate_count_sum": 661611,
+          "retained_slots_all": 458880,
+          "retained_slots_excluding_global": 401520,
+          "rounds_with_choices": 57348,
+          "nontrivial_selection_slots": 91884,
+          "rounds_save_all": 12
+        }
+      },
+      "manifest_sha256": "ac0d91599e42146f8e858220e184e368fc0a9b03dfbce452cc87f3ad8cf6a8a3",
+      "summary_sha256": "a81d5fcf6ce4494574046160087ca6646b074512fd7dd40e0d3502077da4dbd1"
+    },
+    "time": {
+      "trials": 60,
+      "initial_agree": 15,
+      "equalweight_gap": {
+        "elite_sa_random": 12.661170231566047,
+        "elite_multistart_continuous": 10.278188363845915,
+        "elite_sa_entropy": 13.329879322342274,
+        "single_sa": 9.601884686021107
+      },
+      "mean_h": {
+        "elite_sa_random": 0.25863225273572266,
+        "elite_multistart_continuous": 0.30359904749987754,
+        "elite_sa_entropy": 0.27149244788850774
+      },
+      "mean_evaluations": {
+        "elite_sa_random": 91392,
+        "elite_multistart_continuous": 100013.46666666666,
+        "elite_sa_entropy": 91655.2,
+        "single_sa": 106979.6
+      },
+      "pairs": [
+        4,
+        4,
+        7
+      ],
+      "problem_pairs": [
+        1,
+        0,
+        2
+      ],
+      "by_problem": {
+        "dmu03": [
+          0.32222629073599335,
+          0.011644784253531704,
+          2,
+          1,
+          2
+        ],
+        "dmu13": [
+          -0.005433306166801799,
+          0.012327339857899178,
+          1,
+          3,
+          1
+        ],
+        "la37": [
+          1.689334287759485,
+          0.014608461346924295,
+          1,
+          0,
+          4
+        ]
+      },
+      "selection_opportunities": {
+        "elite_sa_random": {
+          "completed_updates": 3269,
+          "candidate_count_sum": 36319,
+          "retained_slots_all": 26152,
+          "retained_slots_excluding_global": 22883,
+          "rounds_with_choices": 3269,
+          "nontrivial_selection_slots": 4199
+        },
+        "elite_sa_entropy": {
+          "completed_updates": 3275,
+          "candidate_count_sum": 37663,
+          "retained_slots_all": 26200,
+          "retained_slots_excluding_global": 22925,
+          "rounds_with_choices": 3274,
+          "nontrivial_selection_slots": 5152,
+          "rounds_save_all": 1
+        }
+      },
+      "manifest_sha256": "534934c5f0956ffb1f89ef058c3d0feee92fd7ed480ec6e8c1d1ebad0e5f0642",
+      "summary_sha256": "29cc691555b322101b2809e30a8ec0cc7c0714698850cd8394719398dbbfde10"
+    }
+  }
+}

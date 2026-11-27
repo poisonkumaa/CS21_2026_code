@@ -1,0 +1,25 @@
+{
+  "verified_jst": "2026-11-24T15:09:07.513906+09:00",
+  "seconds": 14.319511000066996,
+  "source_manifest_sha256": "ac0d91599e42146f8e858220e184e368fc0a9b03dfbce452cc87f3ad8cf6a8a3",
+  "methods": {
+    "elite_sa_entropy": {
+      "runs": 240,
+      "completed_updates": 57360,
+      "updates_differing_from_initial_worst": 0,
+      "recorded_archives_without_eight_distinct_orders": 0,
+      "initial_worst_mean_gap": 29.570498762296655,
+      "maximum_unique_candidates": 12,
+      "minimum_unique_candidates": 8
+    },
+    "elite_sa_random": {
+      "runs": 240,
+      "completed_updates": 57360,
+      "updates_differing_from_initial_worst": 0,
+      "recorded_archives_without_eight_distinct_orders": 0,
+      "initial_worst_mean_gap": 29.570498762296655,
+      "maximum_unique_candidates": 12,
+      "minimum_unique_candidates": 8
+    }
+  }
+}

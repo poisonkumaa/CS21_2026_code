@@ -56,7 +56,8 @@ def read_instance(path):
 
 def without_timings(value):
     if isinstance(value, dict):
-        timing_fields = {"process_seconds", "elapsed_seconds", "ga_seconds", "sa_seconds"}
+        timing_fields = {"process_seconds", "elapsed_seconds", "ga_seconds", "sa_seconds",
+                         "elapsed_seconds_before", "elapsed_seconds_after", "duration_seconds"}
         return {key: without_timings(item) for key, item in value.items() if key not in timing_fields}
     if isinstance(value, list):
         return [without_timings(item) for item in value]
@@ -397,6 +398,92 @@ class SolverIntegrationTests(unittest.TestCase):
         ])
         self.assert_error(process)
         self.assertEqual(config.read_bytes(), original)
+
+    def plateau_run(self, settings):
+        process = self.invoke({"max_generations": 1000, **settings})
+        self.assertEqual(process.returncode, 0, process.stderr)
+        result = self.parse_json(process.stdout)
+        self.assert_schedule(result, FT06)
+        return result
+
+    def test_best_improvements_match_independent_budget_cutoffs(self):
+        for method in ("ga", "ga_entropy_sa", "ga_periodic_sa", "sa"):
+            with self.subTest(method=method):
+                cfg = {"method": method, "log_interval": 15}
+                if method == "sa":
+                    cfg["sa_cooling_evaluations"] = 32
+                measured = self.plateau_run({**cfg, "max_evaluations": 32, "log_best_improvements": True})
+                expected = []
+                for evaluations in range(1, 33):
+                    baseline = self.plateau_run({**cfg, "max_evaluations": evaluations})
+                    self.assertNotIn("best_improvements", baseline)
+                    best = baseline["result"]["makespan"]
+                    if not expected or best < expected[-1]["makespan"]:
+                        expected.append({"evaluations": evaluations, "makespan": best})
+                self.assertEqual(measured["best_improvements"], expected)
+                self.assertEqual(measured["chromosome"], baseline["chromosome"])
+
+    def test_plateau_first_met_with_same_trajectory_and_budget_tie(self):
+        for method in ("ga", "ga_periodic_sa", "ga_entropy_sa", "sa"):
+            with self.subTest(method=method):
+                cfg = {"method": method, "max_evaluations": 400, "log_best_improvements": True}
+                if method == "sa":
+                    cfg["sa_cooling_evaluations"] = 200
+                full = self.plateau_run(cfg)
+                updates = [p["evaluations"] for p in full["best_improvements"]]
+                min_evals, patience = 70, 16
+                stop = next(e for e in range(min_evals, 401)
+                            if e - max(p for p in updates if p <= e) >= patience)
+                trial = {**cfg, "plateau_min_evaluations": min_evals,
+                         "plateau_patience_evaluations": patience}
+                for cap in (stop, 400):
+                    result = self.plateau_run({**trial, "max_evaluations": cap})
+                    self.assertEqual(result["result"]["termination_reason"], "plateau")
+                    self.assertEqual(result["budget"]["evaluations"], stop)
+                    self.assertEqual(result["best_improvements"],
+                                     [p for p in full["best_improvements"] if p["evaluations"] <= stop])
+                short = self.plateau_run({**trial, "max_evaluations": stop - 1})
+                self.assertEqual(short["result"]["termination_reason"], "evaluation_limit")
+
+    def test_pinned_cooling_preserves_legacy_prefix_and_holds_minimum(self):
+        cfg = {"method": "sa", "max_evaluations": 37, "sa_min_temperature": 0.125}
+        baseline = self.plateau_run(cfg)
+        extended = self.plateau_run({**cfg, "max_evaluations": 81, "sa_cooling_evaluations": 37})
+        self.assertEqual(extended["diagnostics"]["cooling_schedule"], "geometric_fixed_horizon")
+        self.assertEqual(without_timings(baseline["history"]), without_timings(extended["history"][:37]))
+        for row in extended["history"][36:]:
+            self.assertEqual((row["sa_temperature"], row["sa_progress"]), (0.125, 1))
+        for horizon in (1, 2):
+            result = self.plateau_run({**cfg, "sa_cooling_evaluations": horizon})
+            self.assertTrue(all(h["sa_temperature"] == 0.125 for h in result["history"][1:]))
+
+    def test_elite_selection_controls(self):
+        base = dict(method="ga_periodic_sa", population_size=16, elite_count=4,
+                    max_generations=30, sa_interval=5, log_best_improvements=True)
+        observed = []
+        for mode in ("fitness", "band_random", "band_entropy"):
+            run = self.successful(self.invoke({**base, "elite_selection": mode, "elite_band_size": 1}))
+            observed.append((run["best_improvements"], run["chromosome"], without_timings(run["history"])))
+        self.assertEqual(observed[0], observed[1])
+        self.assertEqual(observed[0], observed[2])
+        config = dict(base, elite_selection="band_entropy", elite_band_size=4)
+        a = self.successful(self.invoke(config))
+        b = self.successful(self.invoke(config))
+        self.assertEqual(without_timings(a["history"]), without_timings(b["history"]))
+        counts = a["elite_selection_counts"]
+        self.assertEqual(counts["band_decisions"], 3 * 30)
+        self.assertGreater(counts["strict_gain_over_first"], 0)
+        for changes in ({"elite_band_size": 6}, {"elite_selection": "unknown"}, {"method": "sa"}):
+            self.assert_error(self.invoke({**config, **changes}))
+
+    def test_invalid_plateau_settings(self):
+        for cfg in ({"log_best_improvements": 1}, {"sa_cooling_evaluations": 17},
+                    {"method": "sa", "sa_cooling_evaluations": -2},
+                    {"method": "sa", "time_limit_seconds": 1, "sa_cooling_evaluations": 17},
+                    {"plateau_patience_evaluations": -1}, {"plateau_min_evaluations": 14},
+                    {"time_limit_seconds": 0.5, "plateau_patience_evaluations": 3}):
+            with self.subTest(cfg=cfg):
+                self.assert_error(self.invoke(cfg))
 
     def test_force_cannot_overwrite_input_through_hardlink_alias(self):
         instance = self.work / "hardlink_source.txt"

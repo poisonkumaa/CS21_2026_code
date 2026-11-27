@@ -5,11 +5,12 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from compare_results import METHODS, analyze_directory, markdown_report  # noqa: E402
+from compare_results import METHODS, analyze_directory, compare, markdown_report  # noqa: E402
 
 
 class ComparisonTests(unittest.TestCase):
@@ -130,6 +131,25 @@ class ComparisonTests(unittest.TestCase):
         text = markdown_report({"experiments": [result], "reference_conflicts": {}})
         self.assertIn("固定参照値", text)
         self.assertIn("標本SD", text)
+
+    def test_comparison_keeps_existing_records_and_allocates_a_new_default(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            existing = base / "report"
+            existing.mkdir()
+            image = existing / "comparison.png"
+            image.write_bytes(b"old image")
+            with self.assertRaisesRegex(ValueError, "既存の比較記録"):
+                compare([self.directory], existing)
+            self.assertEqual(image.read_bytes(), b"old image")
+            self.assertFalse((existing / "comparison.json").exists())
+            with patch("compare_results.ROOT", base), patch("compare_results.render_plot"):
+                first = Path(compare([self.directory])["output_directory"])
+                contents = (first / "comparison.json").read_bytes()
+                second = Path(compare([self.directory])["output_directory"])
+            self.assertEqual(first.parent, second.parent)
+            self.assertEqual(second.name, first.name + "-002")
+            self.assertEqual(contents, (first / "comparison.json").read_bytes())
 
 
 if __name__ == "__main__":

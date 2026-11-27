@@ -29,6 +29,11 @@ std::string validate_schedule(const Instance& instance, const Individual& indivi
 double normalized_entropy(const Instance& instance,
                           const std::vector<Individual>& population);
 
+// Machine/job-pair order of one feasible decoded individual, in the same
+// machine, first-job, second-job order as normalized_entropy().
+std::vector<unsigned char> machine_order_bits(const Instance& instance,
+                                             const Individual& individual);
+
 // Maximum job workload / machine workload; a valid makespan lower bound.
 Time lower_bound(const Instance& instance);
 

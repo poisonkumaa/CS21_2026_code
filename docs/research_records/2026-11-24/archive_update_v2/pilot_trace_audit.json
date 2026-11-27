@@ -1,0 +1,357 @@
+{
+  "recorded_jst": "2026-11-24T15:45:52.606028+09:00",
+  "audit_seconds": 5.50121959997341,
+  "audit": {
+    "same_initial_state_groups": 15,
+    "reproduced_v1_trials": 30,
+    "old_binary_sha256": "aebd003ddf682bcd0ce1338b206dbe52a93d3191f1bbe4a2eb965294a1608f32",
+    "new_binary_sha256": "10992d7586eeea67fba5a01a51306013855e54828f9b879de860ef940715574f",
+    "compiler": {
+      "path": "C:\\Users\\dokuk\\mingw64\\bin\\g++.EXE",
+      "version": "g++.EXE (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0\nCopyright (C) 2018 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+    },
+    "flags": [
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Wshadow",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "-O2",
+      "-DNDEBUG",
+      "-static"
+    ],
+    "trials": [
+      {
+        "instance": "dmu03",
+        "seed": 104,
+        "variant": "v1_random",
+        "makespan": 3108,
+        "strict_updates": 40,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "c9ed50073d6c5175674325433ef736c98b71206c9101f657af32af198aff9f49",
+        "diagnostic_sha256": "7ba09e6f7be959900aadba9fa2e7d09f339cebfdf83bb9109cafed126ced52f1"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 102,
+        "variant": "v1_entropy",
+        "makespan": 3126,
+        "strict_updates": 32,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "024aa3746749deed9101748f1e5ce6d45a5432831ced3fe001f6bb33bf9dfce1",
+        "diagnostic_sha256": "43afa39b6655cf0cc83f5e73bf170440f3d27be374bc11b026d084c1b0449b86"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 100,
+        "variant": "v1_entropy",
+        "makespan": 3128,
+        "strict_updates": 43,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "ae12ac233d843e0d01f42e4016122bde156757d8f4d7aa5c3c23eb6a5f91b1b8",
+        "diagnostic_sha256": "09d3f25fb778bc1d35ba4bc062158935765a94c3e31b39223d52970cf9f6f3e2"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 100,
+        "variant": "v1_random",
+        "makespan": 3160,
+        "strict_updates": 40,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "775c51841f37aed1362f3496d03751fc05c7f7d172118f6a0db0a075052e88dc",
+        "diagnostic_sha256": "f31f7e2e9e92ac36baa9bac6b4365b0be867eeb45989f7fd7156557b87c89cda"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 102,
+        "variant": "v1_random",
+        "makespan": 3134,
+        "strict_updates": 30,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "a841e9ef0bed206f07f996afee9d16d20a0caf9d494a2b0033af78d3f65d8f2d",
+        "diagnostic_sha256": "92c9de393d291a6bf9aaefb7877b151c40adad15e4cba859e51fa8a7dbc32dd7"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 103,
+        "variant": "v1_random",
+        "makespan": 4259,
+        "strict_updates": 36,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "9e8bd2781ea85c607b915c37454057b99beb768879666248503faa50f3d71993",
+        "diagnostic_sha256": "a36514724ee246436cb6abe93d186a6b57fbfb4560217e3a334781eb323a294d"
+      },
+      {
+        "instance": "la37",
+        "seed": 104,
+        "variant": "v1_entropy",
+        "makespan": 1512,
+        "strict_updates": 31,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "e37c838f29afc4738a2e56c0cd11083bbd346ba763d8fc28b0f0eb28f3d91d2f",
+        "diagnostic_sha256": "a6de2ea33b3485d6ac3e0f5a5a74ad93a37a1f518cc0c305bf7981459dd9c55b"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 102,
+        "variant": "v1_entropy",
+        "makespan": 4300,
+        "strict_updates": 46,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "faf1d7672ecbf49348da3dde52867f65b3db2f0fa7061f7820a911e2fa2a8e5e",
+        "diagnostic_sha256": "e6e80dc98faffd5f675b5060b57a5f4c152a81cf181df79cb2d56f3a1771fb3e"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 103,
+        "variant": "v1_random",
+        "makespan": 3099,
+        "strict_updates": 39,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "e04c668777b8a9ed53d03eef8fd7d7aa2077ea496960c5524b4960e495f13788",
+        "diagnostic_sha256": "673108b1bff05ecdb248e9e4bea0d54b2c05ac46f14b27797e0b8d59a156c2f0"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 104,
+        "variant": "v1_entropy",
+        "makespan": 3054,
+        "strict_updates": 43,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "83a9efac7c27cf237753b597b288d1e05e9d81c21d9b8c6e0821342b55672bfd",
+        "diagnostic_sha256": "0c358ffbc223568ce4c8b50e5060c0f8f955fa20d71be3e8126481fcc6032592"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 102,
+        "variant": "v1_random",
+        "makespan": 4273,
+        "strict_updates": 50,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "cccd81b851b834d2fcab73859b7522909fe6631e87b8ddc8be097740dc304699",
+        "diagnostic_sha256": "f2fbe57b6966b9a3c91cbae5967fce6a818bc1080c2bbadc40b616822c97cbb4"
+      },
+      {
+        "instance": "la37",
+        "seed": 103,
+        "variant": "v1_random",
+        "makespan": 1478,
+        "strict_updates": 37,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "18b4e304aabfeb0875399d03f4df9cb79035eb5989569845c4e15410080ec1c7",
+        "diagnostic_sha256": "5622e0ef796d67ed08a273f399ef4121bb53a19fbe80cd4dc59dd1e955d15f90"
+      },
+      {
+        "instance": "la37",
+        "seed": 100,
+        "variant": "v1_random",
+        "makespan": 1486,
+        "strict_updates": 37,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "d173eb9447c2179b766dd1f080219d058625a6a0100d455af67d6dfdc47a77ce",
+        "diagnostic_sha256": "6547a99b7776bda51181d62a859adc8661cfdba8b047db155fe29259dd969125"
+      },
+      {
+        "instance": "la37",
+        "seed": 102,
+        "variant": "v1_random",
+        "makespan": 1513,
+        "strict_updates": 33,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "9b8924da26c25e6b57d001d7087dd0b602bb0d6b6d15fb08fa7d5897e475d8a4",
+        "diagnostic_sha256": "8dd07d93fe155bcb6e65287604fb1bbaec0718aa1117ab015dea81ff24402f66"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 101,
+        "variant": "v1_entropy",
+        "makespan": 3142,
+        "strict_updates": 31,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "e62937b6f613080f298103c3162afa4b24bb6e006b4ffcc3b8d6e35ddaf6af7e",
+        "diagnostic_sha256": "07243e28fd70c4fd428936d2a4154d20f9021fd843b96561c7a53abfa02449f2"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 104,
+        "variant": "v1_entropy",
+        "makespan": 4334,
+        "strict_updates": 44,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "fb0db55febad5d988ca569a9ee1822c2388d50bb6de0121568e319e57e98aaad",
+        "diagnostic_sha256": "10ca9fa5f2b226de71236bc6ad50fe32f3bbd6528b6ed8ad95156d3698477f21"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 103,
+        "variant": "v1_entropy",
+        "makespan": 4264,
+        "strict_updates": 37,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "3d5ad424bf091916717775ead59368543b2fb13288e55b29cac6e24d3c021016",
+        "diagnostic_sha256": "2d2302d5245dc5b682bde878aec5a89be7207c5d0e69df9faad4aa42292f4cea"
+      },
+      {
+        "instance": "la37",
+        "seed": 101,
+        "variant": "v1_entropy",
+        "makespan": 1527,
+        "strict_updates": 22,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "b87d5fe3938082a77bbad7b35cedcc4d1932888af05b946e35bc3b83ccef0535",
+        "diagnostic_sha256": "3ee83f66c00baa680d77ac35ae40a5f49374be386660f5c793bcf7196b4765d8"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 100,
+        "variant": "v1_entropy",
+        "makespan": 4300,
+        "strict_updates": 44,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "f838441686a0c94dffe2287125b6c3cb28e90e01764d1f1e06e36e76b424a23e",
+        "diagnostic_sha256": "b8920209024f6d77d0f39b03e783107df89348e0452c5b8318cb9e87c1d4d792"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 101,
+        "variant": "v1_entropy",
+        "makespan": 4317,
+        "strict_updates": 42,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "2f9d63e644fdd76c84e3e24b8c63d59b63e292be2db22f810639f05e837fed60",
+        "diagnostic_sha256": "ac9a46d0aa368388db0a193d7e71ba0bb7287b05e65bc47d5362d3dd63f63084"
+      },
+      {
+        "instance": "la37",
+        "seed": 100,
+        "variant": "v1_entropy",
+        "makespan": 1469,
+        "strict_updates": 38,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "f41d522d763f3110ce10137d7850d3fd8b3447077593d606b9b1727ba08c1b03",
+        "diagnostic_sha256": "35ed17ef20dec8af656ace58809f1577d2d352c1452dd83bad99a8b51fb94c90"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 101,
+        "variant": "v1_random",
+        "makespan": 3120,
+        "strict_updates": 32,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "4c2d8b8be96bd5b3027aed35ab280e0531565e483f20923957d454d3e1c0a6bf",
+        "diagnostic_sha256": "ee979148d9078acc9e867a8183c9e47d78cd11574fc97c754a5c089ddfa9d50b"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 101,
+        "variant": "v1_random",
+        "makespan": 4279,
+        "strict_updates": 43,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "6f105a31b1ccc26b62052afc81a38b4675fba2c654f4b772f2900eb5bdef8a2c",
+        "diagnostic_sha256": "533cc1a641c03996942ae0880cc309b26839866b6c380229a394034eedb44386"
+      },
+      {
+        "instance": "la37",
+        "seed": 101,
+        "variant": "v1_random",
+        "makespan": 1472,
+        "strict_updates": 28,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "75e6dc375f3767e0de5e6f8b25e06810ad2643b525318b2da9debf5b7eab058c",
+        "diagnostic_sha256": "a1a1aa168bc0821cde0f94bc4f7c07187c4b8d9f5fba718a2bd1ae9e98e4787b"
+      },
+      {
+        "instance": "la37",
+        "seed": 104,
+        "variant": "v1_random",
+        "makespan": 1492,
+        "strict_updates": 36,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "1b604ea0c969473c63fbf2369c0d35e9b5ab2619218526ae130cbb03780376af",
+        "diagnostic_sha256": "13df060d6c63115f40d8dbca3086823ae381e78b862a4939b25c8f18aa062f23"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 104,
+        "variant": "v1_random",
+        "makespan": 4319,
+        "strict_updates": 45,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "dfba4a36c1ce0d4e7275ae9b9c4ae1da4087faf33df64de8501bdb6a4e90318e",
+        "diagnostic_sha256": "183dc07abb17e5c069e3c49ceb4df8a369bd06fd77399226e864785964ee1fdd"
+      },
+      {
+        "instance": "la37",
+        "seed": 102,
+        "variant": "v1_entropy",
+        "makespan": 1520,
+        "strict_updates": 32,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "8a98cab8aab70221f2686c4e0ee03165900d10248ba249be1b448988850411c5",
+        "diagnostic_sha256": "8810d6323325e880d6b6b5540d2c767e82dd6b30e88641c6d823ff19f2caa99f"
+      },
+      {
+        "instance": "la37",
+        "seed": 103,
+        "variant": "v1_entropy",
+        "makespan": 1520,
+        "strict_updates": 31,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "b4b38ce86ca9766eeffd8012fc8001d2633e2860fdc8edb7507e8e7d7e67875c",
+        "diagnostic_sha256": "52c47fbb8c606422a9b0299d9795db9809bfe4b0af8c880822dbf6effddca463"
+      },
+      {
+        "instance": "dmu03",
+        "seed": 103,
+        "variant": "v1_entropy",
+        "makespan": 3096,
+        "strict_updates": 36,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "c0b95bf4adb3d323191deda8a3171c8ddbb7bc9eb2e62a9637a356e2c0beb7fc",
+        "diagnostic_sha256": "c4036ba0361867579f053c72f2e1c86d0d77fb6e5058f80e0edb623b47931d41"
+      },
+      {
+        "instance": "dmu13",
+        "seed": 100,
+        "variant": "v1_random",
+        "makespan": 4328,
+        "strict_updates": 43,
+        "checked_archive_snapshots": 240,
+        "chunks": 1000,
+        "archive_sha256": "da7462f6148253749dc921eeb32861549a0c54e2ae775ddf64842b26c9d2db1a",
+        "diagnostic_sha256": "436368bc9bbe34ffa15d8531f90bb0d6269d3b393664a99781dd553f90e48797"
+      }
+    ]
+  }
+}

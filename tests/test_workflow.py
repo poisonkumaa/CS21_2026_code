@@ -10,14 +10,17 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from aggregate import aggregate_results, load_references
+from aggregate import aggregate_results, load_references, main as aggregate_main
 from common import read_instance, read_json, success_errors, write_json
 from run_experiments import run_experiment
+from research_records import reserve_dated_directory
 
 
 def valid_result(makespan: int = 2, seed: int = 0) -> dict:
@@ -93,6 +96,49 @@ class WorkflowTests(unittest.TestCase):
         self.assertAlmostEqual(group["makespan"]["sample_std"], math.sqrt(2))
         self.assertEqual(group["relative_gap_percent"]["mean"], 50)
         self.assertNotIn("makespan", summary)
+        self.assertEqual(summary["timing"]["solver_process_measured"],
+                         {"measured_runs": 0, "sum_seconds": None, "mean_seconds": None})
+
+    def test_dated_directories_are_exclusive_on_the_japanese_date(self) -> None:
+        # November 19 UTC is already November 20 in Japan.
+        instant = datetime(2026, 11, 19, 15, tzinfo=timezone.utc)
+        base = self.directory / "records"
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            paths = list(pool.map(lambda _: reserve_dated_directory(base, "反復", when=instant),
+                                  range(4)))
+        self.assertTrue(all(p.parent == base / "2026-11-20" for p in paths))
+        self.assertEqual({p.name for p in paths}, {"反復", "反復-002", "反復-003", "反復-004"})
+
+    def test_aggregate_cli_preserves_a_previous_summary(self) -> None:
+        source = self.directory / "example"
+        source.mkdir()
+        write_json(source / "run_000001.json", valid_result())
+        existing = source / "summary.json"
+        existing.write_bytes(b"old summary")
+        args = ["aggregate.py", "--input-dir", str(source)]
+        with patch.object(sys, "argv", args + ["--output", str(existing)]), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(aggregate_main(), 1)
+        self.assertEqual(existing.read_bytes(), b"old summary")
+        with patch.object(sys, "argv", args), patch("aggregate.ROOT", self.directory), contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(aggregate_main(), 0)
+        paths = list((self.directory / "results/research_records").glob("*/example-summary/summary.json"))
+        self.assertEqual(len(paths), 1)
+        self.assertEqual(read_json(paths[0])["successful_runs"], 1)
+
+    def test_default_runner_keeps_both_archives_and_records_batch_times(self) -> None:
+        with patch("run_experiments.ROOT", self.directory), contextlib.redirect_stdout(io.StringIO()):
+            first = run_experiment(self.experiment, executable=self.directory / "missing.exe")
+            path = Path(first["input_directory"])
+            original = (path / "summary.json").read_bytes()
+            second = run_experiment(self.experiment, executable=self.directory / "missing.exe")
+        self.assertEqual(path.parent.parent, self.directory / "results/research_records")
+        self.assertEqual(Path(second["input_directory"]).name, path.name + "-002")
+        self.assertEqual(original, (path / "summary.json").read_bytes())
+        timing = first["timing"]
+        self.assertGreater(timing["batch_wall_seconds"], 0)
+        self.assertLessEqual(timing["batch_started_at"], timing["batch_finished_at"])
+        self.assertEqual(timing["workers"], 1)
+        self.assertEqual(timing["solver_process_measured"]["measured_runs"], 0)
 
     def test_corrupt_success_schema_is_a_failure(self) -> None:
         result = valid_result()
@@ -158,6 +204,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(first["error"]["kind"], "timeout")
         self.assertEqual(first["execution"]["stderr"], "timeout details")
         self.assertEqual(second["error"]["kind"], "invalid_output")
+        self.assertEqual(summary["timing"]["solver_process_measured"]["measured_runs"], 2)
 
     def test_runner_checks_schedule_and_retains_reproducibility_metadata(self) -> None:
         def fake_solver(command: list[str], timeout: float) -> subprocess.CompletedProcess:
@@ -172,7 +219,8 @@ class WorkflowTests(unittest.TestCase):
         destination = self.directory / "verified_runs"
         with patch("run_experiments.run_solver", side_effect=fake_solver), \
                 contextlib.redirect_stdout(io.StringIO()):
-            summary = run_experiment(self.experiment, destination, Path(sys.executable))
+            summary = run_experiment(self.experiment, destination, Path(sys.executable), workers=2)
+        self.assertEqual(read_json(destination / "manifest.json")["workers"], 2)
         self.assertEqual(summary["successful_runs"], 1)
         self.assertEqual(summary["failed_runs"], 1)
         first = read_json(destination / "run_000001.json")
@@ -182,6 +230,12 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(len(first["run_metadata"]["binary_sha256"]), 64)
         self.assertEqual(second["error"]["kind"], "validation_error")
         self.assertTrue((destination / "raw/run_000002.json").is_file())
+        self.assertEqual(summary["timing"]["workers"], 2)
+        self.assertEqual(summary["timing"]["solver_search_successful"],
+                         {"measured_runs": 1, "sum_seconds": 0.1, "mean_seconds": 0.1})
+        self.assertEqual(summary["timing"]["solver_process_measured"]["measured_runs"], 2)
+        self.assertLessEqual(first["execution"]["solver_process_elapsed_seconds"],
+                             first["execution"]["process_elapsed_seconds"])
 
     def test_trial_order_is_reproducible_recorded_and_optional(self) -> None:
         other_config = self.directory / "other_ga.json"

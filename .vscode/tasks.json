@@ -13,7 +13,7 @@
                 "cwd": "${workspaceFolder}"
             },
             "problemMatcher": [],
-            "detail": "保存済みの結果からグラフを生成し、visualizer/output/index.htmlを開きます。"
+            "detail": "保存済みの結果からグラフを日付別に追加し、今回生成したページを開きます。"
         },
         {
             "label": "JSSP: check syntax",
@@ -30,6 +30,7 @@
                 "${workspaceFolder}/main.cpp",
                 "${workspaceFolder}/src/evaluation.cpp",
                 "${workspaceFolder}/src/search.cpp",
+                "${workspaceFolder}/src/elite_pool.cpp",
                 "${workspaceFolder}/src/io.cpp"
             ],
             "options": {
@@ -87,24 +88,18 @@
         {
             "label": "JSSP: run ft06",
             "type": "process",
-            "command": "${workspaceFolder}/build/jssp.exe",
+            "command": "python",
             "args": [
-                "--instance",
-                "${workspaceFolder}/benchmarks-main/jobshop/instances/text/FisherThompson1963/ft06.txt",
-                "--config",
-                "${workspaceFolder}/configs/entropy_sa.json",
-                "--seed",
-                "0",
-                "--output",
-                "${workspaceFolder}/build/ft06_result.json",
-                "--force"
+                "${workspaceFolder}/scripts/run_experiments.py",
+                "--experiment",
+                "${workspaceFolder}/configs/ft06.json"
             ],
             "options": {
                 "cwd": "${workspaceFolder}"
             },
             "dependsOn": "JSSP: build Release",
             "problemMatcher": [],
-            "detail": "ローカルのft06を実行し、build/ft06_result.jsonを更新します。"
+            "detail": "ft06の解と計算時間をresults/research_recordsの日付別フォルダに追加します。"
         }
     ]
 }

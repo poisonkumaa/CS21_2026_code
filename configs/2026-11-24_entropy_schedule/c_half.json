@@ -1,0 +1,23 @@
+{
+  "method": "elite_pool_sa",
+  "initial_candidates": 40,
+  "archive_size": 8,
+  "active_chains": 4,
+  "sa_chunk_evaluations": 100,
+  "chain_lifetime_evaluations": 2000,
+  "archive_band_size": 4,
+  "initial_archive_selection": "band_entropy",
+  "archive_selection": "band_entropy",
+  "crossover_rate": 1.0,
+  "mutation_rate": 0.2,
+  "max_evaluations": 1000000,
+  "time_limit_seconds": 0,
+  "stop_at_lower_bound": false,
+  "sa_initial_temperature": 10.0,
+  "sa_min_temperature": 0.01,
+  "log_interval": 100,
+  "log_best_improvements": true,
+  "archive_update_rule": "band_selected_only_v2",
+  "pool_compact_log": true,
+  "archive_policy_schedule": "constant_half"
+}

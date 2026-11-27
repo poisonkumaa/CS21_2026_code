@@ -19,14 +19,16 @@ from matplotlib.patches import Patch, Rectangle
 import numpy as np
 
 if __package__:
-    from .data import instance_runs, sampled_summary, select_representative, trajectory
+    from .data import detail_methods, instance_runs, sampled_summary, select_representative, trajectory
 else:
-    from data import instance_runs, sampled_summary, select_representative, trajectory
+    from data import detail_methods, instance_runs, sampled_summary, select_representative, trajectory
 
 
 METHODS = ("ga", "ga_periodic_sa", "ga_entropy_sa")
-NAMES = {"ga": "GA", "ga_periodic_sa": "Periodic SA", "ga_entropy_sa": "Entropy SA"}
-COLORS = {"ga": "#2878b5", "ga_periodic_sa": "#e58a2b", "ga_entropy_sa": "#32965c"}
+NAMES = {"ga": "GA", "ga_periodic_sa": "Periodic SA", "ga_entropy_sa": "Entropy SA",
+         "ga_stagnation_sa": "Stagnation SA", "sa": "SA"}
+COLORS = {"ga": "#2878b5", "ga_periodic_sa": "#e58a2b", "ga_entropy_sa": "#32965c",
+          "ga_stagnation_sa": "#8b5fbf", "sa": "#983b58"}
 _AVAILABLE_FONTS = {font.name for font in font_manager.fontManager.ttflist}
 _JAPANESE_FONT = next((name for name in ("Yu Gothic", "Meiryo", "Noto Sans CJK JP", "IPAexGothic", "IPAGothic", "MS Gothic")
                        if name in _AVAILABLE_FONTS), None)
@@ -283,7 +285,7 @@ def _convergence(experiment: dict[str, Any], instance: str, runs: list[dict[str,
             axis.grid(alpha=0.2)
             continue
         drawn = 0
-        for method in METHODS:
+        for method in detail_methods(experiment):
             selected = [wrapper for wrapper in runs if _method(wrapper["record"]) == method]
             if not selected:
                 continue
@@ -419,6 +421,8 @@ def _entropy(experiment: dict[str, Any], instance: str,
                "欠損Hは線の切れ目にし、0に置き換えません。未完了世代は前の個体群の値を保持している場合があるため、Hを省略します。"
                "Hはその試行の個体群全体の指標です。Ganttに示す保存最良解1個のエントロピーではありません。"
                "Entropy SAの発動はH・停滞・適用間隔の複合条件で、閾値だけでは決まりません。")
+    if "ga_stagnation_sa" in representatives:
+        caption += " Stagnation SAではHを観測用に計算しますが発動条件に使いません。停滞と適用間隔でSAを発動します。"
     for metadata in info:
         caption += (f" [{NAMES[metadata['method']]}: n={metadata['candidate_count']}, seed={metadata['seed']}, Cmax={metadata['makespan']}, "
                     f"SA呼出={metadata['reported_sa_calls']}, 観測印={metadata['observed_sa_markers']}, "
@@ -463,7 +467,7 @@ def _gantt(experiment: dict[str, Any], instance: str, method: str,
     axis.legend(handles=legend, loc="upper center", bbox_to_anchor=(0.5, -0.18),
                 ncol=min(10, jobs), fontsize=8.5, title="Job colors (same across methods)", title_fontsize=9)
     caption = (_selection_caption(seed) + f" {NAMES[method]}: n={candidate_count}, seed={metadata['seed']}, Cmax={metadata['makespan']}, "
-               f"file={Path(metadata['source_run']).name}。エントロピー図と同じ代表試行です。"
+               f"file={Path(metadata['source_run']).name}。"
                "機械M1・ジョブJ1からの1始まりで表示しますが、元JSONは0始まりです。横軸は問題の処理時間単位で、探索の実測秒ではありません。"
                "同じ問題の代表試行では横軸上限とジョブ色を揃えています。短い工程はラベルを省略し、色と凡例で識別します。")
     return _save(figure, experiment, outdir, kind="schedule", instance=instance, method=method,
@@ -478,15 +482,17 @@ def render_instance(experiment: dict[str, Any], instance: str, outdir: Path,
     runs = instance_runs(experiment, instance)
     if not runs:
         return []
+    methods = detail_methods(experiment)
     representatives = {}
-    candidate_counts = {method: sum(_method(wrapper["record"]) == method for wrapper in runs) for method in METHODS}
-    for method in METHODS:
+    candidate_counts = {method: sum(_method(wrapper["record"]) == method for wrapper in runs) for method in methods}
+    for method in methods:
         selected = select_representative(runs, method, seed=seed)
         if selected is not None:
             representatives[method] = selected
     with plt.rc_context(STYLE):
-        assets = [_convergence(experiment, instance, runs, outdir),
-                  _entropy(experiment, instance, representatives, outdir, seed, candidate_counts)]
+        assets = [_convergence(experiment, instance, runs, outdir)]
+        if methods != ("sa",):
+            assets.append(_entropy(experiment, instance, representatives, outdir, seed, candidate_counts))
         if representatives:
             common_time = max(wrapper["record"]["result"]["makespan"] for wrapper in representatives.values())
             for method, wrapper in representatives.items():
