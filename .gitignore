@@ -5,3 +5,6 @@ __pycache__/
 *.py[cod]
 /visualizer/output/
 debug.log
+issue.txt
+先行研究調査.txt
+研究の原点_影響を受けたコード.txt
