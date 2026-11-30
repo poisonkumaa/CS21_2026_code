@@ -1,0 +1,7 @@
+{"stage": "core", "finish_jst": "2026-11-24T14:55:21.515226+09:00", "seconds": 0.3653059001080692, "returncode": 0}
+{"stage": "regression", "finish_jst": "2026-11-24T14:55:35.595399+09:00", "seconds": 14.079845200059935, "returncode": 0}
+{"stage": "tests", "finish_jst": "2026-11-24T14:56:08.875592+09:00", "seconds": 33.27997860009782, "returncode": 0}
+{"stage": "pilot", "finish_jst": "2026-11-24T14:58:02.414287+09:00", "seconds": 113.53883500001393, "returncode": 0}
+{"stage": "freeze_time", "finish_jst": "2026-11-24T14:58:03.390393+09:00", "seconds": 0.9755375999957323, "returncode": 0}
+{"stage": "main", "finish_jst": "2026-11-24T15:03:04.073717+09:00", "seconds": 300.6820205000695, "returncode": 0}
+{"stage": "time", "finish_jst": "2026-11-24T15:05:22.419164+09:00", "seconds": 138.3448828998953, "returncode": 0}

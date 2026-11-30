@@ -1,0 +1,211 @@
+{
+  "output": "build\\20261124_mt_update\\assembler_check\\fixture-combined.pptx",
+  "sha256": "19b14cbbc2d036b805eea0e0d81553a7592de9d82a915542ea74fcae5339a3d0",
+  "source_sha256": "f27f25410795584fe81b7ad6f3b1a2eb9a2ea501fa702642adc2901ea739f770",
+  "new_content_sha256": "f2aa2fe1b430a776f0f47dee66aa342fa13bc2a09f7c9ca5a17ed7df4819030c",
+  "slide_count": 33,
+  "old_slides_byte_identical": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "old_master_layout_theme_byte_identical": [
+    "ppt/slideMasters/slideMaster1.xml",
+    "ppt/slideLayouts/_rels/slideLayout1.xml.rels",
+    "ppt/slideLayouts/slideLayout1.xml",
+    "ppt/slideMasters/_rels/slideMaster1.xml.rels",
+    "ppt/theme/theme1.xml",
+    "ppt/theme/theme2.xml"
+  ],
+  "reachable_parts": 199,
+  "internal_relationships_ok": true,
+  "speaker_note_lengths": {
+    "15": 15,
+    "16": 21,
+    "17": 110,
+    "18": 7,
+    "19": 57,
+    "20": 23,
+    "21": 144,
+    "22": 50,
+    "23": 127,
+    "24": 274,
+    "25": 117,
+    "26": 129
+  },
+  "ordered_slides": [
+    {
+      "page": 1,
+      "part": "ppt/slides/slide1.xml",
+      "title": "生産スケジューリング問題におけるメタ解法を用いた最適化手法の検討(仮)"
+    },
+    {
+      "page": 2,
+      "part": "ppt/slides/slide2.xml",
+      "title": "研究背景(1/3)｜生産環境の変化"
+    },
+    {
+      "page": 3,
+      "part": "ppt/slides/slide3.xml",
+      "title": "研究背景(2/3)｜スケジューリング問題の難しさ"
+    },
+    {
+      "page": 4,
+      "part": "ppt/slides/slide4.xml",
+      "title": "研究背景(3/3)｜メタヒューリスティクス"
+    },
+    {
+      "page": 5,
+      "part": "ppt/slides/slide5.xml",
+      "title": "研究目的"
+    },
+    {
+      "page": 6,
+      "part": "ppt/slides/slide6.xml",
+      "title": "対象問題(1/3)｜JSSPの構成"
+    },
+    {
+      "page": 7,
+      "part": "ppt/slides/slide7.xml",
+      "title": "対象問題(2/3)｜制約と目的関数"
+    },
+    {
+      "page": 8,
+      "part": "ppt/slides/slide8.xml",
+      "title": "対象問題(3/3)｜本研究での扱い"
+    },
+    {
+      "page": 9,
+      "part": "ppt/slides/slide9.xml",
+      "title": "手法の着目｜GAとSAを組み合わせる意図"
+    },
+    {
+      "page": 10,
+      "part": "ppt/slides/slide10.xml",
+      "title": "先行研究まとめ｜SAのGAへの組み込み方"
+    },
+    {
+      "page": 11,
+      "part": "ppt/slides/slide11.xml",
+      "title": "先行研究から見える検討余地"
+    },
+    {
+      "page": 12,
+      "part": "ppt/slides/slide12.xml",
+      "title": "JSSPの解構造に基づく探索状態の評価"
+    },
+    {
+      "page": 13,
+      "part": "ppt/slides/slide13.xml",
+      "title": "検討手法(1/2)：探索状態に応じたGA+SA，フローチャート"
+    },
+    {
+      "page": 14,
+      "part": "ppt/slides/slide14.xml",
+      "title": "検討手法(2/2)：工程順序に基づく構造的多様性の評価"
+    },
+    {
+      "page": 15,
+      "part": "ppt/slides/slide23.xml",
+      "title": "研究背景(1/3)｜生産環境の変化"
+    },
+    {
+      "page": 16,
+      "part": "ppt/slides/slide24.xml",
+      "title": "研究背景(2/3)｜スケジューリング問題の難しさ"
+    },
+    {
+      "page": 17,
+      "part": "ppt/slides/slide25.xml",
+      "title": "研究背景(3/3)｜メタヒューリスティクス"
+    },
+    {
+      "page": 18,
+      "part": "ppt/slides/slide26.xml",
+      "title": "研究目的"
+    },
+    {
+      "page": 19,
+      "part": "ppt/slides/slide27.xml",
+      "title": "対象問題(1/3)｜JSSPの構成"
+    },
+    {
+      "page": 20,
+      "part": "ppt/slides/slide28.xml",
+      "title": "対象問題(2/3)｜制約と目的関数"
+    },
+    {
+      "page": 21,
+      "part": "ppt/slides/slide29.xml",
+      "title": "対象問題(3/3)｜本研究での扱い"
+    },
+    {
+      "page": 22,
+      "part": "ppt/slides/slide30.xml",
+      "title": "手法の着目｜GAとSAを組み合わせる意図"
+    },
+    {
+      "page": 23,
+      "part": "ppt/slides/slide31.xml",
+      "title": "検討手法(2/2)：工程順序に基づく構造的多様性の評価"
+    },
+    {
+      "page": 24,
+      "part": "ppt/slides/slide32.xml",
+      "title": "補足1：先行研究(1/3)｜①GA＋SAによる局所探索"
+    },
+    {
+      "page": 25,
+      "part": "ppt/slides/slide33.xml",
+      "title": "補足2：先行研究(2/3)｜②GA内部へのSA受理則"
+    },
+    {
+      "page": 26,
+      "part": "ppt/slides/slide34.xml",
+      "title": "補足３：先行研究(3/3)｜③熱力学的遺伝アルゴリズム"
+    },
+    {
+      "page": 27,
+      "part": "ppt/slides/slide16.xml",
+      "title": "補足1：先行研究(1/3)｜①GA＋SAによる局所探索"
+    },
+    {
+      "page": 28,
+      "part": "ppt/slides/slide17.xml",
+      "title": "補足2：先行研究(2/3)｜②GA内部へのSA受理則"
+    },
+    {
+      "page": 29,
+      "part": "ppt/slides/slide18.xml",
+      "title": "補足３：先行研究(3/3)｜③熱力学的遺伝アルゴリズム"
+    },
+    {
+      "page": 30,
+      "part": "ppt/slides/slide19.xml",
+      "title": "補足4：エントロピー"
+    },
+    {
+      "page": 31,
+      "part": "ppt/slides/slide20.xml",
+      "title": "補足5: Metropolis受理基準"
+    },
+    {
+      "page": 32,
+      "part": "ppt/slides/slide21.xml",
+      "title": "補足6：GAのJSSPへ適用方法の一例"
+    },
+    {
+      "page": 33,
+      "part": "ppt/slides/slide22.xml",
+      "title": "補足7:熱力学的遺伝アルゴリズムのフローチャート"
+    }
+  ]
+}

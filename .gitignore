@@ -1,10 +1,11 @@
-/build/
 /results/
 /.venv/
 __pycache__/
 *.py[cod]
-/visualizer/output/
 debug.log
 issue.txt
 先行研究調査.txt
 研究の原点_影響を受けたコード.txt
+/ai-harness
+1124_CODEX_JSSP_ENTROPY_FOLLOWUP_20261124.md
+1124_from_GPT_to_CODEX_JSSP_ENTROPY_EXPERIMENT.md

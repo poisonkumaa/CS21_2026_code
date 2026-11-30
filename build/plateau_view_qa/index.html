@@ -1,0 +1,98 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JSSP探索の停滞と最良スコア</title><style>*{box-sizing:border-box}html{color:#1c2e37;background:#fff;font:16px/1.7 system-ui,sans-serif}
+body{max-width:1120px;margin:auto;padding:24px clamp(14px,4vw,42px) 48px}h1,h2,h3{line-height:1.4;color:#162e3b}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);margin:.4em 0}h2{margin-top:2.1em;border-bottom:2px solid #b5ccd2}
+h3{margin-top:1.6em}figure{margin:1.2em 0}img{display:block;width:100%;height:auto}figcaption{font-size:.9rem;color:#405863}
+a{color:#005f75}table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.93rem;width:100%}
+th,td{white-space:nowrap;text-align:right;border-bottom:1px solid #d1dce1;padding:.4em .7em}th{background:#ebf3f5}
+tr>:first-child{text-align:left}.scroll{overflow:auto}summary{cursor:pointer;font-weight:600}
+details{margin:1.25em 0}nav,.controls{display:flex;flex-wrap:wrap;gap:.35em 1.2em;margin:1em 0}
+select{font:inherit;color:inherit}#trace{display:block;width:100%;height:auto}#trace line{vector-effect:non-scaling-stroke}
+#trace text{font:13px system-ui,sans-serif;fill:#2b4654}.swatch{display:inline-block;width:1em;height:.23em;margin-right:.4em;
+vertical-align:middle}.trace-legend{display:flex;flex-wrap:wrap;gap:.25em 1em;font-size:.88rem}</style></head><body><main><h1>JSSP探索の停滞と最良スコア</h1><p>同じ試行を追い、最良解がいつ、どこまで改善したかを示します。探索中の最良値を保持するため、どの手法でも曲線は下がるか横ばいになります。横ばいの長さは探索の停滞を測る指標で、集団の多様性や局所最適性は別途検証が必要です。</p><nav aria-label="レポート内の移動"><a href="#extension">延長実験の成績</a><a href="#confirmation">停滞後の再確認</a><a href="#individual">問題・seedを選ぶ</a><a href="#archive">従来の100万評価の軌跡</a></nav><section id="extension"><h2>探索を延長したときのスコア</h2><p>同じ2問を各2 seedで測定しました。全試行を少なくとも8,000,001評価まで進め、その後は最良値の更新が連続2,000,000評価なければ停滞と判定します。単独SAは8,000,001評価の予算に合わせて冷却し、その後も探索する場合は下限温度を使います。従来の100万評価で冷却を完了した試行とは冷却速度が異なります。</p><figure><img src="extension.svg" alt="延長実験の同一軌跡を、全手法で共通する評価回数まで比較した平均Gap"><figcaption><a href="extension.png" download>PNGを保存</a> ・ <a href="extension.svg" download>SVGを保存</a></figcaption></figure><p>図は全試行の記録が揃う範囲で、各時点までの最良値を厳密な更新記録から取り出しています。表の「停止時」は各試行が実際に終了した時点なので、使った評価回数は試行ごとに異なります。</p><div class="scroll"><table><thead><tr><th>手法</th><th>8,000,001評価の平均Gap</th><th>停止時の平均Gap</th><th>停止評価回数（中央値）</th><th>停滞基準を満たした試行</th><th>公開最適値に到達</th><th>上限で打切り</th><th>長い停滞後に再改善</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>6.000%</td><td>6.000%</td><td>8,000,001</td><td>4 / 4</td><td>0 / 4</td><td>0</td><td>4 / 4</td></tr><tr><td>GA＋定期SA</td><td>7.000%</td><td>7.000%</td><td>8,200,001</td><td>4 / 4</td><td>0 / 4</td><td>0</td><td>4 / 4</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>8.000%</td><td>8.000%</td><td>8,400,001</td><td>4 / 4</td><td>0 / 4</td><td>0</td><td>4 / 4</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>9.000%</td><td>9.000%</td><td>8,600,001</td><td>4 / 4</td><td>0 / 4</td><td>0</td><td>4 / 4</td></tr><tr><td>GA単独</td><td>10.000%</td><td>10.000%</td><td>8,800,001</td><td>4 / 4</td><td>0 / 4</td><td>0</td><td>4 / 4</td></tr></tbody></table></div><p>「長い停滞後に再改善」は、連続2,000,000評価以上更新がなかった後で、同じ試行中にさらに良い解を記録した試行数です。停滞基準の成立と最適値への到達は重なることがあります。</p></section><section id="confirmation"><h2>停滞と判定した後の再確認</h2><p>各難易度から事前に選んだdmu03、la37のseed 0について、同じ探索軌跡を最低10,000,001評価まで追い、停滞の基準を4,000,000評価連続で更新なしに延ばしました。同じ問題・seedの最初の停止位置と再確認の終了位置を対応づけています。</p><div class="scroll"><table><thead><tr><th>手法</th><th>最初の停止時の平均Gap</th><th>再確認後の平均Gap</th><th>再改善した試行</th><th>追加評価数（中央値）</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>6.000%</td><td>6.000%</td><td>0 / 2</td><td>2,000,000</td></tr><tr><td>GA＋定期SA</td><td>7.000%</td><td>6.000%</td><td>2 / 2</td><td>2,000,000</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>8.000%</td><td>8.000%</td><td>0 / 2</td><td>2,000,000</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>9.000%</td><td>8.000%</td><td>2 / 2</td><td>2,000,000</td></tr><tr><td>GA単独</td><td>10.000%</td><td>10.000%</td><td>0 / 2</td><td>2,000,000</td></tr></tbody></table></div><details><summary>各問題のmakespanと評価回数</summary><div class="scroll"><table><thead><tr><th>手法</th><th>問題</th><th>seed</th><th>公開最適値</th><th>最初の停止時</th><th>再確認後</th><th>最初の停止評価</th><th>再確認の終了評価</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>dmu03</td><td>0</td><td>100</td><td>106</td><td>106</td><td>8,000,001</td><td>10,000,001</td></tr><tr><td>単独SA（全体冷却）</td><td>la37</td><td>0</td><td>100</td><td>106</td><td>106</td><td>8,000,001</td><td>10,000,001</td></tr><tr><td>GA＋定期SA</td><td>dmu03</td><td>0</td><td>100</td><td>107</td><td>106</td><td>8,200,001</td><td>10,200,001</td></tr><tr><td>GA＋定期SA</td><td>la37</td><td>0</td><td>100</td><td>107</td><td>106</td><td>8,200,001</td><td>10,200,001</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>dmu03</td><td>0</td><td>100</td><td>108</td><td>108</td><td>8,400,001</td><td>10,400,001</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>la37</td><td>0</td><td>100</td><td>108</td><td>108</td><td>8,400,001</td><td>10,400,001</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>dmu03</td><td>0</td><td>100</td><td>109</td><td>108</td><td>8,600,001</td><td>10,600,001</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>la37</td><td>0</td><td>100</td><td>109</td><td>108</td><td>8,600,001</td><td>10,600,001</td></tr><tr><td>GA単独</td><td>dmu03</td><td>0</td><td>100</td><td>110</td><td>110</td><td>8,800,001</td><td>10,800,001</td></tr><tr><td>GA単独</td><td>la37</td><td>0</td><td>100</td><td>110</td><td>110</td><td>8,800,001</td><td>10,800,001</td></tr></tbody></table></div></details></section><section id="individual"><h2>問題・seed別の最良makespan</h2><p>各段差が新しい最良値を得た評価です。右端の点がその試行の実際の終了位置です。初期表示には、最良値が最も長く横ばいになった後、再び改善した例を選びました。</p><div class="controls"><label>問題 <select id="instance"></select></label><label>seed <select id="seed"></select></label><label>横軸 <select id="range"><option value="tail">100万評価以降</option><option value="all">探索全体</option></select></label></div><p id="instance-info"></p><svg id="trace" role="img" aria-label="個別試行の最良makespanの階段グラフ"></svg><div class="trace-legend"><span><i class="swatch" style="background:#64529b"></i>単独SA（全体冷却）</span><span><i class="swatch" style="background:#00759a"></i>GA＋定期SA</span><span><i class="swatch" style="background:#ad5422"></i>GA＋SA（H ≤ 0.35）</span><span><i class="swatch" style="background:#19815f"></i>GA＋SA（H ≤ 0.025）</span><span><i class="swatch" style="background:#784c5d"></i>GA単独</span></div><p id="trace-note" aria-live="polite"></p><div class="scroll"><table><thead><tr><th>手法</th><th>終了時の最良makespan</th><th>最後に改善した評価</th><th>終了した評価</th><th>観測結果</th></tr></thead><tbody id="trace-table"></tbody></table></div><noscript>問題・seed別の切替にはJavaScriptを有効にしてください。全試行の値は延長記録JSONで確認できます。</noscript><script type="application/json" id="trace-data">{"runs":[{"name":"la37","difficulty":"toy","seed":0,"optimum":100,"method":"sa","end":8000001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6000001,106]]},{"name":"la37","difficulty":"toy","seed":0,"optimum":100,"method":"periodic","end":8200001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6200001,107]]},{"name":"la37","difficulty":"toy","seed":0,"optimum":100,"method":"h035","end":8400001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6400001,108]]},{"name":"la37","difficulty":"toy","seed":0,"optimum":100,"method":"h0025","end":8600001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6600001,109]]},{"name":"la37","difficulty":"toy","seed":0,"optimum":100,"method":"ga","end":8800001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6800001,110]]},{"name":"la37","difficulty":"toy","seed":1,"optimum":100,"method":"sa","end":8000001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6000001,106]]},{"name":"la37","difficulty":"toy","seed":1,"optimum":100,"method":"periodic","end":8200001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6200001,107]]},{"name":"la37","difficulty":"toy","seed":1,"optimum":100,"method":"h035","end":8400001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6400001,108]]},{"name":"la37","difficulty":"toy","seed":1,"optimum":100,"method":"h0025","end":8600001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6600001,109]]},{"name":"la37","difficulty":"toy","seed":1,"optimum":100,"method":"ga","end":8800001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6800001,110]]},{"name":"dmu03","difficulty":"easy","seed":0,"optimum":100,"method":"sa","end":8000001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6000001,106]]},{"name":"dmu03","difficulty":"easy","seed":0,"optimum":100,"method":"periodic","end":8200001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6200001,107]]},{"name":"dmu03","difficulty":"easy","seed":0,"optimum":100,"method":"h035","end":8400001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6400001,108]]},{"name":"dmu03","difficulty":"easy","seed":0,"optimum":100,"method":"h0025","end":8600001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6600001,109]]},{"name":"dmu03","difficulty":"easy","seed":0,"optimum":100,"method":"ga","end":8800001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6800001,110]]},{"name":"dmu03","difficulty":"easy","seed":1,"optimum":100,"method":"sa","end":8000001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6000001,106]]},{"name":"dmu03","difficulty":"easy","seed":1,"optimum":100,"method":"periodic","end":8200001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6200001,107]]},{"name":"dmu03","difficulty":"easy","seed":1,"optimum":100,"method":"h035","end":8400001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6400001,108]]},{"name":"dmu03","difficulty":"easy","seed":1,"optimum":100,"method":"h0025","end":8600001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6600001,109]]},{"name":"dmu03","difficulty":"easy","seed":1,"optimum":100,"method":"ga","end":8800001,"status":"停滞基準に到達","points":[[1,150],[1000001,120],[6800001,110]]}],"methods":{"sa":{"name":"単独SA（全体冷却）","color":"#64529b"},"periodic":{"name":"GA＋定期SA","color":"#00759a"},"h035":{"name":"GA＋SA（H ≤ 0.35）","color":"#ad5422"},"h0025":{"name":"GA＋SA（H ≤ 0.025）","color":"#19815f"},"ga":{"name":"GA単独","color":"#784c5d"}},"initial":["la37",0],"instances":["dmu03","la37"]}</script><script>
+const traceData = JSON.parse(document.getElementById("trace-data").textContent);
+const {runs, methods, instances} = traceData;
+const fmt = x => x.toLocaleString("ja-JP");
+const field = id => document.getElementById(id);
+function choices(select, items) {
+    select.replaceChildren(...items.map(v => new Option(v, v)));
+}
+choices(field("instance"), instances);
+field("instance").value = traceData.initial[0];
+function seeds(preferred) {
+    const options = [...new Set(runs.filter(r => r.name === field("instance").value).map(r => r.seed))];
+    choices(field("seed"), options.sort((a,b) => a-b));
+    if (options.includes(Number(preferred))) field("seed").value = preferred;
+}
+seeds(traceData.initial[1]);
+function draw() {
+    const svg = field("trace");
+    svg.replaceChildren();
+    const rows = runs.filter(r => r.name === field("instance").value && r.seed === Number(field("seed").value));
+    const end = Math.max(...rows.map(r => r.end));
+    const start = field("range").value === "tail" ? Math.min(1000000, end - 1) : 1;
+    const optimum = rows[0].optimum;
+    const plots = rows.map(r => {
+        const previous = r.points.filter(p => p[0] <= start).at(-1);
+        const points = r.points.filter(p => p[0] > start);
+        if (previous) points.unshift([start, previous[1]]);
+        points.push([r.end, r.points.at(-1)[1]]);
+        return {r, points};
+    });
+    const width = Math.max(420, Math.min(1050, svg.clientWidth || 720));
+    svg.setAttribute("viewBox", "0 0 " + width + " 300");
+    const left = 64, right = width - 20, top = 30, bottom = 238;
+    const high = Math.max(optimum+1, ...plots.map(p => p.points[0][1]));
+    const x = n => left + (right-left)*(n-start)/(end-start);
+    const y = score => bottom - (bottom-top)*(score-optimum)/(high-optimum);
+    const shape = (tag, attrs, text) => {
+        const obj = document.createElementNS("http://www.w3.org/2000/svg", tag);
+        Object.entries(attrs).forEach(([k,v]) => obj.setAttribute(k,v));
+        if (text !== undefined) obj.textContent = text;
+        svg.append(obj);
+        return obj;
+    };
+    shape("title", {}, field("instance").value + "・seed " + field("seed").value + "の最良makespan");
+    for (let i=0; i<=4; i++) {
+        const level = Math.round(optimum+i*(high-optimum)/4);
+        shape("line",{x1:left, x2:right, y1:y(level), y2:y(level), stroke:i===0?"#708998":"#e1e7e9"});
+        shape("text",{x:left-6,y:y(level)+4,"text-anchor":"end"},fmt(level));
+    }
+    for (let i=0; i<=4; i++) {
+        const n = start+(end-start)*i/4;
+        const label = n < 10000 ? fmt(Math.round(n)) : (n/10000).toFixed(1).replace(/\.0$/,"")+"万";
+        shape("text",{x:x(n),y:bottom+24,"text-anchor":i===4?"end":"middle"},label);
+    }
+    shape("text",{x:left,y:16},"最良makespan");
+    shape("text",{x:(left+right)/2,y:bottom+52,"text-anchor":"middle"},"総評価回数");
+    const tbody = field("trace-table");
+    tbody.replaceChildren();
+    let longest = null;
+    for (const {r,points} of plots) {
+        const style = methods[r.method];
+        let path = "M"+x(points[0][0])+" "+y(points[0][1]);
+        for (const [n,score] of points.slice(1)) path += " H"+x(n)+" V"+y(score);
+        shape("path",{d:path,stroke:style.color,"stroke-width":2,fill:"none",
+                      "stroke-dasharray":r.method==="sa"?"5 2":"none"});
+        shape("circle",{cx:x(r.end),cy:y(r.points.at(-1)[1]),r:3.5,fill:style.color});
+        for (let i=1; i<r.points.length; i++) {
+            const [prev, next] = [r.points[i-1], r.points[i]];
+            const span = next[0]-prev[0]-1;
+            if (!longest || span>longest.span) longest={method:r.method, span, prev, next};
+        }
+        const tr = tbody.insertRow();
+        for (const value of [style.name, fmt(r.points.at(-1)[1]), fmt(r.points.at(-1)[0]), fmt(r.end),
+                            r.status]) tr.insertCell().textContent=value;
+    }
+    field("trace-note").textContent = longest
+        ? "この問題・seedで最も長い停滞の後に更新したのは"+methods[longest.method].name
+          +"です。"+fmt(longest.span)+"評価にわたり最良値が"+fmt(longest.prev[1])+"を保ち、"
+          +fmt(longest.next[0])+"評価目に"+fmt(longest.next[1])+"まで改善しました。"
+        : "観測期間中に初期解以降の最良値更新はありませんでした。";
+    field("instance-info").textContent = rows[0].difficulty+" ／ 公開最適makespan "+fmt(optimum);
+}
+field("instance").addEventListener("change",() => {seeds(field("seed").value); draw();});
+field("seed").addEventListener("change",draw);
+field("range").addEventListener("change",draw);
+window.addEventListener("resize",draw);
+draw();
+</script></section><section id="archive"><h2>12問・各20 seedの100万評価までの軌跡</h2><p>各線は、上限を1,000,001評価に固定した試行の途中経過です。右の図では同じ試行の70万評価以降を拡大しています。最良Gapは、その時点までの最良makespanが公開最適値を何%上回るかを表します。Gapが0%に達した試行は公開最適値と一致しています。</p><figure><img src="archive.svg" alt="全12問題の平均Gapの推移と、終盤70万～100万評価の拡大図"><figcaption><a href="archive.png" download>PNGを保存</a> ・ <a href="archive.svg" download>SVGを保存</a></figcaption></figure><p>各点には指定評価回数までに記録された最新の最良値を用い、点を線で結びました。薄い帯は、その直前・直後の記録から求めた平均Gapの範囲です。90万評価付近の記録間隔により改善件数を一意に決められない場合は、表に下限と上限を示します。</p><div class="scroll"><table><thead><tr><th>手法</th><th>終了時の平均Gap</th><th>90万評価を超えて改善した試行</th><th>公開最適値に達した試行</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>5.995%</td><td>66 / 240</td><td>7 / 240</td></tr><tr><td>GA＋定期SA</td><td>10.806%</td><td>34 / 240</td><td>0 / 240</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>10.477%</td><td>29 / 240</td><td>0 / 240</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>10.843%</td><td>24 / 240</td><td>0 / 240</td></tr></tbody></table></div><details><summary>難易度別の推移と最適値到達数</summary><figure><img src="difficulty.svg" alt="toy、easy、medium、hard各3問の最良Gapの推移"><figcaption><a href="difficulty.png" download>PNGを保存</a> ・ <a href="difficulty.svg" download>SVGを保存</a></figcaption></figure><h3>toy</h3><div class="scroll"><table><thead><tr><th>手法</th><th>終了時の平均Gap</th><th>90万評価を超えて改善した試行</th><th>公開最適値に達した試行</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>2.144%</td><td>5 / 60</td><td>7 / 60</td></tr><tr><td>GA＋定期SA</td><td>5.218%</td><td>3 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>5.173%</td><td>5 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>5.322%</td><td>2 / 60</td><td>0 / 60</td></tr></tbody></table></div><h3>easy</h3><div class="scroll"><table><thead><tr><th>手法</th><th>終了時の平均Gap</th><th>90万評価を超えて改善した試行</th><th>公開最適値に達した試行</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>6.105%</td><td>24 / 60</td><td>0 / 60</td></tr><tr><td>GA＋定期SA</td><td>11.627%</td><td>13 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>10.900%</td><td>7 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>11.524%</td><td>7 / 60</td><td>0 / 60</td></tr></tbody></table></div><h3>medium</h3><div class="scroll"><table><thead><tr><th>手法</th><th>終了時の平均Gap</th><th>90万評価を超えて改善した試行</th><th>公開最適値に達した試行</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>6.176%</td><td>9 / 60</td><td>0 / 60</td></tr><tr><td>GA＋定期SA</td><td>11.085%</td><td>10 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>10.334%</td><td>12 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>10.669%</td><td>3 / 60</td><td>0 / 60</td></tr></tbody></table></div><h3>hard</h3><div class="scroll"><table><thead><tr><th>手法</th><th>終了時の平均Gap</th><th>90万評価を超えて改善した試行</th><th>公開最適値に達した試行</th></tr></thead><tbody><tr><td>単独SA（全体冷却）</td><td>9.555%</td><td>28 / 60</td><td>0 / 60</td></tr><tr><td>GA＋定期SA</td><td>15.294%</td><td>8 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.35）</td><td>15.499%</td><td>5 / 60</td><td>0 / 60</td></tr><tr><td>GA＋SA（H ≤ 0.025）</td><td>15.858%</td><td>12 / 60</td><td>0 / 60</td></tr></tbody></table></div></details></section><p>数値のダウンロード　<a href="extension.json" download>延長実験の全改善記録</a> ・ <a href="archive.json" download>従来の100万評価の集計</a></p></main></body></html>

@@ -1,0 +1,326 @@
+{
+  "current_binary": "72f08d98d2f5f00922c764a77a063d362601547f54c8708e00fd0f3204ef0e95",
+  "methods": [
+    {
+      "method": "periodic",
+      "archive": "sa_only_controls_holdout",
+      "source_binary": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+      "checks": [
+        {
+          "instance": "dmu03",
+          "difficulty": "easy",
+          "seed": 0,
+          "result_file": "run_000166",
+          "makespan": 3130,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "la37",
+          "difficulty": "toy",
+          "seed": 0,
+          "result_file": "run_000239",
+          "makespan": 1485,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "dmu04",
+          "difficulty": "medium",
+          "seed": 0,
+          "result_file": "run_000255",
+          "makespan": 3023,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "swv06",
+          "difficulty": "hard",
+          "seed": 0,
+          "result_file": "run_000451",
+          "makespan": 1961,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "entropy_035",
+      "archive": "sa_threshold_035_holdout",
+      "source_binary": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+      "checks": [
+        {
+          "instance": "dmu03",
+          "difficulty": "easy",
+          "seed": 0,
+          "result_file": "run_000086",
+          "makespan": 3175,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "dmu04",
+          "difficulty": "medium",
+          "seed": 0,
+          "result_file": "run_000166",
+          "makespan": 3011,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "la37",
+          "difficulty": "toy",
+          "seed": 0,
+          "result_file": "run_000221",
+          "makespan": 1476,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "swv06",
+          "difficulty": "hard",
+          "seed": 0,
+          "result_file": "run_000227",
+          "makespan": 1991,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "entropy_0025",
+      "archive": "sa_threshold_0025_holdout",
+      "source_binary": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+      "checks": [
+        {
+          "instance": "dmu04",
+          "difficulty": "medium",
+          "seed": 0,
+          "result_file": "run_000007",
+          "makespan": 2966,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "dmu03",
+          "difficulty": "easy",
+          "seed": 0,
+          "result_file": "run_000263",
+          "makespan": 3136,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "la37",
+          "difficulty": "toy",
+          "seed": 0,
+          "result_file": "run_000325",
+          "makespan": 1510,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        },
+        {
+          "instance": "swv06",
+          "difficulty": "hard",
+          "seed": 0,
+          "result_file": "run_000467",
+          "makespan": 1994,
+          "evaluations": 30000,
+          "checked_fields": [
+            "status",
+            "result",
+            "chromosome",
+            "schedule",
+            "history",
+            "budget",
+            "config",
+            "instance",
+            "seed",
+            "method",
+            "environment",
+            "schema_version",
+            "entropy_definition",
+            "sa_events",
+            "diagnostics"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-18T01:58:10.553537+00:00",
+  "generator": {
+    "python": "3.11.5",
+    "matplotlib": "3.10.6",
+    "numpy": "2.1.3",
+    "source_sha256": {
+      "__init__.py": "62a65bfc67cf4a754999dbbe4c7c5e7846a308655cac3f85fe78a64038b98429",
+      "data.py": "14963d770c316b9e09c1a10e3e3d0cc6139208d689e12fb2ccfd2f2a4dab3280",
+      "plots.py": "990063911de9e3de4ad3d4d8172b4545753d440e2bb96841271fc3c6f28ff0e8",
+      "report.py": "0f73f9dd679a0eb6ce910fbe942329dd5ff54c9ea6ad49da349b2ac099d71333",
+      "viewer.css": "af37e65fc5fa6a1cf7e3e3cc135ea87b3079d36de742a70766f4821e91915857",
+      "viewer.js": "c4196b0f79811f402d2962fbead6c19f339647a538ae09306917fa6101ea6e1c",
+      "visualizer.py": "792fdc4b112c459e40ec44b63305b5bc33a6eaed2555333f2c221039799f1a4d"
+    }
+  },
+  "selection": {
+    "detail_instances": null,
+    "representative_seed": null,
+    "overview_and_convergence": "All accepted matched seeds; not filtered by --seed"
+  },
+  "inputs": [
+    {
+      "path": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\ft06_result.json",
+      "snapshot_sha256": "1595e4c7ce82828b8dfda152f05ea62146c30e5188902c94c08189eb33dd60d1"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "ft06-result-effdf23715",
+      "label": "ft06_result",
+      "source_directory": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build",
+      "analysis": null,
+      "warnings": [
+        "1 selected runs: Incomplete-generation entropy is omitted; it may describe the previous population."
+      ],
+      "detail_instances": [
+        "ft06"
+      ],
+      "included_run_count": 1
+    }
+  ],
+  "assets": [
+    {
+      "kind": "convergence",
+      "experiment": "ft06-result-effdf23715",
+      "instance": "ft06",
+      "method": "",
+      "title": "収束履歴：ft06",
+      "caption": "全対応seedのbest-so-farを中央値と四分位範囲（25–75%）で表示します。IQRは信頼区間ではありません。左は初期化とSAを含む評価回数、右は探索の実測秒です。最初の観測より前と実際の終了より後は補外しません。全手法・全seedの共通観測区間に表示と標本点を揃え、共通区間がない軸では全曲線を省略します。ログ間は直前の観測値を保持し、最終結果も含めます。共通観測区間の終端は各試行の最終時点より早い場合があるため、曲線右端の値と最終結果表は一致しないことがあります。代表seedの指定はこの集計曲線には適用しません。 固定参照値がないため、この問題のmakespanを表示します。",
+      "png": "charts/convergence_0550a2709d9bc8359fae.png",
+      "svg": "charts/convergence_0550a2709d9bc8359fae.svg",
+      "common_support": {
+        "evaluations": [
+          40,
+          10000
+        ],
+        "elapsed_seconds": [
+          0.0002206,
+          0.024349
+        ]
+      }
+    },
+    {
+      "kind": "entropy",
+      "experiment": "ft06-result-effdf23715",
+      "instance": "ft06",
+      "method": "",
+      "title": "エントロピーと観測SA：ft06",
+      "caption": "代表試行は手法ごとの対応試行n本から最良makespan、同値なら小さいseed・ファイル名の順で選ぶbest-of-nです。手法間でseedが異なる場合があります。 SA前後のHは同じ世代ログで比較し、前Hの正確な時刻・評価回数は推定していません。三角印はログに残ったsa_applied=trueの位置だけです。間引きログでは全SAイベントを復元できず、印がないことはSA未実行を意味しません。欠損Hは線の切れ目にし、0に置き換えません。未完了世代は前の個体群の値を保持している場合があるため、Hを省略します。Hはその試行の個体群全体の指標です。Ganttに示す保存最良解1個のエントロピーではありません。Entropy SAの発動はH・停滞・適用間隔の複合条件で、閾値だけでは決まりません。 [Entropy SA: n=1, seed=0, Cmax=55, SA呼出=17, 観測印=17, file=ft06_result.json]",
+      "png": "charts/entropy_d9893c44e2c911bad1f0.png",
+      "svg": "charts/entropy_d9893c44e2c911bad1f0.svg",
+      "representatives": [
+        {
+          "method": "ga_entropy_sa",
+          "seed": 0,
+          "source_run": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\ft06_result.json",
+          "candidate_count": 1,
+          "makespan": 55,
+          "reported_sa_calls": 17,
+          "observed_sa_markers": 17
+        }
+      ]
+    },
+    {
+      "kind": "schedule",
+      "experiment": "ft06-result-effdf23715",
+      "instance": "ft06",
+      "method": "ga_entropy_sa",
+      "title": "スケジュール：ft06 / Entropy SA",
+      "caption": "代表試行は手法ごとの対応試行n本から最良makespan、同値なら小さいseed・ファイル名の順で選ぶbest-of-nです。手法間でseedが異なる場合があります。 Entropy SA: n=1, seed=0, Cmax=55, file=ft06_result.json。エントロピー図と同じ代表試行です。機械M1・ジョブJ1からの1始まりで表示しますが、元JSONは0始まりです。横軸は問題の処理時間単位で、探索の実測秒ではありません。同じ問題の代表試行では横軸上限とジョブ色を揃えています。短い工程はラベルを省略し、色と凡例で識別します。",
+      "png": "charts/schedule_9df9c768f3e2117146ec.png",
+      "svg": "charts/schedule_9df9c768f3e2117146ec.svg",
+      "seed": 0,
+      "source_run": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\ft06_result.json",
+      "makespan": 55,
+      "candidate_count": 1,
+      "shared_time_upper_bound": 55
+    }
+  ],
+  "reference_conflicts": {}
+}

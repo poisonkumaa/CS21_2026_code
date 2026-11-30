@@ -1,0 +1,28 @@
+{
+  "original": {
+    "gap_difference": -1.3143431126305458,
+    "seed_wtl": [
+      165,
+      2,
+      73
+    ],
+    "problem_wtl": [
+      11,
+      0,
+      1
+    ]
+  },
+  "holdout": {
+    "gap_difference": -0.7911798059661865,
+    "seed_wtl": [
+      149,
+      1,
+      90
+    ],
+    "problem_wtl": [
+      10,
+      0,
+      2
+    ]
+  }
+}

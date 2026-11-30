@@ -1,0 +1,740 @@
+{
+  "created_jst": "2026-11-24T20:17:25.932646+09:00",
+  "analysis_seconds": 7.473918200004846,
+  "totals": {
+    "critical": {
+      "improved": 36,
+      "equal": 106,
+      "worse": 427,
+      "infeasible": 0
+    },
+    "other": {
+      "improved": 0,
+      "equal": 3160,
+      "worse": 5494,
+      "infeasible": 77
+    }
+  },
+  "trials": [
+    {
+      "variant": "v2_random",
+      "instance": "dmu03",
+      "seed": 102,
+      "makespan": 2980,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 4,
+          "worse": 12,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 81,
+          "worse": 186,
+          "infeasible": 2
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000001.json",
+      "sha256": "4cb9bcba3fbd5c0a1b8af432d760e67b8c2cbd8ebf4ded1f469366bf8c423bd8"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu13",
+      "seed": 100,
+      "makespan": 4110,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 2,
+          "equal": 4,
+          "worse": 19,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 173,
+          "worse": 234,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000003.json",
+      "sha256": "c284a08ede64a2cd5ce31544ba386e6c5c9e6e65ba992c83d437b84e2ca32f57"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu03",
+      "seed": 104,
+      "makespan": 3055,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 1,
+          "equal": 1,
+          "worse": 13,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 77,
+          "worse": 191,
+          "infeasible": 2
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000004.json",
+      "sha256": "fca840043c2bae133da2ae289615c8db4090e9d4b4b0bf9e2279b9e88fb56556"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu13",
+      "seed": 101,
+      "makespan": 4113,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 1,
+          "equal": 9,
+          "worse": 20,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 199,
+          "worse": 203,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000006.json",
+      "sha256": "b0b8ae4162c8324a19aa2d0803e1e6fdcdb84a0e8023d8a463c940f7d4d0b5a9"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "la37",
+      "seed": 102,
+      "makespan": 1466,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 2,
+          "equal": 3,
+          "worse": 8,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 43,
+          "worse": 147,
+          "infeasible": 7
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000007.json",
+      "sha256": "8bfd85219c0597a11212784bf9c3f5f674e973176d6f107f9acc00ee6025249b"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu03",
+      "seed": 100,
+      "makespan": 3027,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 3,
+          "worse": 19,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 92,
+          "worse": 171,
+          "infeasible": 0
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000008.json",
+      "sha256": "597864b1cb620eaaa56e05295fc15af9e4246c19ed8e7a92480ff6b49a825b1b"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "la37",
+      "seed": 102,
+      "makespan": 1472,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 0,
+          "worse": 15,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 49,
+          "worse": 143,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000009.json",
+      "sha256": "d430cbd07fe70e8c8bee41883ea09d29224e82e3e954f7f9f3ebf40112f8e3f5"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu03",
+      "seed": 100,
+      "makespan": 3042,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 1,
+          "equal": 2,
+          "worse": 11,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 97,
+          "worse": 174,
+          "infeasible": 0
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000011.json",
+      "sha256": "8db2b47b25ccbe7b61099d54b52162d7b3426c398ce6908c4511da2eb5a67508"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "la37",
+      "seed": 100,
+      "makespan": 1447,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 1,
+          "equal": 1,
+          "worse": 7,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 39,
+          "worse": 156,
+          "infeasible": 6
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000012.json",
+      "sha256": "f3ffe3b02b193ddb88740d7a0ba7df2b86226f5276e29de4f2d7b53d530ad870"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu03",
+      "seed": 101,
+      "makespan": 2973,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 2,
+          "worse": 21,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 84,
+          "worse": 177,
+          "infeasible": 1
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000013.json",
+      "sha256": "a5f004c7adc4b46a49337dc38311b08e4c95edf03116da8cdd09d961a8734847"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu13",
+      "seed": 103,
+      "makespan": 4144,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 11,
+          "worse": 12,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 188,
+          "worse": 223,
+          "infeasible": 1
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000015.json",
+      "sha256": "c724df4040391adc4caaf681a76adc595fa73e1bbc22c7b2c780b69b614d3ec9"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "la37",
+      "seed": 100,
+      "makespan": 1462,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 1,
+          "worse": 13,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 43,
+          "worse": 149,
+          "infeasible": 4
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000016.json",
+      "sha256": "a73ba7f0093e59ad7aa2cd2dd5b43b02e98133d091d7e9978ef9ea28b3e3b865"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "la37",
+      "seed": 101,
+      "makespan": 1477,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 2,
+          "worse": 7,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 45,
+          "worse": 153,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000018.json",
+      "sha256": "ee85afdb4507c7a789d79cdbfc74e62827986a9caf7c869438e9b272d8e6940a"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu13",
+      "seed": 100,
+      "makespan": 4176,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 4,
+          "equal": 5,
+          "worse": 13,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 170,
+          "worse": 240,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000019.json",
+      "sha256": "3586ce82ec25393ec63c3f7a407fcfd729b09a97ffe60ac85afe4132542cd30f"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu13",
+      "seed": 104,
+      "makespan": 4169,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 5,
+          "equal": 9,
+          "worse": 12,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 197,
+          "worse": 211,
+          "infeasible": 1
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000023.json",
+      "sha256": "a774bff85d13f0da5fdeb01dfde2c86364d5eff0a205e65d1dd1e2b2eb593418"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "la37",
+      "seed": 104,
+      "makespan": 1464,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 3,
+          "worse": 13,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 35,
+          "worse": 158,
+          "infeasible": 1
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000025.json",
+      "sha256": "789b3faaeb7c551616b9f3119d1c65e13d75ed025dfc85cf678d509c63d8fa69"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "la37",
+      "seed": 103,
+      "makespan": 1456,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 2,
+          "worse": 7,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 40,
+          "worse": 155,
+          "infeasible": 6
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000027.json",
+      "sha256": "be9c20035fda9a05e2f06d4aa5da5ec6f58c65a7eb5d1babbc925bdc7254433c"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "la37",
+      "seed": 103,
+      "makespan": 1451,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 0,
+          "worse": 12,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 34,
+          "worse": 161,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000028.json",
+      "sha256": "41c9320730ee851126002fcd3698afc7c44ca8d0339674c3ef5bed4a346e2942"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu03",
+      "seed": 103,
+      "makespan": 2917,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 1,
+          "equal": 5,
+          "worse": 12,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 81,
+          "worse": 182,
+          "infeasible": 4
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000029.json",
+      "sha256": "3a6b1b5498a682606796115f920d6d2724a43b115d41a6e965485aba348fbf1a"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu03",
+      "seed": 103,
+      "makespan": 3030,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 4,
+          "equal": 0,
+          "worse": 7,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 87,
+          "worse": 184,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000031.json",
+      "sha256": "7f05fd3e327bbeeba90a7f5e976b3ccab67722e25d3f11569d2be29b49a045b7"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu13",
+      "seed": 102,
+      "makespan": 4183,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 2,
+          "equal": 10,
+          "worse": 26,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 181,
+          "worse": 216,
+          "infeasible": 0
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000032.json",
+      "sha256": "45818e63241d2c5d6eafb76413413430390af480d9c54e3b2e63f69766c8930c"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu13",
+      "seed": 101,
+      "makespan": 4180,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 2,
+          "equal": 6,
+          "worse": 21,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 206,
+          "worse": 198,
+          "infeasible": 2
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000033.json",
+      "sha256": "27a5766d4eb99a5c03369e183cb484055c2837c6799f317913bc32bbc9fc624a"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "la37",
+      "seed": 101,
+      "makespan": 1443,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 1,
+          "equal": 0,
+          "worse": 11,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 47,
+          "worse": 147,
+          "infeasible": 4
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000035.json",
+      "sha256": "2afb457209f77b3cc821ba18bf44be48790d6cbe03a5fddb3ece23ac78de98b0"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu13",
+      "seed": 103,
+      "makespan": 4082,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 4,
+          "equal": 5,
+          "worse": 19,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 163,
+          "worse": 241,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000037.json",
+      "sha256": "95809837ddadbdf6550aae1484846e8e66a62d74f51f5287e26fe742e08685fc"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu13",
+      "seed": 102,
+      "makespan": 4139,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 6,
+          "worse": 29,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 188,
+          "worse": 211,
+          "infeasible": 1
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000038.json",
+      "sha256": "f1288c8bfbb88fddcf53f135e719d219b64625243ed133c3e6f78f52f502fcd7"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu03",
+      "seed": 102,
+      "makespan": 3084,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 2,
+          "equal": 2,
+          "worse": 14,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 93,
+          "worse": 174,
+          "infeasible": 0
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000041.json",
+      "sha256": "3792b4ce09e9cf667fd37273d579167098f317d2b7e859622a5febfe6c12771f"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu03",
+      "seed": 104,
+      "makespan": 2949,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 1,
+          "equal": 2,
+          "worse": 14,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 88,
+          "worse": 178,
+          "infeasible": 2
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000042.json",
+      "sha256": "e9c3a326527b14250163bee6d5eee06372a7635271be0195a8bd5c4feba76bef"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "dmu13",
+      "seed": 104,
+      "makespan": 4106,
+      "order_pairs": 6525,
+      "adjacent_pairs": 435,
+      "counts": {
+        "critical": {
+          "improved": 2,
+          "equal": 7,
+          "worse": 21,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 200,
+          "worse": 203,
+          "infeasible": 2
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000043.json",
+      "sha256": "db26b716d4f209e0104d8b989fcc53c317a83f7eed97538f366085d077997fe7"
+    },
+    {
+      "variant": "v2_entropy",
+      "instance": "dmu03",
+      "seed": 101,
+      "makespan": 3037,
+      "order_pairs": 2850,
+      "adjacent_pairs": 285,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 0,
+          "worse": 7,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 98,
+          "worse": 177,
+          "infeasible": 3
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000044.json",
+      "sha256": "e45b24a49534d306c8c8b455ac12b57cf3ca88bfdbc0895085f2a3d303001cd6"
+    },
+    {
+      "variant": "v2_random",
+      "instance": "la37",
+      "seed": 104,
+      "makespan": 1457,
+      "order_pairs": 1575,
+      "adjacent_pairs": 210,
+      "counts": {
+        "critical": {
+          "improved": 0,
+          "equal": 1,
+          "worse": 12,
+          "infeasible": 0
+        },
+        "other": {
+          "improved": 0,
+          "equal": 42,
+          "worse": 151,
+          "infeasible": 4
+        }
+      },
+      "source": "results/research_records/2026-11-24/long_sa_v2_1m/run_000045.json",
+      "sha256": "0323eca238a626a1fcd60a95aff7b2444209e65ac3b38f84a11027f168e3d7e7"
+    }
+  ]
+}

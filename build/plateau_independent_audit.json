@@ -1,0 +1,7043 @@
+{
+  "metrics": {
+    "all": {
+      "sa": {
+        "runs": 36,
+        "at_8M_gap": 3.9642620889730655,
+        "final_gap": 3.8689257370192065,
+        "optimal_8M": 2,
+        "optimal_final": 2,
+        "improved_after_8M": 6,
+        "max_resumed_stagnation": 4140341,
+        "resumed_after_2M_runs": 17,
+        "resumed_after_2M_events": 17,
+        "stops": {
+          "plateau": 36
+        },
+        "mean_evaluations": 8764270.583333334,
+        "median_evaluations": 8000001.0,
+        "max_evaluations": 13324689,
+        "mean_last_improvement": 5564731.722222222
+      },
+      "ga": {
+        "runs": 36,
+        "at_8M_gap": 12.915151235641137,
+        "final_gap": 12.896417627548217,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 7833672,
+        "resumed_after_2M_runs": 12,
+        "resumed_after_2M_events": 12,
+        "stops": {
+          "plateau": 36
+        },
+        "mean_evaluations": 8091010.416666667,
+        "median_evaluations": 8000001.0,
+        "max_evaluations": 11121204,
+        "mean_last_improvement": 2175589.4166666665
+      },
+      "periodic": {
+        "runs": 36,
+        "at_8M_gap": 9.23575595201747,
+        "final_gap": 9.157463848026497,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 5532557,
+        "resumed_after_2M_runs": 16,
+        "resumed_after_2M_events": 16,
+        "stops": {
+          "plateau": 36
+        },
+        "mean_evaluations": 8161164.194444444,
+        "median_evaluations": 8000001.0,
+        "max_evaluations": 10593776,
+        "mean_last_improvement": 3052701.361111111
+      },
+      "h035": {
+        "runs": 36,
+        "at_8M_gap": 8.968483093243842,
+        "final_gap": 8.963127373915484,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 7097038,
+        "resumed_after_2M_runs": 9,
+        "resumed_after_2M_events": 9,
+        "stops": {
+          "plateau": 36
+        },
+        "mean_evaluations": 8187050.944444444,
+        "median_evaluations": 8000001.0,
+        "max_evaluations": 10593109,
+        "mean_last_improvement": 2948547
+      },
+      "h0025": {
+        "runs": 36,
+        "at_8M_gap": 9.188051891310591,
+        "final_gap": 9.123918757166372,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 5736340,
+        "resumed_after_2M_runs": 15,
+        "resumed_after_2M_events": 17,
+        "stops": {
+          "plateau": 36
+        },
+        "mean_evaluations": 8251567.833333333,
+        "median_evaluations": 8000001.0,
+        "max_evaluations": 10964063,
+        "mean_last_improvement": 3452182.4444444445
+      }
+    },
+    "toy": {
+      "sa": {
+        "runs": 9,
+        "at_8M_gap": 1.3443946237724211,
+        "final_gap": 1.3443946237724211,
+        "optimal_8M": 2,
+        "optimal_final": 2,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3977994,
+        "resumed_after_2M_runs": 5,
+        "resumed_after_2M_events": 5,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8060183.888888889,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8299850,
+        "mean_last_improvement": 4321139
+      },
+      "ga": {
+        "runs": 9,
+        "at_8M_gap": 7.022058221136583,
+        "final_gap": 7.022058221136583,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3971291,
+        "resumed_after_2M_runs": 4,
+        "resumed_after_2M_events": 4,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2339253.6666666665
+      },
+      "periodic": {
+        "runs": 9,
+        "at_8M_gap": 3.8698496934128017,
+        "final_gap": 3.8698496934128017,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5532557,
+        "resumed_after_2M_runs": 4,
+        "resumed_after_2M_events": 4,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2409022.3333333335
+      },
+      "h035": {
+        "runs": 9,
+        "at_8M_gap": 4.792174984119673,
+        "final_gap": 4.792174984119673,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5777340,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8001504.333333333,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8013531,
+        "mean_last_improvement": 1888135.2222222222
+      },
+      "h0025": {
+        "runs": 9,
+        "at_8M_gap": 4.436443027338038,
+        "final_gap": 4.436443027338038,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5264486,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8087138.111111111,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8784235,
+        "mean_last_improvement": 1684204.7777777778
+      }
+    },
+    "easy": {
+      "sa": {
+        "runs": 9,
+        "at_8M_gap": 4.028954599333178,
+        "final_gap": 3.8860357307188265,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 3,
+        "max_resumed_stagnation": 3239919,
+        "resumed_after_2M_runs": 4,
+        "resumed_after_2M_events": 4,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 9517259.666666666,
+        "median_evaluations": 8310875,
+        "max_evaluations": 13324689,
+        "mean_last_improvement": 6321960.111111111
+      },
+      "ga": {
+        "runs": 9,
+        "at_8M_gap": 14.301511277525229,
+        "final_gap": 14.301511277525229,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3573529,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1938320.2222222222
+      },
+      "periodic": {
+        "runs": 9,
+        "at_8M_gap": 10.20663440339851,
+        "final_gap": 9.893465987434615,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 4910407,
+        "resumed_after_2M_runs": 5,
+        "resumed_after_2M_events": 5,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8546238,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10593776,
+        "mean_last_improvement": 4080068.222222222
+      },
+      "h035": {
+        "runs": 9,
+        "at_8M_gap": 9.49251857095867,
+        "final_gap": 9.471095693645236,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 6935624,
+        "resumed_after_2M_runs": 4,
+        "resumed_after_2M_events": 4,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8526557.777777778,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10593109,
+        "mean_last_improvement": 3747571
+      },
+      "h0025": {
+        "runs": 9,
+        "at_8M_gap": 8.973514970153488,
+        "final_gap": 8.973514970153488,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5736340,
+        "resumed_after_2M_runs": 5,
+        "resumed_after_2M_events": 5,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8196214.888888889,
+        "median_evaluations": 8000001,
+        "max_evaluations": 9623462,
+        "mean_last_improvement": 4853500.222222222
+      }
+    },
+    "medium": {
+      "sa": {
+        "runs": 9,
+        "at_8M_gap": 4.852539339750421,
+        "final_gap": 4.721531397393916,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 4140341,
+        "resumed_after_2M_runs": 4,
+        "resumed_after_2M_events": 4,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8746764.666666666,
+        "median_evaluations": 8000001,
+        "max_evaluations": 11307553,
+        "mean_last_improvement": 5264043.888888889
+      },
+      "ga": {
+        "runs": 9,
+        "at_8M_gap": 13.087011967700859,
+        "final_gap": 13.012077535329183,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 7833672,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8346801.333333333,
+        "median_evaluations": 8000001,
+        "max_evaluations": 11121204,
+        "mean_last_improvement": 2665773.777777778
+      },
+      "periodic": {
+        "runs": 9,
+        "at_8M_gap": 9.348046165359815,
+        "final_gap": 9.348046165359815,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5297725,
+        "resumed_after_2M_runs": 6,
+        "resumed_after_2M_events": 6,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8098416.777777778,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8885743,
+        "mean_last_improvement": 3882248.5555555555
+      },
+      "h035": {
+        "runs": 9,
+        "at_8M_gap": 8.08726477909139,
+        "final_gap": 8.08726477909139,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 7097038,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8165611.444444444,
+        "median_evaluations": 8000001,
+        "max_evaluations": 9490495,
+        "mean_last_improvement": 3444512.111111111
+      },
+      "h0025": {
+        "runs": 9,
+        "at_8M_gap": 8.790602147291219,
+        "final_gap": 8.534069610714344,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 5425984,
+        "resumed_after_2M_runs": 5,
+        "resumed_after_2M_events": 7,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8600843.333333334,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10964063,
+        "mean_last_improvement": 4184619
+      }
+    },
+    "hard": {
+      "sa": {
+        "runs": 9,
+        "at_8M_gap": 5.631159793036243,
+        "final_gap": 5.523741196191664,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 3749830,
+        "resumed_after_2M_runs": 4,
+        "resumed_after_2M_events": 4,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8732874.111111112,
+        "median_evaluations": 8244502,
+        "max_evaluations": 11569514,
+        "mean_last_improvement": 6351783.888888889
+      },
+      "ga": {
+        "runs": 9,
+        "at_8M_gap": 17.250023476201875,
+        "final_gap": 17.250023476201875,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5061151,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8017238.333333333,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8155137,
+        "mean_last_improvement": 1759010
+      },
+      "periodic": {
+        "runs": 9,
+        "at_8M_gap": 13.518493545898757,
+        "final_gap": 13.518493545898757,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 2246280,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1839466.3333333333
+      },
+      "h035": {
+        "runs": 9,
+        "at_8M_gap": 13.501974038805637,
+        "final_gap": 13.501974038805637,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3792070,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8054530.222222222,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8490764,
+        "mean_last_improvement": 2713969.6666666665
+      },
+      "h0025": {
+        "runs": 9,
+        "at_8M_gap": 14.551647420459618,
+        "final_gap": 14.551647420459618,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3195944,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 9
+        },
+        "mean_evaluations": 8122075,
+        "median_evaluations": 8000001,
+        "max_evaluations": 9098667,
+        "mean_last_improvement": 3086405.777777778
+      }
+    },
+    "la37": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 1.5986638033882128,
+        "final_gap": 1.5986638033882128,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3591492,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2983018.6666666665
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 6.633261751371988,
+        "final_gap": 6.633261751371988,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3710595,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1539356.3333333333
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 4.414220949654021,
+        "final_gap": 4.414220949654021,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3073623,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1139387.6666666667
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 4.605106179909329,
+        "final_gap": 4.605106179909329,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1592875,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2038577.3333333333
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 4.652827487473157,
+        "final_gap": 4.652827487473157,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1064271,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 697950.3333333334
+      }
+    },
+    "ta01js": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 2.301651773625778,
+        "final_gap": 2.301651773625778,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3977994,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8180549.666666667,
+        "median_evaluations": 8241798,
+        "max_evaluations": 8299850,
+        "mean_last_improvement": 6163549.666666667
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 8.204711616571892,
+        "final_gap": 8.204711616571892,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3535520,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2795606
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 4.305442729488221,
+        "final_gap": 4.305442729488221,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5532557,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 5236450.666666667
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 5.469807744381262,
+        "final_gap": 5.469807744381262,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5777340,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8004511,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8013531,
+        "mean_last_improvement": 2114937.3333333335
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 4.819929596533983,
+        "final_gap": 4.819929596533983,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1469417,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1094466
+      }
+    },
+    "ta35js": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 0.13286829430327188,
+        "final_gap": 0.13286829430327188,
+        "optimal_8M": 2,
+        "optimal_final": 2,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3580991,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 3816848.6666666665
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 6.228201295465869,
+        "final_gap": 6.228201295465869,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3971291,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2682798.6666666665
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 2.8898854010961634,
+        "final_gap": 2.8898854010961634,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 670199,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 851228.6666666666
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 4.301611028068427,
+        "final_gap": 4.301611028068427,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1868806,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1510891
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 3.8365719980069755,
+        "final_gap": 3.8365719980069755,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5264486,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8261412.333333333,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8784235,
+        "mean_last_improvement": 3260198
+      }
+    },
+    "dmu03": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 5.260588307091419,
+        "final_gap": 5.260588307091419,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 2420517,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8103625.666666667,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8310875,
+        "mean_last_improvement": 4041919.3333333335
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 14.866349322592457,
+        "final_gap": 14.866349322592457,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 721238,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1015996.3333333334
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 10.508971072867082,
+        "final_gap": 9.862077383131941,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 3238660,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8864592.666666666,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10593776,
+        "mean_last_improvement": 3576032
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 9.666788722079824,
+        "final_gap": 9.666788722079824,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3938169,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2434479.6666666665
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 8.409617966556818,
+        "final_gap": 8.409617966556818,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3792192,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8541154.666666666,
+        "median_evaluations": 8000001,
+        "max_evaluations": 9623462,
+        "mean_last_improvement": 5757211
+      }
+    },
+    "ta12js": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 3.7551816630090222,
+        "final_gap": 3.7551816630090222,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3239919,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8296481.333333333,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8889442,
+        "mean_last_improvement": 4772289
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 11.655693733235797,
+        "final_gap": 11.655693733235797,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3573529,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 4030414
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 8.53450377956596,
+        "final_gap": 8.241892221409412,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 4910407,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8774120.333333334,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10322359,
+        "mean_last_improvement": 4555652.666666667
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 7.14459887832236,
+        "final_gap": 7.120214581809314,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 6935624,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8864370.333333334,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10593109,
+        "mean_last_improvement": 3860983
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 8.071202145818093,
+        "final_gap": 8.071202145818093,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5736340,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 3610167.6666666665
+      }
+    },
+    "dmu15": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 3.0710938278990927,
+        "final_gap": 2.6423372220560375,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 3,
+        "max_resumed_stagnation": 2919668,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 12151672,
+        "median_evaluations": 12183631,
+        "max_evaluations": 13324689,
+        "mean_last_improvement": 10151672
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 16.38249077674743,
+        "final_gap": 16.38249077674743,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1440369,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 768550.3333333334
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 11.576428357762488,
+        "final_gap": 11.576428357762488,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 2787674,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 4108520
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 11.666168112473825,
+        "final_gap": 11.626283777046565,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 5096998,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8715302,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10145904,
+        "mean_last_improvement": 4947250.333333333
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 10.439724798085551,
+        "final_gap": 10.439724798085551,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3873446,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8047489,
+        "median_evaluations": 8068704,
+        "max_evaluations": 8073762,
+        "mean_last_improvement": 5193122
+      }
+    },
+    "dmu04": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 3.3720494567253656,
+        "final_gap": 3.3720494567253656,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 4140341,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8343560.333333333,
+        "median_evaluations": 8143265,
+        "max_evaluations": 8887415,
+        "mean_last_improvement": 5962528
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 12.588984638441364,
+        "final_gap": 12.36418134132634,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 7833672,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 9040402,
+        "median_evaluations": 8000001,
+        "max_evaluations": 11121204,
+        "mean_last_improvement": 3249138.3333333335
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 8.717372299238166,
+        "final_gap": 8.717372299238166,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5297725,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8295248.333333333,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8885743,
+        "mean_last_improvement": 5415039.333333333
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 6.18209067066317,
+        "final_gap": 6.18209067066317,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1839315,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2972377.6666666665
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 7.630823029848882,
+        "final_gap": 7.018858498813538,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 5425984,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8988021.666666666,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10964063,
+        "mean_last_improvement": 4594407
+      }
+    },
+    "ta11js": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 6.165561287153033,
+        "final_gap": 5.772537460083518,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 2,
+        "max_resumed_stagnation": 3347546,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 9896732.666666666,
+        "median_evaluations": 10382644,
+        "max_evaluations": 11307553,
+        "mean_last_improvement": 6965154.666666667
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 12.994350282485875,
+        "final_gap": 12.994350282485875,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1493938,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1998690.6666666667
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 9.408007860476541,
+        "final_gap": 9.408007860476541,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 4149456,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 3034974
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 9.55539179562761,
+        "final_gap": 9.55539179562761,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 7097038,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8496832.333333334,
+        "median_evaluations": 8000001,
+        "max_evaluations": 9490495,
+        "mean_last_improvement": 4617088.666666667
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 9.113239990174405,
+        "final_gap": 9.113239990174405,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3066960,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 4826383.666666667
+      }
+    },
+    "dmu05": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 5.020007275372863,
+        "final_gap": 5.020007275372863,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 2169510,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2864449
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 13.677700982175336,
+        "final_gap": 13.677700982175336,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 4293335,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2749492.3333333335
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 9.91875833636474,
+        "final_gap": 9.91875833636474,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3471501,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 3196732.3333333335
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 8.52431187098339,
+        "final_gap": 8.52431187098339,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1755716,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2744070
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 9.62774342185037,
+        "final_gap": 9.470110343155087,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 3658210,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8814507.333333334,
+        "median_evaluations": 8000001,
+        "max_evaluations": 10443520,
+        "mean_last_improvement": 3133066.3333333335
+      }
+    },
+    "swv06": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 6.33873225354929,
+        "final_gap": 6.33873225354929,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3749830,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8693382.666666666,
+        "median_evaluations": 9037416,
+        "max_evaluations": 9042731,
+        "mean_last_improvement": 6380060.666666667
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 21.515696860627873,
+        "final_gap": 21.515696860627873,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3035218,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1137938
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 14.837032593481304,
+        "final_gap": 14.837032593481304,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1592215,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2216290
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 15.816836632673464,
+        "final_gap": 15.816836632673464,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1347976,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1395169.3333333333
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 16.936612677464506,
+        "final_gap": 16.936612677464506,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3195944,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 3516317
+      }
+    },
+    "swv09": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 5.800604229607251,
+        "final_gap": 5.478348439073515,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 1,
+        "max_resumed_stagnation": 2882594,
+        "resumed_after_2M_runs": 3,
+        "resumed_after_2M_events": 3,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 9423738.333333334,
+        "median_evaluations": 8701700,
+        "max_evaluations": 11569514,
+        "mean_last_improvement": 7419683.333333333
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 14.984894259818732,
+        "final_gap": 14.984894259818732,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 2807532,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 2030880
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 12.406847935548843,
+        "final_gap": 12.406847935548843,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 2246280,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 3139856.6666666665
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 12.346424974823767,
+        "final_gap": 12.346424974823767,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3792070,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8163588.666666667,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8490764,
+        "mean_last_improvement": 3693555
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 14.420946626384692,
+        "final_gap": 14.420946626384692,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1811543,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 1698965.6666666667
+      }
+    },
+    "dmu13": {
+      "sa": {
+        "runs": 3,
+        "at_8M_gap": 4.754142895952187,
+        "final_gap": 4.754142895952187,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 1174973,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8081501.333333333,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8244502,
+        "mean_last_improvement": 5255607.666666667
+      },
+      "ga": {
+        "runs": 3,
+        "at_8M_gap": 15.249479308159016,
+        "final_gap": 15.249479308159016,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 5061151,
+        "resumed_after_2M_runs": 1,
+        "resumed_after_2M_events": 1,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8051713,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8155137,
+        "mean_last_improvement": 2108212
+      },
+      "periodic": {
+        "runs": 3,
+        "at_8M_gap": 13.311600108666124,
+        "final_gap": 13.311600108666124,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 207102,
+        "resumed_after_2M_runs": 0,
+        "resumed_after_2M_events": 0,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 162252.33333333334
+      },
+      "h035": {
+        "runs": 3,
+        "at_8M_gap": 12.342660508919678,
+        "final_gap": 12.342660508919678,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 3596629,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8000001,
+        "median_evaluations": 8000001,
+        "max_evaluations": 8000001,
+        "mean_last_improvement": 3053184.6666666665
+      },
+      "h0025": {
+        "runs": 3,
+        "at_8M_gap": 12.297382957529656,
+        "final_gap": 12.297382957529656,
+        "optimal_8M": 0,
+        "optimal_final": 0,
+        "improved_after_8M": 0,
+        "max_resumed_stagnation": 2677170,
+        "resumed_after_2M_runs": 2,
+        "resumed_after_2M_events": 2,
+        "stops": {
+          "plateau": 3
+        },
+        "mean_evaluations": 8366223,
+        "median_evaluations": 8000001,
+        "max_evaluations": 9098667,
+        "mean_last_improvement": 4043934.6666666665
+      }
+    }
+  },
+  "seed_ranks": [
+    {
+      "name": "la37",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035",
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035",
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "la37",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035",
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035",
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "la37",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta01js",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta01js",
+      "seed": 1,
+      "at_8M": [
+        [
+          "h0025"
+        ],
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "h0025"
+        ],
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta01js",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta35js",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta35js",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta35js",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu03",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu03",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu03",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ],
+        [
+          "periodic"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ],
+        [
+          "periodic"
+        ]
+      ]
+    },
+    {
+      "name": "ta12js",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta12js",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta12js",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu15",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu15",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu15",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu04",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu04",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu04",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta11js",
+      "seed": 0,
+      "at_8M": [
+        [
+          "h0025"
+        ],
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "h0025"
+        ],
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta11js",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta11js",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga",
+          "h0025"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga",
+          "h0025"
+        ]
+      ]
+    },
+    {
+      "name": "dmu05",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu05",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ],
+        [
+          "h0025"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ],
+        [
+          "h0025"
+        ]
+      ]
+    },
+    {
+      "name": "dmu05",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv06",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv06",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv06",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv09",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv09",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv09",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ]
+      ]
+    },
+    {
+      "name": "dmu13",
+      "seed": 0,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu13",
+      "seed": 1,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu13",
+      "seed": 2,
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    }
+  ],
+  "problem_ranks": [
+    {
+      "name": "la37",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta01js",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta35js",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu03",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta12js",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu15",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu04",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "ta11js",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu05",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv06",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "swv09",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    },
+    {
+      "name": "dmu13",
+      "at_8M": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ],
+      "final": [
+        [
+          "sa"
+        ],
+        [
+          "h0025"
+        ],
+        [
+          "h035"
+        ],
+        [
+          "periodic"
+        ],
+        [
+          "ga"
+        ]
+      ]
+    }
+  ],
+  "top_including_ties": {
+    "problem_seed": {
+      "at_8M": {
+        "sa": 34,
+        "ga": 0,
+        "periodic": 0,
+        "h035": 0,
+        "h0025": 2
+      },
+      "final": {
+        "sa": 34,
+        "ga": 0,
+        "periodic": 0,
+        "h035": 0,
+        "h0025": 2
+      }
+    },
+    "problem_mean": {
+      "at_8M": {
+        "sa": 12,
+        "ga": 0,
+        "periodic": 0,
+        "h035": 0,
+        "h0025": 0
+      },
+      "final": {
+        "sa": 12,
+        "ga": 0,
+        "periodic": 0,
+        "h035": 0,
+        "h0025": 0
+      }
+    }
+  },
+  "pairs": {
+    "sa/ga/at_8M": {
+      "win": 36
+    },
+    "sa/ga/final": {
+      "win": 36
+    },
+    "sa/periodic/at_8M": {
+      "win": 36
+    },
+    "sa/periodic/final": {
+      "win": 36
+    },
+    "sa/h035/at_8M": {
+      "win": 36
+    },
+    "sa/h035/final": {
+      "win": 36
+    },
+    "sa/h0025/at_8M": {
+      "win": 34,
+      "loss": 2
+    },
+    "sa/h0025/final": {
+      "win": 34,
+      "loss": 2
+    },
+    "ga/periodic/at_8M": {
+      "loss": 34,
+      "win": 2
+    },
+    "ga/periodic/final": {
+      "loss": 34,
+      "win": 2
+    },
+    "ga/h035/at_8M": {
+      "loss": 36
+    },
+    "ga/h035/final": {
+      "loss": 36
+    },
+    "ga/h0025/at_8M": {
+      "loss": 33,
+      "tie": 1,
+      "win": 2
+    },
+    "ga/h0025/final": {
+      "loss": 33,
+      "tie": 1,
+      "win": 2
+    },
+    "periodic/h035/at_8M": {
+      "win": 17,
+      "loss": 19
+    },
+    "periodic/h035/final": {
+      "win": 17,
+      "loss": 19
+    },
+    "periodic/h0025/at_8M": {
+      "win": 16,
+      "loss": 20
+    },
+    "periodic/h0025/final": {
+      "win": 16,
+      "loss": 20
+    },
+    "h035/h0025/at_8M": {
+      "tie": 2,
+      "win": 19,
+      "loss": 15
+    },
+    "h035/h0025/final": {
+      "tie": 2,
+      "win": 18,
+      "loss": 16
+    }
+  },
+  "trials": [
+    {
+      "name": "dmu05",
+      "seed": 2,
+      "method": "h035",
+      "opt": 2749,
+      "at_1M": 3007,
+      "at_8M": 2979,
+      "final": 2979,
+      "total": 8000001,
+      "last": 1825556,
+      "reason": "plateau",
+      "n_updates": 63,
+      "max_resumed_plateau": 741914,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "ta12js",
+      "seed": 0,
+      "method": "ga",
+      "opt": 1367,
+      "at_1M": 1527,
+      "at_8M": 1509,
+      "final": 1509,
+      "total": 8000001,
+      "last": 3775610,
+      "reason": "plateau",
+      "n_updates": 29,
+      "max_resumed_plateau": 2175619,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1599990,
+          3775610,
+          1510,
+          1509
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu13",
+      "seed": 1,
+      "method": "sa",
+      "opt": 3681,
+      "at_1M": 3983,
+      "at_8M": 3793,
+      "final": 3793,
+      "total": 8244502,
+      "last": 6244502,
+      "reason": "plateau",
+      "n_updates": 126,
+      "max_resumed_plateau": 1174973,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta11js",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 1357,
+      "at_1M": 1534,
+      "at_8M": 1497,
+      "final": 1497,
+      "total": 8000001,
+      "last": 5991902,
+      "reason": "plateau",
+      "n_updates": 42,
+      "max_resumed_plateau": 3066960,
+      "resumed_plateaus": 2,
+      "resumed_intervals": [
+        [
+          177219,
+          3244180,
+          1534,
+          1530
+        ],
+        [
+          3716619,
+          5808754,
+          1502,
+          1501
+        ]
+      ],
+      "old_history_checked": 1911
+    },
+    {
+      "name": "ta11js",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 1357,
+      "at_1M": 1497,
+      "at_8M": 1489,
+      "final": 1489,
+      "total": 8000001,
+      "last": 5479852,
+      "reason": "plateau",
+      "n_updates": 51,
+      "max_resumed_plateau": 4149456,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          499807,
+          4649264,
+          1497,
+          1494
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu13",
+      "seed": 0,
+      "method": "ga",
+      "opt": 3681,
+      "at_1M": 4271,
+      "at_8M": 4271,
+      "final": 4271,
+      "total": 8000001,
+      "last": 18746,
+      "reason": "plateau",
+      "n_updates": 29,
+      "max_resumed_plateau": 10288,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta11js",
+      "seed": 0,
+      "method": "ga",
+      "opt": 1357,
+      "at_1M": 1590,
+      "at_8M": 1564,
+      "final": 1564,
+      "total": 8000001,
+      "last": 2617863,
+      "reason": "plateau",
+      "n_updates": 30,
+      "max_resumed_plateau": 1493938,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta35js",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 2007,
+      "at_1M": 2048,
+      "at_8M": 2048,
+      "final": 2048,
+      "total": 8000001,
+      "last": 790570,
+      "reason": "plateau",
+      "n_updates": 53,
+      "max_resumed_plateau": 407850,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu05",
+      "seed": 2,
+      "method": "sa",
+      "opt": 2749,
+      "at_1M": 2957,
+      "at_8M": 2904,
+      "final": 2904,
+      "total": 8000001,
+      "last": 4258481,
+      "reason": "plateau",
+      "n_updates": 61,
+      "max_resumed_plateau": 2169510,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          2088970,
+          4258481,
+          2908,
+          2904
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 2669,
+      "at_1M": 2960,
+      "at_8M": 2949,
+      "final": 2949,
+      "total": 8885743,
+      "last": 6885743,
+      "reason": "plateau",
+      "n_updates": 54,
+      "max_resumed_plateau": 5297725,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          675109,
+          5972835,
+          2960,
+          2957
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta01js",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 1231,
+      "at_1M": 1303,
+      "at_8M": 1303,
+      "final": 1303,
+      "total": 8000001,
+      "last": 776465,
+      "reason": "plateau",
+      "n_updates": 35,
+      "max_resumed_plateau": 426910,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1959
+    },
+    {
+      "name": "la37",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 1397,
+      "at_1M": 1452,
+      "at_8M": 1452,
+      "final": 1452,
+      "total": 8000001,
+      "last": 466567,
+      "reason": "plateau",
+      "n_updates": 27,
+      "max_resumed_plateau": 391434,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 2004
+    },
+    {
+      "name": "swv09",
+      "seed": 1,
+      "method": "ga",
+      "opt": 1655,
+      "at_1M": 1930,
+      "at_8M": 1881,
+      "final": 1881,
+      "total": 8000001,
+      "last": 2002221,
+      "reason": "plateau",
+      "n_updates": 42,
+      "max_resumed_plateau": 828203,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv06",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 1667,
+      "at_1M": 1956,
+      "at_8M": 1943,
+      "final": 1943,
+      "total": 8000001,
+      "last": 5776860,
+      "reason": "plateau",
+      "n_updates": 48,
+      "max_resumed_plateau": 3195944,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          667307,
+          3863252,
+          1956,
+          1954
+        ]
+      ],
+      "old_history_checked": 1890
+    },
+    {
+      "name": "dmu03",
+      "seed": 2,
+      "method": "ga",
+      "opt": 2731,
+      "at_1M": 3139,
+      "at_8M": 3027,
+      "final": 3027,
+      "total": 8000001,
+      "last": 1326180,
+      "reason": "plateau",
+      "n_updates": 42,
+      "max_resumed_plateau": 599760,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta01js",
+      "seed": 2,
+      "method": "h035",
+      "opt": 1231,
+      "at_1M": 1283,
+      "at_8M": 1283,
+      "final": 1283,
+      "total": 8000001,
+      "last": 32271,
+      "reason": "plateau",
+      "n_updates": 35,
+      "max_resumed_plateau": 7586,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "dmu04",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 2669,
+      "at_1M": 2930,
+      "at_8M": 2870,
+      "final": 2870,
+      "total": 8000001,
+      "last": 5724053,
+      "reason": "plateau",
+      "n_updates": 67,
+      "max_resumed_plateau": 1905962,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta12js",
+      "seed": 0,
+      "method": "h035",
+      "opt": 1367,
+      "at_1M": 1447,
+      "at_8M": 1447,
+      "final": 1447,
+      "total": 8000001,
+      "last": 398910,
+      "reason": "plateau",
+      "n_updates": 51,
+      "max_resumed_plateau": 171800,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "swv06",
+      "seed": 1,
+      "method": "h035",
+      "opt": 1667,
+      "at_1M": 1951,
+      "at_8M": 1898,
+      "final": 1898,
+      "total": 8000001,
+      "last": 1831414,
+      "reason": "plateau",
+      "n_updates": 78,
+      "max_resumed_plateau": 427448,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1730
+    },
+    {
+      "name": "swv09",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 1655,
+      "at_1M": 1926,
+      "at_8M": 1912,
+      "final": 1912,
+      "total": 8000001,
+      "last": 4136582,
+      "reason": "plateau",
+      "n_updates": 36,
+      "max_resumed_plateau": 1557584,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu03",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 2731,
+      "at_1M": 3029,
+      "at_8M": 3029,
+      "final": 3029,
+      "total": 8000001,
+      "last": 650778,
+      "reason": "plateau",
+      "n_updates": 31,
+      "max_resumed_plateau": 638745,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu13",
+      "seed": 1,
+      "method": "ga",
+      "opt": 3681,
+      "at_1M": 4238,
+      "at_8M": 4238,
+      "final": 4238,
+      "total": 8000001,
+      "last": 150753,
+      "reason": "plateau",
+      "n_updates": 36,
+      "max_resumed_plateau": 77738,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 2669,
+      "at_1M": 2830,
+      "at_8M": 2814,
+      "final": 2814,
+      "total": 8000001,
+      "last": 4403194,
+      "reason": "plateau",
+      "n_updates": 51,
+      "max_resumed_plateau": 3548816,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          369901,
+          3918718,
+          2830,
+          2822
+        ]
+      ],
+      "old_history_checked": 1771
+    },
+    {
+      "name": "dmu04",
+      "seed": 1,
+      "method": "ga",
+      "opt": 2669,
+      "at_1M": 3018,
+      "at_8M": 3006,
+      "final": 2988,
+      "total": 11121204,
+      "last": 9121204,
+      "reason": "plateau",
+      "n_updates": 34,
+      "max_resumed_plateau": 7833672,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          62248,
+          7895921,
+          3018,
+          3017
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta01js",
+      "seed": 1,
+      "method": "h035",
+      "opt": 1231,
+      "at_1M": 1300,
+      "at_8M": 1300,
+      "final": 1300,
+      "total": 8000001,
+      "last": 299010,
+      "reason": "plateau",
+      "n_updates": 32,
+      "max_resumed_plateau": 167729,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "dmu13",
+      "seed": 2,
+      "method": "ga",
+      "opt": 3681,
+      "at_1M": 4229,
+      "at_8M": 4218,
+      "final": 4218,
+      "total": 8155137,
+      "last": 6155137,
+      "reason": "plateau",
+      "n_updates": 39,
+      "max_resumed_plateau": 5061151,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1093985,
+          6155137,
+          4222,
+          4218
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu03",
+      "seed": 0,
+      "method": "ga",
+      "opt": 2731,
+      "at_1M": 3231,
+      "at_8M": 3231,
+      "final": 3231,
+      "total": 8000001,
+      "last": 223869,
+      "reason": "plateau",
+      "n_updates": 20,
+      "max_resumed_plateau": 145106,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 1367,
+      "at_1M": 1487,
+      "at_8M": 1485,
+      "final": 1485,
+      "total": 8000001,
+      "last": 5798782,
+      "reason": "plateau",
+      "n_updates": 48,
+      "max_resumed_plateau": 5736340,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          58886,
+          5795227,
+          1487,
+          1486
+        ]
+      ],
+      "old_history_checked": 1736
+    },
+    {
+      "name": "ta01js",
+      "seed": 2,
+      "method": "ga",
+      "opt": 1231,
+      "at_1M": 1330,
+      "at_8M": 1320,
+      "final": 1320,
+      "total": 8000001,
+      "last": 3545119,
+      "reason": "plateau",
+      "n_updates": 20,
+      "max_resumed_plateau": 3535520,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          9598,
+          3545119,
+          1330,
+          1320
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu03",
+      "seed": 0,
+      "method": "sa",
+      "opt": 2731,
+      "at_1M": 2905,
+      "at_8M": 2879,
+      "final": 2879,
+      "total": 8000001,
+      "last": 3700003,
+      "reason": "plateau",
+      "n_updates": 72,
+      "max_resumed_plateau": 2420517,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1235520,
+          3656038,
+          2886,
+          2881
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu15",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 3343,
+      "at_1M": 3705,
+      "at_8M": 3689,
+      "final": 3689,
+      "total": 8000001,
+      "last": 3983987,
+      "reason": "plateau",
+      "n_updates": 63,
+      "max_resumed_plateau": 1426463,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "swv06",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 1667,
+      "at_1M": 1905,
+      "at_8M": 1905,
+      "final": 1905,
+      "total": 8000001,
+      "last": 759704,
+      "reason": "plateau",
+      "n_updates": 43,
+      "max_resumed_plateau": 670993,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "swv06",
+      "seed": 1,
+      "method": "sa",
+      "opt": 1667,
+      "at_1M": 1907,
+      "at_8M": 1792,
+      "final": 1792,
+      "total": 8000001,
+      "last": 5060035,
+      "reason": "plateau",
+      "n_updates": 132,
+      "max_resumed_plateau": 794827,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "la37",
+      "seed": 1,
+      "method": "sa",
+      "opt": 1397,
+      "at_1M": 1447,
+      "at_8M": 1419,
+      "final": 1419,
+      "total": 8000001,
+      "last": 1356185,
+      "reason": "plateau",
+      "n_updates": 49,
+      "max_resumed_plateau": 506333,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu05",
+      "seed": 1,
+      "method": "ga",
+      "opt": 2749,
+      "at_1M": 3054,
+      "at_8M": 3051,
+      "final": 3051,
+      "total": 8000001,
+      "last": 4803062,
+      "reason": "plateau",
+      "n_updates": 34,
+      "max_resumed_plateau": 4293335,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          509726,
+          4803062,
+          3054,
+          3051
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv09",
+      "seed": 0,
+      "method": "ga",
+      "opt": 1655,
+      "at_1M": 1956,
+      "at_8M": 1945,
+      "final": 1945,
+      "total": 8000001,
+      "last": 3620443,
+      "reason": "plateau",
+      "n_updates": 31,
+      "max_resumed_plateau": 2807532,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          50730,
+          2858263,
+          1956,
+          1949
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv06",
+      "seed": 2,
+      "method": "h035",
+      "opt": 1667,
+      "at_1M": 1949,
+      "at_8M": 1949,
+      "final": 1949,
+      "total": 8000001,
+      "last": 182391,
+      "reason": "plateau",
+      "n_updates": 34,
+      "max_resumed_plateau": 85868,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "ta35js",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 2007,
+      "at_1M": 2132,
+      "at_8M": 2109,
+      "final": 2109,
+      "total": 8000001,
+      "last": 2775799,
+      "reason": "plateau",
+      "n_updates": 33,
+      "max_resumed_plateau": 2029073,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          430954,
+          2460028,
+          2132,
+          2126
+        ]
+      ],
+      "old_history_checked": 1757
+    },
+    {
+      "name": "dmu05",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 2749,
+      "at_1M": 3078,
+      "at_8M": 3078,
+      "final": 3078,
+      "total": 8000001,
+      "last": 89856,
+      "reason": "plateau",
+      "n_updates": 36,
+      "max_resumed_plateau": 61900,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta35js",
+      "seed": 0,
+      "method": "ga",
+      "opt": 2007,
+      "at_1M": 2117,
+      "at_8M": 2103,
+      "final": 2103,
+      "total": 8000001,
+      "last": 1883803,
+      "reason": "plateau",
+      "n_updates": 33,
+      "max_resumed_plateau": 1082596,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu05",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 2749,
+      "at_1M": 3063,
+      "at_8M": 3063,
+      "final": 3063,
+      "total": 8000001,
+      "last": 733543,
+      "reason": "plateau",
+      "n_updates": 35,
+      "max_resumed_plateau": 550619,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1887
+    },
+    {
+      "name": "dmu04",
+      "seed": 0,
+      "method": "sa",
+      "opt": 2669,
+      "at_1M": 2843,
+      "at_8M": 2777,
+      "final": 2777,
+      "total": 8887415,
+      "last": 6887415,
+      "reason": "plateau",
+      "n_updates": 93,
+      "max_resumed_plateau": 1917111,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 2,
+      "method": "sa",
+      "opt": 2669,
+      "at_1M": 2920,
+      "at_8M": 2755,
+      "final": 2755,
+      "total": 8000001,
+      "last": 4856904,
+      "reason": "plateau",
+      "n_updates": 103,
+      "max_resumed_plateau": 1548135,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta35js",
+      "seed": 2,
+      "method": "ga",
+      "opt": 2007,
+      "at_1M": 2189,
+      "at_8M": 2181,
+      "final": 2181,
+      "total": 8000001,
+      "last": 5680035,
+      "reason": "plateau",
+      "n_updates": 18,
+      "max_resumed_plateau": 3971291,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1708743,
+          5680035,
+          2182,
+          2181
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu05",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 2749,
+      "at_1M": 3023,
+      "at_8M": 2954,
+      "final": 2954,
+      "total": 8000001,
+      "last": 5100466,
+      "reason": "plateau",
+      "n_updates": 43,
+      "max_resumed_plateau": 3471501,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1619198,
+          5090700,
+          2971,
+          2970
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu13",
+      "seed": 1,
+      "method": "h035",
+      "opt": 3681,
+      "at_1M": 4158,
+      "at_8M": 4158,
+      "final": 4158,
+      "total": 8000001,
+      "last": 655707,
+      "reason": "plateau",
+      "n_updates": 44,
+      "max_resumed_plateau": 501306,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "la37",
+      "seed": 1,
+      "method": "h035",
+      "opt": 1397,
+      "at_1M": 1452,
+      "at_8M": 1452,
+      "final": 1452,
+      "total": 8000001,
+      "last": 133371,
+      "reason": "plateau",
+      "n_updates": 26,
+      "max_resumed_plateau": 68590,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "ta11js",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 1357,
+      "at_1M": 1515,
+      "at_8M": 1425,
+      "final": 1425,
+      "total": 8000001,
+      "last": 4620987,
+      "reason": "plateau",
+      "n_updates": 63,
+      "max_resumed_plateau": 1406372,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1796
+    },
+    {
+      "name": "dmu13",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 3681,
+      "at_1M": 4163,
+      "at_8M": 4163,
+      "final": 4163,
+      "total": 8000001,
+      "last": 124633,
+      "reason": "plateau",
+      "n_updates": 48,
+      "max_resumed_plateau": 30763,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu13",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 3681,
+      "at_1M": 4201,
+      "at_8M": 4186,
+      "final": 4186,
+      "total": 8000001,
+      "last": 2498923,
+      "reason": "plateau",
+      "n_updates": 40,
+      "max_resumed_plateau": 2433173,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          64748,
+          2497922,
+          4201,
+          4197
+        ]
+      ],
+      "old_history_checked": 1759
+    },
+    {
+      "name": "la37",
+      "seed": 0,
+      "method": "sa",
+      "opt": 1397,
+      "at_1M": 1450,
+      "at_8M": 1425,
+      "final": 1425,
+      "total": 8000001,
+      "last": 2181149,
+      "reason": "plateau",
+      "n_updates": 52,
+      "max_resumed_plateau": 559242,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 1,
+      "method": "sa",
+      "opt": 2669,
+      "at_1M": 2795,
+      "at_8M": 2745,
+      "final": 2745,
+      "total": 8143265,
+      "last": 6143265,
+      "reason": "plateau",
+      "n_updates": 86,
+      "max_resumed_plateau": 4140341,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1268138,
+          5408480,
+          2780,
+          2757
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu15",
+      "seed": 1,
+      "method": "h035",
+      "opt": 3343,
+      "at_1M": 3796,
+      "at_8M": 3742,
+      "final": 3742,
+      "total": 8000001,
+      "last": 1535769,
+      "reason": "plateau",
+      "n_updates": 42,
+      "max_resumed_plateau": 1248252,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "dmu15",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 3343,
+      "at_1M": 3830,
+      "at_8M": 3762,
+      "final": 3762,
+      "total": 8000001,
+      "last": 3747930,
+      "reason": "plateau",
+      "n_updates": 58,
+      "max_resumed_plateau": 2604270,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          367593,
+          2971864,
+          3830,
+          3829
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta35js",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 2007,
+      "at_1M": 2099,
+      "at_8M": 2099,
+      "final": 2099,
+      "total": 8000001,
+      "last": 212763,
+      "reason": "plateau",
+      "n_updates": 37,
+      "max_resumed_plateau": 102392,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu03",
+      "seed": 1,
+      "method": "sa",
+      "opt": 2731,
+      "at_1M": 2903,
+      "at_8M": 2876,
+      "final": 2876,
+      "total": 8000001,
+      "last": 2114880,
+      "reason": "plateau",
+      "n_updates": 69,
+      "max_resumed_plateau": 992857,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta11js",
+      "seed": 2,
+      "method": "h035",
+      "opt": 1357,
+      "at_1M": 1479,
+      "at_8M": 1460,
+      "final": 1460,
+      "total": 8000001,
+      "last": 3599054,
+      "reason": "plateau",
+      "n_updates": 61,
+      "max_resumed_plateau": 1804364,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "dmu03",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 2731,
+      "at_1M": 3120,
+      "at_8M": 2960,
+      "final": 2960,
+      "total": 9623462,
+      "last": 7623462,
+      "reason": "plateau",
+      "n_updates": 55,
+      "max_resumed_plateau": 3792192,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          112195,
+          3904388,
+          3120,
+          3109
+        ]
+      ],
+      "old_history_checked": 1767
+    },
+    {
+      "name": "ta01js",
+      "seed": 0,
+      "method": "sa",
+      "opt": 1231,
+      "at_1M": 1288,
+      "at_8M": 1252,
+      "final": 1252,
+      "total": 8000001,
+      "last": 5949001,
+      "reason": "plateau",
+      "n_updates": 63,
+      "max_resumed_plateau": 2913271,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          2976572,
+          5889844,
+          1261,
+          1258
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu15",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 3343,
+      "at_1M": 3783,
+      "at_8M": 3652,
+      "final": 3652,
+      "total": 8068704,
+      "last": 6068704,
+      "reason": "plateau",
+      "n_updates": 89,
+      "max_resumed_plateau": 1581050,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1743
+    },
+    {
+      "name": "swv06",
+      "seed": 2,
+      "method": "ga",
+      "opt": 1667,
+      "at_1M": 2066,
+      "at_8M": 2047,
+      "final": 2047,
+      "total": 8000001,
+      "last": 3116295,
+      "reason": "plateau",
+      "n_updates": 21,
+      "max_resumed_plateau": 3035218,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          4276,
+          3039495,
+          2066,
+          2063
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu13",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 3681,
+      "at_1M": 4170,
+      "at_8M": 4123,
+      "final": 4123,
+      "total": 8000001,
+      "last": 2534214,
+      "reason": "plateau",
+      "n_updates": 57,
+      "max_resumed_plateau": 994533,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1760
+    },
+    {
+      "name": "la37",
+      "seed": 2,
+      "method": "ga",
+      "opt": 1397,
+      "at_1M": 1493,
+      "at_8M": 1493,
+      "final": 1493,
+      "total": 8000001,
+      "last": 7490,
+      "reason": "plateau",
+      "n_updates": 28,
+      "max_resumed_plateau": 1638,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu13",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 3681,
+      "at_1M": 4184,
+      "at_8M": 4184,
+      "final": 4184,
+      "total": 8000001,
+      "last": 275139,
+      "reason": "plateau",
+      "n_updates": 44,
+      "max_resumed_plateau": 207102,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta12js",
+      "seed": 2,
+      "method": "h035",
+      "opt": 1367,
+      "at_1M": 1477,
+      "at_8M": 1461,
+      "final": 1460,
+      "total": 10593109,
+      "last": 8593109,
+      "reason": "plateau",
+      "n_updates": 65,
+      "max_resumed_plateau": 6935624,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          613433,
+          7549058,
+          1477,
+          1475
+        ]
+      ],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "swv06",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 1667,
+      "at_1M": 1972,
+      "at_8M": 1956,
+      "final": 1956,
+      "total": 8000001,
+      "last": 2158887,
+      "reason": "plateau",
+      "n_updates": 43,
+      "max_resumed_plateau": 1154523,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 2015
+    },
+    {
+      "name": "dmu03",
+      "seed": 2,
+      "method": "sa",
+      "opt": 2731,
+      "at_1M": 2928,
+      "at_8M": 2869,
+      "final": 2869,
+      "total": 8310875,
+      "last": 6310875,
+      "reason": "plateau",
+      "n_updates": 90,
+      "max_resumed_plateau": 2270280,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1035014,
+          3305295,
+          2916,
+          2914
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu15",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 3343,
+      "at_1M": 3769,
+      "at_8M": 3751,
+      "final": 3751,
+      "total": 8073762,
+      "last": 6073762,
+      "reason": "plateau",
+      "n_updates": 50,
+      "max_resumed_plateau": 3873446,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          2023592,
+          5897039,
+          3763,
+          3757
+        ]
+      ],
+      "old_history_checked": 1766
+    },
+    {
+      "name": "ta01js",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 1231,
+      "at_1M": 1297,
+      "at_8M": 1297,
+      "final": 1297,
+      "total": 8000001,
+      "last": 548379,
+      "reason": "plateau",
+      "n_updates": 30,
+      "max_resumed_plateau": 258944,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1819
+    },
+    {
+      "name": "dmu13",
+      "seed": 0,
+      "method": "h035",
+      "opt": 3681,
+      "at_1M": 4241,
+      "at_8M": 4146,
+      "final": 4146,
+      "total": 8000001,
+      "last": 4380766,
+      "reason": "plateau",
+      "n_updates": 50,
+      "max_resumed_plateau": 3596629,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          547792,
+          4144422,
+          4241,
+          4234
+        ]
+      ],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "dmu15",
+      "seed": 0,
+      "method": "sa",
+      "opt": 3343,
+      "at_1M": 3676,
+      "at_8M": 3438,
+      "final": 3426,
+      "total": 12183631,
+      "last": 10183631,
+      "reason": "plateau",
+      "n_updates": 150,
+      "max_resumed_plateau": 1155133,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta35js",
+      "seed": 1,
+      "method": "h035",
+      "opt": 2007,
+      "at_1M": 2080,
+      "at_8M": 2080,
+      "final": 2080,
+      "total": 8000001,
+      "last": 313937,
+      "reason": "plateau",
+      "n_updates": 29,
+      "max_resumed_plateau": 170731,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "ta35js",
+      "seed": 2,
+      "method": "h035",
+      "opt": 2007,
+      "at_1M": 2147,
+      "at_8M": 2122,
+      "final": 2122,
+      "total": 8000001,
+      "last": 3970815,
+      "reason": "plateau",
+      "n_updates": 37,
+      "max_resumed_plateau": 1868806,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "ta35js",
+      "seed": 0,
+      "method": "h035",
+      "opt": 2007,
+      "at_1M": 2078,
+      "at_8M": 2078,
+      "final": 2078,
+      "total": 8000001,
+      "last": 247921,
+      "reason": "plateau",
+      "n_updates": 44,
+      "max_resumed_plateau": 216874,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "ta11js",
+      "seed": 1,
+      "method": "h035",
+      "opt": 1357,
+      "at_1M": 1536,
+      "at_8M": 1516,
+      "final": 1516,
+      "total": 8000001,
+      "last": 2761717,
+      "reason": "plateau",
+      "n_updates": 50,
+      "max_resumed_plateau": 1377080,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "ta11js",
+      "seed": 0,
+      "method": "h035",
+      "opt": 1357,
+      "at_1M": 1494,
+      "at_8M": 1484,
+      "final": 1484,
+      "total": 9490495,
+      "last": 7490495,
+      "reason": "plateau",
+      "n_updates": 50,
+      "max_resumed_plateau": 7097038,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          389929,
+          7486968,
+          1494,
+          1491
+        ]
+      ],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "dmu05",
+      "seed": 1,
+      "method": "h035",
+      "opt": 2749,
+      "at_1M": 3002,
+      "at_8M": 2968,
+      "final": 2968,
+      "total": 8000001,
+      "last": 2126883,
+      "reason": "plateau",
+      "n_updates": 47,
+      "max_resumed_plateau": 1755716,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "ta35js",
+      "seed": 0,
+      "method": "sa",
+      "opt": 2007,
+      "at_1M": 2074,
+      "at_8M": 2007,
+      "final": 2007,
+      "total": 8000001,
+      "last": 2928424,
+      "reason": "plateau",
+      "n_updates": 63,
+      "max_resumed_plateau": 747509,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 2,
+      "method": "h035",
+      "opt": 2669,
+      "at_1M": 2989,
+      "at_8M": 2799,
+      "final": 2799,
+      "total": 8000001,
+      "last": 3968783,
+      "reason": "plateau",
+      "n_updates": 54,
+      "max_resumed_plateau": 1839315,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "dmu05",
+      "seed": 0,
+      "method": "ga",
+      "opt": 2749,
+      "at_1M": 3204,
+      "at_8M": 3193,
+      "final": 3193,
+      "total": 8000001,
+      "last": 1376716,
+      "reason": "plateau",
+      "n_updates": 23,
+      "max_resumed_plateau": 619282,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 1,
+      "method": "sa",
+      "opt": 1367,
+      "at_1M": 1458,
+      "at_8M": 1403,
+      "final": 1403,
+      "total": 8889442,
+      "last": 6889442,
+      "reason": "plateau",
+      "n_updates": 87,
+      "max_resumed_plateau": 3239919,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          3649522,
+          6889442,
+          1404,
+          1403
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv09",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 1655,
+      "at_1M": 1834,
+      "at_8M": 1825,
+      "final": 1825,
+      "total": 8000001,
+      "last": 1529942,
+      "reason": "plateau",
+      "n_updates": 64,
+      "max_resumed_plateau": 958773,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta11js",
+      "seed": 0,
+      "method": "sa",
+      "opt": 1357,
+      "at_1M": 1478,
+      "at_8M": 1444,
+      "final": 1443,
+      "total": 10382644,
+      "last": 8382644,
+      "reason": "plateau",
+      "n_updates": 56,
+      "max_resumed_plateau": 3347546,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1856011,
+          5203558,
+          1466,
+          1465
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 1367,
+      "at_1M": 1502,
+      "at_8M": 1502,
+      "final": 1502,
+      "total": 8000001,
+      "last": 34098,
+      "reason": "plateau",
+      "n_updates": 40,
+      "max_resumed_plateau": 11033,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "swv09",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 1655,
+      "at_1M": 1904,
+      "at_8M": 1904,
+      "final": 1904,
+      "total": 8000001,
+      "last": 210500,
+      "reason": "plateau",
+      "n_updates": 42,
+      "max_resumed_plateau": 97054,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1999
+    },
+    {
+      "name": "dmu15",
+      "seed": 1,
+      "method": "sa",
+      "opt": 3343,
+      "at_1M": 3663,
+      "at_8M": 3458,
+      "final": 3429,
+      "total": 13324689,
+      "last": 11324689,
+      "reason": "plateau",
+      "n_updates": 142,
+      "max_resumed_plateau": 2919668,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          4204556,
+          7124225,
+          3492,
+          3486
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta35js",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 2007,
+      "at_1M": 2059,
+      "at_8M": 2048,
+      "final": 2048,
+      "total": 8000001,
+      "last": 1550353,
+      "reason": "plateau",
+      "n_updates": 53,
+      "max_resumed_plateau": 670199,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta01js",
+      "seed": 1,
+      "method": "sa",
+      "opt": 1231,
+      "at_1M": 1280,
+      "at_8M": 1272,
+      "final": 1272,
+      "total": 8241798,
+      "last": 6241798,
+      "reason": "plateau",
+      "n_updates": 36,
+      "max_resumed_plateau": 3977994,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          770003,
+          4747998,
+          1280,
+          1278
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv06",
+      "seed": 0,
+      "method": "ga",
+      "opt": 1667,
+      "at_1M": 1981,
+      "at_8M": 1981,
+      "final": 1981,
+      "total": 8000001,
+      "last": 256078,
+      "reason": "plateau",
+      "n_updates": 33,
+      "max_resumed_plateau": 72069,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 1367,
+      "at_1M": 1492,
+      "at_8M": 1465,
+      "final": 1465,
+      "total": 8000001,
+      "last": 5310501,
+      "reason": "plateau",
+      "n_updates": 63,
+      "max_resumed_plateau": 3260180,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1349696,
+          4609877,
+          1490,
+          1489
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu15",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 3343,
+      "at_1M": 3782,
+      "at_8M": 3673,
+      "final": 3673,
+      "total": 8000001,
+      "last": 3436900,
+      "reason": "plateau",
+      "n_updates": 53,
+      "max_resumed_plateau": 1200029,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1740
+    },
+    {
+      "name": "ta01js",
+      "seed": 1,
+      "method": "ga",
+      "opt": 1231,
+      "at_1M": 1334,
+      "at_8M": 1318,
+      "final": 1318,
+      "total": 8000001,
+      "last": 1527205,
+      "reason": "plateau",
+      "n_updates": 27,
+      "max_resumed_plateau": 1200489,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 2669,
+      "at_1M": 2890,
+      "at_8M": 2886,
+      "final": 2886,
+      "total": 8000001,
+      "last": 3635322,
+      "reason": "plateau",
+      "n_updates": 50,
+      "max_resumed_plateau": 2260387,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          204002,
+          2464390,
+          2890,
+          2889
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "la37",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 1397,
+      "at_1M": 1467,
+      "at_8M": 1467,
+      "final": 1467,
+      "total": 8000001,
+      "last": 183208,
+      "reason": "plateau",
+      "n_updates": 47,
+      "max_resumed_plateau": 121220,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta35js",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 2007,
+      "at_1M": 2075,
+      "at_8M": 2046,
+      "final": 2046,
+      "total": 8784235,
+      "last": 6784235,
+      "reason": "plateau",
+      "n_updates": 50,
+      "max_resumed_plateau": 5264486,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1519748,
+          6784235,
+          2056,
+          2046
+        ]
+      ],
+      "old_history_checked": 1779
+    },
+    {
+      "name": "swv09",
+      "seed": 1,
+      "method": "sa",
+      "opt": 1655,
+      "at_1M": 1863,
+      "at_8M": 1742,
+      "final": 1726,
+      "total": 11569514,
+      "last": 9569514,
+      "reason": "plateau",
+      "n_updates": 116,
+      "max_resumed_plateau": 2882594,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          4753342,
+          7635937,
+          1746,
+          1742
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 2669,
+      "at_1M": 2919,
+      "at_8M": 2876,
+      "final": 2827,
+      "total": 10964063,
+      "last": 8964063,
+      "reason": "plateau",
+      "n_updates": 65,
+      "max_resumed_plateau": 5425984,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1577906,
+          7003891,
+          2893,
+          2886
+        ]
+      ],
+      "old_history_checked": 1743
+    },
+    {
+      "name": "ta01js",
+      "seed": 2,
+      "method": "sa",
+      "opt": 1231,
+      "at_1M": 1295,
+      "at_8M": 1254,
+      "final": 1254,
+      "total": 8299850,
+      "last": 6299850,
+      "reason": "plateau",
+      "n_updates": 57,
+      "max_resumed_plateau": 2670372,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          3629477,
+          6299850,
+          1256,
+          1254
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 0,
+      "method": "sa",
+      "opt": 1367,
+      "at_1M": 1486,
+      "at_8M": 1433,
+      "final": 1433,
+      "total": 8000001,
+      "last": 3315016,
+      "reason": "plateau",
+      "n_updates": 68,
+      "max_resumed_plateau": 972629,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu13",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 3681,
+      "at_1M": 4153,
+      "at_8M": 4092,
+      "final": 4092,
+      "total": 9098667,
+      "last": 7098667,
+      "reason": "plateau",
+      "n_updates": 65,
+      "max_resumed_plateau": 2677170,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          3938257,
+          6615428,
+          4113,
+          4108
+        ]
+      ],
+      "old_history_checked": 1746
+    },
+    {
+      "name": "ta01js",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 1231,
+      "at_1M": 1280,
+      "at_8M": 1271,
+      "final": 1271,
+      "total": 8000001,
+      "last": 1958554,
+      "reason": "plateau",
+      "n_updates": 34,
+      "max_resumed_plateau": 1469417,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1787
+    },
+    {
+      "name": "swv09",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 1655,
+      "at_1M": 1917,
+      "at_8M": 1917,
+      "final": 1917,
+      "total": 8000001,
+      "last": 781087,
+      "reason": "plateau",
+      "n_updates": 38,
+      "max_resumed_plateau": 263648,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 2004
+    },
+    {
+      "name": "dmu05",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 2749,
+      "at_1M": 3075,
+      "at_8M": 3033,
+      "final": 3033,
+      "total": 8000001,
+      "last": 4399875,
+      "reason": "plateau",
+      "n_updates": 37,
+      "max_resumed_plateau": 3278141,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          449520,
+          3727662,
+          3075,
+          3073
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta12js",
+      "seed": 1,
+      "method": "ga",
+      "opt": 1367,
+      "at_1M": 1667,
+      "at_8M": 1536,
+      "final": 1536,
+      "total": 8000001,
+      "last": 5471121,
+      "reason": "plateau",
+      "n_updates": 41,
+      "max_resumed_plateau": 3573529,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1254533,
+          4828063,
+          1605,
+          1604
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 2669,
+      "at_1M": 2928,
+      "at_8M": 2928,
+      "final": 2928,
+      "total": 8000001,
+      "last": 415964,
+      "reason": "plateau",
+      "n_updates": 45,
+      "max_resumed_plateau": 350985,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1748
+    },
+    {
+      "name": "dmu15",
+      "seed": 2,
+      "method": "h035",
+      "opt": 3343,
+      "at_1M": 3800,
+      "at_8M": 3760,
+      "final": 3760,
+      "total": 8000001,
+      "last": 5160078,
+      "reason": "plateau",
+      "n_updates": 62,
+      "max_resumed_plateau": 3218359,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          498763,
+          3717123,
+          3800,
+          3795
+        ]
+      ],
+      "old_history_checked": 1730
+    },
+    {
+      "name": "ta01js",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 1231,
+      "at_1M": 1286,
+      "at_8M": 1268,
+      "final": 1268,
+      "total": 8000001,
+      "last": 4738507,
+      "reason": "plateau",
+      "n_updates": 41,
+      "max_resumed_plateau": 3067769,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1223079,
+          4290849,
+          1283,
+          1276
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta11js",
+      "seed": 2,
+      "method": "ga",
+      "opt": 1357,
+      "at_1M": 1552,
+      "at_8M": 1497,
+      "final": 1497,
+      "total": 8000001,
+      "last": 1638520,
+      "reason": "plateau",
+      "n_updates": 48,
+      "max_resumed_plateau": 544423,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv09",
+      "seed": 0,
+      "method": "h035",
+      "opt": 1655,
+      "at_1M": 1863,
+      "at_8M": 1863,
+      "final": 1863,
+      "total": 8000001,
+      "last": 653730,
+      "reason": "plateau",
+      "n_updates": 42,
+      "max_resumed_plateau": 361046,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "ta35js",
+      "seed": 1,
+      "method": "ga",
+      "opt": 2007,
+      "at_1M": 2112,
+      "at_8M": 2112,
+      "final": 2112,
+      "total": 8000001,
+      "last": 484558,
+      "reason": "plateau",
+      "n_updates": 24,
+      "max_resumed_plateau": 232184,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu15",
+      "seed": 0,
+      "method": "ga",
+      "opt": 3343,
+      "at_1M": 3918,
+      "at_8M": 3918,
+      "final": 3918,
+      "total": 8000001,
+      "last": 1746,
+      "reason": "plateau",
+      "n_updates": 22,
+      "max_resumed_plateau": 238,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "la37",
+      "seed": 0,
+      "method": "h035",
+      "opt": 1397,
+      "at_1M": 1476,
+      "at_8M": 1473,
+      "final": 1473,
+      "total": 8000001,
+      "last": 1275432,
+      "reason": "plateau",
+      "n_updates": 23,
+      "max_resumed_plateau": 1251655,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1727
+    },
+    {
+      "name": "ta35js",
+      "seed": 1,
+      "method": "sa",
+      "opt": 2007,
+      "at_1M": 2056,
+      "at_8M": 2007,
+      "final": 2007,
+      "total": 8000001,
+      "last": 2586122,
+      "reason": "plateau",
+      "n_updates": 54,
+      "max_resumed_plateau": 614428,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv09",
+      "seed": 1,
+      "method": "h035",
+      "opt": 1655,
+      "at_1M": 1916,
+      "at_8M": 1856,
+      "final": 1856,
+      "total": 8490764,
+      "last": 6490764,
+      "reason": "plateau",
+      "n_updates": 58,
+      "max_resumed_plateau": 3792070,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          792797,
+          4584868,
+          1916,
+          1915
+        ]
+      ],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "dmu13",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 3681,
+      "at_1M": 4166,
+      "at_8M": 4166,
+      "final": 4166,
+      "total": 8000001,
+      "last": 86985,
+      "reason": "plateau",
+      "n_updates": 52,
+      "max_resumed_plateau": 24422,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta11js",
+      "seed": 2,
+      "method": "sa",
+      "opt": 1357,
+      "at_1M": 1492,
+      "at_8M": 1429,
+      "final": 1414,
+      "total": 11307553,
+      "last": 9307553,
+      "reason": "plateau",
+      "n_updates": 71,
+      "max_resumed_plateau": 2909044,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          2856232,
+          5765277,
+          1450,
+          1448
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 1367,
+      "at_1M": 1505,
+      "at_8M": 1481,
+      "final": 1481,
+      "total": 8000001,
+      "last": 4592440,
+      "reason": "plateau",
+      "n_updates": 47,
+      "max_resumed_plateau": 3161784,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          644206,
+          3805991,
+          1505,
+          1496
+        ]
+      ],
+      "old_history_checked": 1885
+    },
+    {
+      "name": "dmu04",
+      "seed": 1,
+      "method": "h035",
+      "opt": 2669,
+      "at_1M": 2982,
+      "at_8M": 2841,
+      "final": 2841,
+      "total": 8000001,
+      "last": 3429796,
+      "reason": "plateau",
+      "n_updates": 53,
+      "max_resumed_plateau": 1274289,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1727
+    },
+    {
+      "name": "ta11js",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 1357,
+      "at_1M": 1525,
+      "at_8M": 1520,
+      "final": 1520,
+      "total": 8000001,
+      "last": 3866262,
+      "reason": "plateau",
+      "n_updates": 51,
+      "max_resumed_plateau": 2236582,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          893772,
+          3130355,
+          1525,
+          1524
+        ]
+      ],
+      "old_history_checked": 1829
+    },
+    {
+      "name": "ta11js",
+      "seed": 1,
+      "method": "ga",
+      "opt": 1357,
+      "at_1M": 1541,
+      "at_8M": 1539,
+      "final": 1539,
+      "total": 8000001,
+      "last": 1739689,
+      "reason": "plateau",
+      "n_updates": 35,
+      "max_resumed_plateau": 1436451,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 2,
+      "method": "ga",
+      "opt": 1367,
+      "at_1M": 1558,
+      "at_8M": 1534,
+      "final": 1534,
+      "total": 8000001,
+      "last": 2844511,
+      "reason": "plateau",
+      "n_updates": 35,
+      "max_resumed_plateau": 2615251,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          136459,
+          2751711,
+          1558,
+          1548
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv09",
+      "seed": 2,
+      "method": "h035",
+      "opt": 1655,
+      "at_1M": 1897,
+      "at_8M": 1859,
+      "final": 1859,
+      "total": 8000001,
+      "last": 3936171,
+      "reason": "plateau",
+      "n_updates": 53,
+      "max_resumed_plateau": 1338109,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "dmu03",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 2731,
+      "at_1M": 3127,
+      "at_8M": 3039,
+      "final": 2986,
+      "total": 10593776,
+      "last": 8593776,
+      "reason": "plateau",
+      "n_updates": 65,
+      "max_resumed_plateau": 3238660,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          278428,
+          3517089,
+          3127,
+          3123
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu15",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 3343,
+      "at_1M": 3762,
+      "at_8M": 3739,
+      "final": 3739,
+      "total": 8000001,
+      "last": 4593643,
+      "reason": "plateau",
+      "n_updates": 63,
+      "max_resumed_plateau": 2787674,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          790963,
+          3578638,
+          3762,
+          3758
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "swv06",
+      "seed": 2,
+      "method": "sa",
+      "opt": 1667,
+      "at_1M": 1853,
+      "at_8M": 1744,
+      "final": 1744,
+      "total": 9042731,
+      "last": 7042731,
+      "reason": "plateau",
+      "n_updates": 115,
+      "max_resumed_plateau": 1676106,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv06",
+      "seed": 0,
+      "method": "sa",
+      "opt": 1667,
+      "at_1M": 1876,
+      "at_8M": 1782,
+      "final": 1782,
+      "total": 9037416,
+      "last": 7037416,
+      "reason": "plateau",
+      "n_updates": 99,
+      "max_resumed_plateau": 3749830,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          3285885,
+          7035716,
+          1785,
+          1784
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv09",
+      "seed": 0,
+      "method": "sa",
+      "opt": 1655,
+      "at_1M": 1841,
+      "at_8M": 1770,
+      "final": 1770,
+      "total": 8701700,
+      "last": 6701700,
+      "reason": "plateau",
+      "n_updates": 97,
+      "max_resumed_plateau": 2583268,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1937299,
+          4520568,
+          1801,
+          1796
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta01js",
+      "seed": 0,
+      "method": "h035",
+      "opt": 1231,
+      "at_1M": 1317,
+      "at_8M": 1312,
+      "final": 1312,
+      "total": 8013531,
+      "last": 6013531,
+      "reason": "plateau",
+      "n_updates": 28,
+      "max_resumed_plateau": 5777340,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          236190,
+          6013531,
+          1317,
+          1312
+        ]
+      ],
+      "old_history_checked": 1727
+    },
+    {
+      "name": "ta01js",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 1231,
+      "at_1M": 1315,
+      "at_8M": 1304,
+      "final": 1304,
+      "total": 8000001,
+      "last": 5322610,
+      "reason": "plateau",
+      "n_updates": 31,
+      "max_resumed_plateau": 4932264,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          390343,
+          5322608,
+          1315,
+          1311
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "la37",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 1397,
+      "at_1M": 1485,
+      "at_8M": 1467,
+      "final": 1467,
+      "total": 8000001,
+      "last": 3132423,
+      "reason": "plateau",
+      "n_updates": 33,
+      "max_resumed_plateau": 3073623,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          20118,
+          3093742,
+          1485,
+          1481
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu04",
+      "seed": 0,
+      "method": "ga",
+      "opt": 2669,
+      "at_1M": 2958,
+      "at_8M": 2958,
+      "final": 2958,
+      "total": 8000001,
+      "last": 485509,
+      "reason": "plateau",
+      "n_updates": 29,
+      "max_resumed_plateau": 176283,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu03",
+      "seed": 2,
+      "method": "h035",
+      "opt": 2731,
+      "at_1M": 2992,
+      "at_8M": 2953,
+      "final": 2953,
+      "total": 8000001,
+      "last": 1559519,
+      "reason": "plateau",
+      "n_updates": 68,
+      "max_resumed_plateau": 425168,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "la37",
+      "seed": 2,
+      "method": "h035",
+      "opt": 1397,
+      "at_1M": 1493,
+      "at_8M": 1459,
+      "final": 1459,
+      "total": 8000001,
+      "last": 4706929,
+      "reason": "plateau",
+      "n_updates": 43,
+      "max_resumed_plateau": 1592875,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1727
+    },
+    {
+      "name": "dmu15",
+      "seed": 2,
+      "method": "ga",
+      "opt": 3343,
+      "at_1M": 3893,
+      "at_8M": 3893,
+      "final": 3893,
+      "total": 8000001,
+      "last": 748820,
+      "reason": "plateau",
+      "n_updates": 40,
+      "max_resumed_plateau": 412637,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu05",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 2749,
+      "at_1M": 2986,
+      "at_8M": 2946,
+      "final": 2933,
+      "total": 10443520,
+      "last": 8443520,
+      "reason": "plateau",
+      "n_updates": 60,
+      "max_resumed_plateau": 3658210,
+      "resumed_plateaus": 2,
+      "resumed_intervals": [
+        [
+          279868,
+          3922262,
+          2986,
+          2958
+        ],
+        [
+          3982245,
+          7640456,
+          2948,
+          2946
+        ]
+      ],
+      "old_history_checked": 1918
+    },
+    {
+      "name": "swv09",
+      "seed": 2,
+      "method": "ga",
+      "opt": 1655,
+      "at_1M": 1883,
+      "at_8M": 1883,
+      "final": 1883,
+      "total": 8000001,
+      "last": 469976,
+      "reason": "plateau",
+      "n_updates": 40,
+      "max_resumed_plateau": 124614,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta11js",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 1357,
+      "at_1M": 1509,
+      "at_8M": 1498,
+      "final": 1498,
+      "total": 8000001,
+      "last": 3060043,
+      "reason": "plateau",
+      "n_updates": 51,
+      "max_resumed_plateau": 2135804,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          801891,
+          2937696,
+          1509,
+          1508
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta11js",
+      "seed": 1,
+      "method": "sa",
+      "opt": 1357,
+      "at_1M": 1492,
+      "at_8M": 1449,
+      "final": 1449,
+      "total": 8000001,
+      "last": 3205267,
+      "reason": "plateau",
+      "n_updates": 61,
+      "max_resumed_plateau": 877048,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta01js",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 1231,
+      "at_1M": 1286,
+      "at_8M": 1280,
+      "final": 1280,
+      "total": 8000001,
+      "last": 5648235,
+      "reason": "plateau",
+      "n_updates": 37,
+      "max_resumed_plateau": 5532557,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          88241,
+          5620799,
+          1286,
+          1282
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta12js",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 1367,
+      "at_1M": 1508,
+      "at_8M": 1484,
+      "final": 1472,
+      "total": 10322359,
+      "last": 8322359,
+      "reason": "plateau",
+      "n_updates": 49,
+      "max_resumed_plateau": 4910407,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          493462,
+          5403870,
+          1508,
+          1506
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu03",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 2731,
+      "at_1M": 3005,
+      "at_8M": 2986,
+      "final": 2986,
+      "total": 8000001,
+      "last": 1483542,
+      "reason": "plateau",
+      "n_updates": 58,
+      "max_resumed_plateau": 242974,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu03",
+      "seed": 0,
+      "method": "h035",
+      "opt": 2731,
+      "at_1M": 2994,
+      "at_8M": 2973,
+      "final": 2973,
+      "total": 8000001,
+      "last": 1426568,
+      "reason": "plateau",
+      "n_updates": 58,
+      "max_resumed_plateau": 357907,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "swv06",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 1667,
+      "at_1M": 2012,
+      "at_8M": 1949,
+      "final": 1949,
+      "total": 8000001,
+      "last": 2613204,
+      "reason": "plateau",
+      "n_updates": 52,
+      "max_resumed_plateau": 1359040,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 2092
+    },
+    {
+      "name": "swv06",
+      "seed": 1,
+      "method": "ga",
+      "opt": 1667,
+      "at_1M": 2049,
+      "at_8M": 2049,
+      "final": 2049,
+      "total": 8000001,
+      "last": 41441,
+      "reason": "plateau",
+      "n_updates": 28,
+      "max_resumed_plateau": 10812,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta35js",
+      "seed": 2,
+      "method": "sa",
+      "opt": 2007,
+      "at_1M": 2065,
+      "at_8M": 2015,
+      "final": 2015,
+      "total": 8000001,
+      "last": 5936000,
+      "reason": "plateau",
+      "n_updates": 44,
+      "max_resumed_plateau": 3580991,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          2353504,
+          5934496,
+          2027,
+          2023
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "swv09",
+      "seed": 1,
+      "method": "h0025",
+      "opt": 1655,
+      "at_1M": 1911,
+      "at_8M": 1860,
+      "final": 1860,
+      "total": 8000001,
+      "last": 4105310,
+      "reason": "plateau",
+      "n_updates": 48,
+      "max_resumed_plateau": 1811543,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 2127
+    },
+    {
+      "name": "la37",
+      "seed": 0,
+      "method": "ga",
+      "opt": 1397,
+      "at_1M": 1510,
+      "at_8M": 1510,
+      "final": 1510,
+      "total": 8000001,
+      "last": 107607,
+      "reason": "plateau",
+      "n_updates": 24,
+      "max_resumed_plateau": 82978,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu04",
+      "seed": 0,
+      "method": "h035",
+      "opt": 2669,
+      "at_1M": 2877,
+      "at_8M": 2862,
+      "final": 2862,
+      "total": 8000001,
+      "last": 1518554,
+      "reason": "plateau",
+      "n_updates": 64,
+      "max_resumed_plateau": 748903,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "dmu15",
+      "seed": 2,
+      "method": "sa",
+      "opt": 3343,
+      "at_1M": 3617,
+      "at_8M": 3441,
+      "final": 3439,
+      "total": 10946696,
+      "last": 8946696,
+      "reason": "plateau",
+      "n_updates": 152,
+      "max_resumed_plateau": 1127621,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta35js",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 2007,
+      "at_1M": 2097,
+      "at_8M": 2097,
+      "final": 2097,
+      "total": 8000001,
+      "last": 220560,
+      "reason": "plateau",
+      "n_updates": 36,
+      "max_resumed_plateau": 160363,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1770
+    },
+    {
+      "name": "ta01js",
+      "seed": 0,
+      "method": "ga",
+      "opt": 1231,
+      "at_1M": 1386,
+      "at_8M": 1358,
+      "final": 1358,
+      "total": 8000001,
+      "last": 3314494,
+      "reason": "plateau",
+      "n_updates": 21,
+      "max_resumed_plateau": 3263618,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          901,
+          3264520,
+          1386,
+          1383
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu05",
+      "seed": 2,
+      "method": "ga",
+      "opt": 2749,
+      "at_1M": 3152,
+      "at_8M": 3131,
+      "final": 3131,
+      "total": 8000001,
+      "last": 2068699,
+      "reason": "plateau",
+      "n_updates": 39,
+      "max_resumed_plateau": 928667,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu03",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 2731,
+      "at_1M": 3073,
+      "at_8M": 2957,
+      "final": 2957,
+      "total": 8000001,
+      "last": 4051849,
+      "reason": "plateau",
+      "n_updates": 50,
+      "max_resumed_plateau": 1037904,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1973
+    },
+    {
+      "name": "dmu03",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 2731,
+      "at_1M": 3077,
+      "at_8M": 2965,
+      "final": 2965,
+      "total": 8000001,
+      "last": 5596322,
+      "reason": "plateau",
+      "n_updates": 72,
+      "max_resumed_plateau": 3383384,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          542215,
+          3925600,
+          3077,
+          3076
+        ]
+      ],
+      "old_history_checked": 1795
+    },
+    {
+      "name": "la37",
+      "seed": 1,
+      "method": "ga",
+      "opt": 1397,
+      "at_1M": 1481,
+      "at_8M": 1466,
+      "final": 1466,
+      "total": 8000001,
+      "last": 4502972,
+      "reason": "plateau",
+      "n_updates": 21,
+      "max_resumed_plateau": 3710595,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          28912,
+          3739508,
+          1481,
+          1471
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu13",
+      "seed": 2,
+      "method": "sa",
+      "opt": 3681,
+      "at_1M": 4019,
+      "at_8M": 3828,
+      "final": 3828,
+      "total": 8000001,
+      "last": 5741168,
+      "reason": "plateau",
+      "n_updates": 138,
+      "max_resumed_plateau": 606397,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu13",
+      "seed": 2,
+      "method": "h035",
+      "opt": 3681,
+      "at_1M": 4160,
+      "at_8M": 4102,
+      "final": 4102,
+      "total": 8000001,
+      "last": 4123081,
+      "reason": "plateau",
+      "n_updates": 58,
+      "max_resumed_plateau": 3300863,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          676490,
+          3977354,
+          4160,
+          4154
+        ]
+      ],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "swv06",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 1667,
+      "at_1M": 1943,
+      "at_8M": 1935,
+      "final": 1935,
+      "total": 8000001,
+      "last": 1412182,
+      "reason": "plateau",
+      "n_updates": 53,
+      "max_resumed_plateau": 779513,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "swv06",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 1667,
+      "at_1M": 1936,
+      "at_8M": 1903,
+      "final": 1903,
+      "total": 8000001,
+      "last": 4476984,
+      "reason": "plateau",
+      "n_updates": 60,
+      "max_resumed_plateau": 1592215,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu15",
+      "seed": 1,
+      "method": "ga",
+      "opt": 3343,
+      "at_1M": 3888,
+      "at_8M": 3861,
+      "final": 3861,
+      "total": 8000001,
+      "last": 1555085,
+      "reason": "plateau",
+      "n_updates": 25,
+      "max_resumed_plateau": 1440369,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu15",
+      "seed": 0,
+      "method": "h035",
+      "opt": 3343,
+      "at_1M": 3728,
+      "at_8M": 3697,
+      "final": 3693,
+      "total": 10145904,
+      "last": 8145904,
+      "reason": "plateau",
+      "n_updates": 74,
+      "max_resumed_plateau": 5096998,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          724519,
+          5821518,
+          3728,
+          3718
+        ]
+      ],
+      "old_history_checked": 1730
+    },
+    {
+      "name": "dmu05",
+      "seed": 0,
+      "method": "h035",
+      "opt": 2749,
+      "at_1M": 3046,
+      "at_8M": 3003,
+      "final": 3003,
+      "total": 8000001,
+      "last": 4279771,
+      "reason": "plateau",
+      "n_updates": 45,
+      "max_resumed_plateau": 1498704,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1727
+    },
+    {
+      "name": "dmu05",
+      "seed": 1,
+      "method": "sa",
+      "opt": 2749,
+      "at_1M": 2875,
+      "at_8M": 2857,
+      "final": 2857,
+      "total": 8000001,
+      "last": 2917311,
+      "reason": "plateau",
+      "n_updates": 83,
+      "max_resumed_plateau": 937525,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu13",
+      "seed": 0,
+      "method": "sa",
+      "opt": 3681,
+      "at_1M": 4033,
+      "at_8M": 3947,
+      "final": 3947,
+      "total": 8000001,
+      "last": 3781153,
+      "reason": "plateau",
+      "n_updates": 110,
+      "max_resumed_plateau": 656888,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "la37",
+      "seed": 1,
+      "method": "periodic",
+      "opt": 1397,
+      "at_1M": 1442,
+      "at_8M": 1442,
+      "final": 1442,
+      "total": 8000001,
+      "last": 102532,
+      "reason": "plateau",
+      "n_updates": 29,
+      "max_resumed_plateau": 75493,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "ta12js",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 1367,
+      "at_1M": 1466,
+      "at_8M": 1466,
+      "final": 1466,
+      "total": 8000001,
+      "last": 439281,
+      "reason": "plateau",
+      "n_updates": 39,
+      "max_resumed_plateau": 297388,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1910
+    },
+    {
+      "name": "dmu03",
+      "seed": 1,
+      "method": "ga",
+      "opt": 2731,
+      "at_1M": 3166,
+      "at_8M": 3153,
+      "final": 3153,
+      "total": 8000001,
+      "last": 1497940,
+      "reason": "plateau",
+      "n_updates": 25,
+      "max_resumed_plateau": 721238,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "la37",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 1397,
+      "at_1M": 1473,
+      "at_8M": 1473,
+      "final": 1473,
+      "total": 8000001,
+      "last": 430185,
+      "reason": "plateau",
+      "n_updates": 26,
+      "max_resumed_plateau": 247291,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1850
+    },
+    {
+      "name": "swv09",
+      "seed": 2,
+      "method": "sa",
+      "opt": 1655,
+      "at_1M": 1859,
+      "at_8M": 1741,
+      "final": 1741,
+      "total": 8000001,
+      "last": 5987836,
+      "reason": "plateau",
+      "n_updates": 95,
+      "max_resumed_plateau": 2234686,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1870615,
+          4105302,
+          1761,
+          1755
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta12js",
+      "seed": 1,
+      "method": "h035",
+      "opt": 1367,
+      "at_1M": 1488,
+      "at_8M": 1486,
+      "final": 1486,
+      "total": 8000001,
+      "last": 2590930,
+      "reason": "plateau",
+      "n_updates": 51,
+      "max_resumed_plateau": 1857154,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1730
+    },
+    {
+      "name": "la37",
+      "seed": 2,
+      "method": "h0025",
+      "opt": 1397,
+      "at_1M": 1493,
+      "at_8M": 1461,
+      "final": 1461,
+      "total": 8000001,
+      "last": 1197099,
+      "reason": "plateau",
+      "n_updates": 31,
+      "max_resumed_plateau": 1064271,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 2224
+    },
+    {
+      "name": "dmu04",
+      "seed": 2,
+      "method": "ga",
+      "opt": 2669,
+      "at_1M": 3051,
+      "at_8M": 3051,
+      "final": 3051,
+      "total": 8000001,
+      "last": 140702,
+      "reason": "plateau",
+      "n_updates": 28,
+      "max_resumed_plateau": 59414,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "ta11js",
+      "seed": 2,
+      "method": "periodic",
+      "opt": 1357,
+      "at_1M": 1467,
+      "at_8M": 1467,
+      "final": 1467,
+      "total": 8000001,
+      "last": 565027,
+      "reason": "plateau",
+      "n_updates": 54,
+      "max_resumed_plateau": 69268,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "swv06",
+      "seed": 0,
+      "method": "h035",
+      "opt": 1667,
+      "at_1M": 1961,
+      "at_8M": 1945,
+      "final": 1945,
+      "total": 8000001,
+      "last": 2171703,
+      "reason": "plateau",
+      "n_updates": 46,
+      "max_resumed_plateau": 1347976,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 1728
+    },
+    {
+      "name": "ta12js",
+      "seed": 2,
+      "method": "sa",
+      "opt": 1367,
+      "at_1M": 1482,
+      "at_8M": 1419,
+      "final": 1419,
+      "total": 8000001,
+      "last": 4112409,
+      "reason": "plateau",
+      "n_updates": 72,
+      "max_resumed_plateau": 1030440,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    },
+    {
+      "name": "la37",
+      "seed": 2,
+      "method": "sa",
+      "opt": 1397,
+      "at_1M": 1441,
+      "at_8M": 1414,
+      "final": 1414,
+      "total": 8000001,
+      "last": 5411722,
+      "reason": "plateau",
+      "n_updates": 54,
+      "max_resumed_plateau": 3591492,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1815157,
+          5406650,
+          1418,
+          1416
+        ]
+      ],
+      "old_history_checked": 0
+    },
+    {
+      "name": "dmu03",
+      "seed": 1,
+      "method": "h035",
+      "opt": 2731,
+      "at_1M": 3065,
+      "at_8M": 3059,
+      "final": 3059,
+      "total": 8000001,
+      "last": 4317352,
+      "reason": "plateau",
+      "n_updates": 48,
+      "max_resumed_plateau": 3938169,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          369070,
+          4307240,
+          3065,
+          3063
+        ]
+      ],
+      "old_history_checked": 1729
+    },
+    {
+      "name": "swv09",
+      "seed": 0,
+      "method": "periodic",
+      "opt": 1655,
+      "at_1M": 1851,
+      "at_8M": 1844,
+      "final": 1844,
+      "total": 8000001,
+      "last": 3753046,
+      "reason": "plateau",
+      "n_updates": 54,
+      "max_resumed_plateau": 2246280,
+      "resumed_plateaus": 1,
+      "resumed_intervals": [
+        [
+          1336918,
+          3583199,
+          1848,
+          1847
+        ]
+      ],
+      "old_history_checked": 1726
+    },
+    {
+      "name": "dmu05",
+      "seed": 0,
+      "method": "h0025",
+      "opt": 2749,
+      "at_1M": 3032,
+      "at_8M": 3032,
+      "final": 3032,
+      "total": 8000001,
+      "last": 222136,
+      "reason": "plateau",
+      "n_updates": 40,
+      "max_resumed_plateau": 111783,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 2344
+    },
+    {
+      "name": "dmu05",
+      "seed": 0,
+      "method": "sa",
+      "opt": 2749,
+      "at_1M": 2907,
+      "at_8M": 2900,
+      "final": 2900,
+      "total": 8000001,
+      "last": 1417555,
+      "reason": "plateau",
+      "n_updates": 71,
+      "max_resumed_plateau": 504191,
+      "resumed_plateaus": 0,
+      "resumed_intervals": [],
+      "old_history_checked": 0
+    }
+  ],
+  "archived_trajectories_verified": 108,
+  "archived_observations_verified": 191964
+}

@@ -1,0 +1,15 @@
+{
+  "file": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\20261124_mt_update\\portable.pptx",
+  "sha256": "81d2f0c101fa626f34d21979df5c73d710cc06bac7d7420064f3032fd16e3f0d",
+  "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\20261124_mt_update\\combined.pptx",
+  "slides": 33,
+  "series": 3,
+  "verified_values": 30,
+  "chart_part": "ppt/slides/charts/chart1.xml",
+  "embedded_workbook": "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+  "unchanged_original_parts": 177,
+  "added_parts": [
+    "ppt/slides/charts/_rels/chart1.xml.rels",
+    "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx"
+  ]
+}

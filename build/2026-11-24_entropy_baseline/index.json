@@ -1,0 +1,58 @@
+[
+  {
+    "config": "configs\\2026-11-20_entropy_selection\\ga.json",
+    "binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+    "input": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "seed": 20,
+    "best": 1518,
+    "record": "build\\2026-11-24_entropy_baseline\\ga.json"
+  },
+  {
+    "config": "configs\\2026-11-20_entropy_selection\\entropy4.json",
+    "binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+    "input": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "seed": 20,
+    "best": 1487,
+    "record": "build\\2026-11-24_entropy_baseline\\entropy4.json"
+  },
+  {
+    "config": "configs\\2026-11-20_entropy_selection\\random4.json",
+    "binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+    "input": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "seed": 20,
+    "best": 1473,
+    "record": "build\\2026-11-24_entropy_baseline\\random4.json"
+  },
+  {
+    "config": "configs\\2026-11-20_entropy_selection\\trigger035.json",
+    "binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+    "input": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "seed": 20,
+    "best": 1475,
+    "record": "build\\2026-11-24_entropy_baseline\\trigger035.json"
+  },
+  {
+    "config": "configs\\2026-11-20_entropy_selection\\periodic2.json",
+    "binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+    "input": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "seed": 20,
+    "best": 1455,
+    "record": "build\\2026-11-24_entropy_baseline\\periodic2.json"
+  },
+  {
+    "config": "configs\\2026-11-20_entropy_selection\\fitness4.json",
+    "binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+    "input": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "seed": 20,
+    "best": 1470,
+    "record": "build\\2026-11-24_entropy_baseline\\fitness4.json"
+  },
+  {
+    "config": "configs\\2026-11-20_entropy_selection\\sa.json",
+    "binary_sha256": "563bc2e908b69bbe18cc865b8f4491bb06a1b9af65f5928475fde027026502e6",
+    "input": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt",
+    "seed": 20,
+    "best": 1451,
+    "record": "build\\2026-11-24_entropy_baseline\\sa.json"
+  }
+]

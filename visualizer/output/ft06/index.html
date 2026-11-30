@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSSP 実験結果ビューア</title>
+  <style>:root{color-scheme:light;--ink:#192b35;--muted:#526571;--paper:#f3f5f4;--line:#dbe2e1;--accent:#194e51;--blue:#2878b5;--orange:#e58a2b;--green:#32965c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.75 "Yu Gothic UI","Meiryo",system-ui,sans-serif}.masthead{display:flex;justify-content:space-between;gap:20px;align-items:center;background:var(--accent);color:white;padding:17px max(5vw,20px);font-weight:600;letter-spacing:.05em}.masthead a{color:white;font-size:13px;font-weight:400}a{color:#15596d;text-underline-offset:3px}main{max-width:1450px;padding:38px 32px 22px;margin:auto}.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin:0 0 8px}h1{font-size:clamp(24px,3vw,34px);font-weight:650;letter-spacing:.01em;line-height:1.5;margin:0 0 10px}.heading>p:last-child{color:var(--muted);margin:0 0 30px}.controls{display:flex;align-items:end;gap:20px;padding:20px 24px;background:white;border:1px solid var(--line);border-radius:10px}.controls label{display:grid;gap:5px;font-size:12px;color:var(--muted);font-weight:600}.controls select{min-width:180px;max-width:480px;width:100%;padding:9px 35px 9px 12px;background:#fff;border:1px solid #a9babb;border-radius:5px;color:var(--ink);font:inherit;font-size:15px}select:disabled{opacity:.55}.muted{color:var(--muted);font-size:13px}.controls p{margin:0 0 7px}.tabs{display:flex;gap:5px;border-bottom:1px solid #bccbcb;margin:28px 0 22px;overflow-x:auto}.tabs button{font:inherit;white-space:nowrap;color:var(--muted);border:0;border-bottom:3px solid transparent;background:transparent;padding:11px 20px;cursor:pointer}.tabs button[aria-pressed=true]{border-bottom-color:var(--accent);color:var(--accent);font-weight:700}.tabs button:hover{background:#e8efed}.tabs button:disabled{opacity:.4;cursor:default}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #8eb3c4;outline-offset:3px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 20px}.metric{padding:20px 23px;border:1px solid var(--line);background:#fff;border-radius:8px}.metric h2{font-size:14px;font-weight:600;margin:0 0 10px;display:flex;align-items:center;gap:8px}.dot{width:10px;height:10px;border-radius:50%;display:inline-block}.metric .value{font-size:30px;font-variant-numeric:tabular-nums;line-height:1.3;font-weight:600}.metric .unit{font-size:14px;color:var(--muted);font-weight:400;margin-left:5px}.metric p{font-size:12px;color:var(--muted);margin:7px 0 0}.view-note{color:var(--muted);font-size:13px;margin:0 0 18px}.figure{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 22px;padding:20px 24px}.figure header{display:flex;gap:16px;align-items:center;justify-content:space-between}.figure h2{font-size:17px;margin:0;font-weight:600}.exports{display:flex;gap:15px;white-space:nowrap;font-size:13px}.figure img{display:block;width:100%;height:auto;margin:12px auto;max-height:1000px;object-fit:contain}.figure figcaption{color:var(--muted);font-size:13px;white-space:pre-line;overflow-wrap:anywhere}.table-wrap{overflow:auto;margin:15px 0 25px;border:1px solid var(--line);border-radius:8px;background:white}table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:11px 15px;text-align:right;border-bottom:1px solid #e7eceb}th{background:#edf2f1;font-weight:600}th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}td.best{font-weight:700;background:#eff7f2}caption{text-align:left;padding:13px 15px;font-weight:600}details.quality{background:#eaf0ee;border-radius:8px;padding:16px 22px;margin-top:25px;font-size:13px}summary{cursor:pointer;font-weight:600}.quality p{margin:12px 0 0}.quality ul{padding-left:22px}.quality pre{max-height:280px;overflow:auto;background:#f8faf9;padding:12px;border-radius:5px;font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}.empty{padding:35px;text-align:center;color:var(--muted);background:white;border-radius:8px}.warning{color:#884620}footer{font-size:12px;color:var(--muted);padding:24px 0 6px}noscript{display:block;padding:20px}
+@media(max-width:750px){main{padding:24px 14px}.masthead{padding:14px 20px;font-size:12px}.controls{flex-wrap:wrap;padding:16px;gap:12px}.controls label{flex:1;min-width:140px}.controls select{min-width:120px;max-width:100%}.controls p{flex-basis:100%}.metrics{grid-template-columns:1fr;gap:8px}.metric{padding:14px 18px}.metric .value{font-size:25px}.tabs button{padding:10px 13px;font-size:14px}.figure{padding:14px 10px}.figure header{align-items:start}.figure h2{font-size:15px}.figure figcaption{padding:0 4px}}
+@media print{body{background:white}.controls,.tabs,.exports,footer,.masthead a{display:none}.masthead{background:white;color:var(--ink);padding:0}main{padding:15px 0}.figure{break-inside:avoid;border:0}.quality{display:none}h1{font-size:23px}}
+</style>
+</head>
+<body>
+  <header class="masthead"><span>JSSP / 卒業研究</span><a href="report.json" download>集計データ JSON ↓</a></header>
+  <main>
+    <div class="heading"><p class="eyebrow">EXPERIMENT RESULTS</p><h1>手法の差を、結果と過程から見る。</h1>
+      <p>最終解の比較、探索の改善推移、個体群の多様性、機械ごとのスケジュールを確認できます。</p></div>
+    <div class="controls">
+      <label>実験条件<select id="experiment" aria-label="実験条件"></select></label>
+      <label>問題<select id="instance" aria-label="問題"></select></label>
+      <p id="selection-note" class="muted"></p>
+    </div>
+    <nav class="tabs" aria-label="表示内容">
+      <button type="button" data-view="overview" aria-pressed="true">手法比較</button>
+      <button type="button" data-view="convergence" aria-pressed="false">改善推移</button>
+      <button type="button" data-view="entropy" aria-pressed="false">エントロピー</button>
+      <button type="button" data-view="schedule" aria-pressed="false">ガントチャート</button>
+    </nav>
+    <section id="summary" aria-label="集計結果"></section>
+    <p id="view-note" class="view-note"></p>
+    <section id="gallery" aria-label="結果の図"></section>
+    <section id="detail-table" aria-label="問題別の数値"></section>
+    <details class="quality"><summary>集計対象・読み方・除外理由</summary><div id="quality"></div></details>
+    <footer>生成日時（UTC）: 2026-11-18T01:58:10.553537+00:00<br>図の PNG・SVG は各図のリンクから保存できます。このレポートはネット接続なしで閲覧できます。</footer>
+  </main>
+  <noscript>図の切り替えにはJavaScriptを有効にしてください。PNG・SVG は charts フォルダ、集計値は report.json にあります。</noscript>
+  <script id="report-data" type="application/json">{"schema_version": 1, "generated_at": "2026-11-18T01:58:10.553537+00:00", "generator": {"python": "3.11.5", "matplotlib": "3.10.6", "numpy": "2.1.3", "source_sha256": {"__init__.py": "62a65bfc67cf4a754999dbbe4c7c5e7846a308655cac3f85fe78a64038b98429", "data.py": "14963d770c316b9e09c1a10e3e3d0cc6139208d689e12fb2ccfd2f2a4dab3280", "plots.py": "990063911de9e3de4ad3d4d8172b4545753d440e2bb96841271fc3c6f28ff0e8", "report.py": "0f73f9dd679a0eb6ce910fbe942329dd5ff54c9ea6ad49da349b2ac099d71333", "viewer.css": "af37e65fc5fa6a1cf7e3e3cc135ea87b3079d36de742a70766f4821e91915857", "viewer.js": "c4196b0f79811f402d2962fbead6c19f339647a538ae09306917fa6101ea6e1c", "visualizer.py": "792fdc4b112c459e40ec44b63305b5bc33a6eaed2555333f2c221039799f1a4d"}}, "selection": {"detail_instances": null, "representative_seed": null, "overview_and_convergence": "All accepted matched seeds; not filtered by --seed"}, "inputs": [{"path": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\ft06_result.json", "snapshot_sha256": "1595e4c7ce82828b8dfda152f05ea62146c30e5188902c94c08189eb33dd60d1"}], "experiments": [{"id": "ft06-result-effdf23715", "label": "ft06_result", "source_directory": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build", "analysis": null, "warnings": ["1 selected runs: Incomplete-generation entropy is omitted; it may describe the previous population."], "detail_instances": ["ft06"], "included_run_count": 1}], "assets": [{"kind": "convergence", "experiment": "ft06-result-effdf23715", "instance": "ft06", "method": "", "title": "収束履歴：ft06", "caption": "全対応seedのbest-so-farを中央値と四分位範囲（25–75%）で表示します。IQRは信頼区間ではありません。左は初期化とSAを含む評価回数、右は探索の実測秒です。最初の観測より前と実際の終了より後は補外しません。全手法・全seedの共通観測区間に表示と標本点を揃え、共通区間がない軸では全曲線を省略します。ログ間は直前の観測値を保持し、最終結果も含めます。共通観測区間の終端は各試行の最終時点より早い場合があるため、曲線右端の値と最終結果表は一致しないことがあります。代表seedの指定はこの集計曲線には適用しません。 固定参照値がないため、この問題のmakespanを表示します。", "png": "charts/convergence_0550a2709d9bc8359fae.png", "svg": "charts/convergence_0550a2709d9bc8359fae.svg", "common_support": {"evaluations": [40, 10000], "elapsed_seconds": [0.0002206, 0.024349]}}, {"kind": "entropy", "experiment": "ft06-result-effdf23715", "instance": "ft06", "method": "", "title": "エントロピーと観測SA：ft06", "caption": "代表試行は手法ごとの対応試行n本から最良makespan、同値なら小さいseed・ファイル名の順で選ぶbest-of-nです。手法間でseedが異なる場合があります。 SA前後のHは同じ世代ログで比較し、前Hの正確な時刻・評価回数は推定していません。三角印はログに残ったsa_applied=trueの位置だけです。間引きログでは全SAイベントを復元できず、印がないことはSA未実行を意味しません。欠損Hは線の切れ目にし、0に置き換えません。未完了世代は前の個体群の値を保持している場合があるため、Hを省略します。Hはその試行の個体群全体の指標です。Ganttに示す保存最良解1個のエントロピーではありません。Entropy SAの発動はH・停滞・適用間隔の複合条件で、閾値だけでは決まりません。 [Entropy SA: n=1, seed=0, Cmax=55, SA呼出=17, 観測印=17, file=ft06_result.json]", "png": "charts/entropy_d9893c44e2c911bad1f0.png", "svg": "charts/entropy_d9893c44e2c911bad1f0.svg", "representatives": [{"method": "ga_entropy_sa", "seed": 0, "source_run": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\ft06_result.json", "candidate_count": 1, "makespan": 55, "reported_sa_calls": 17, "observed_sa_markers": 17}]}, {"kind": "schedule", "experiment": "ft06-result-effdf23715", "instance": "ft06", "method": "ga_entropy_sa", "title": "スケジュール：ft06 / Entropy SA", "caption": "代表試行は手法ごとの対応試行n本から最良makespan、同値なら小さいseed・ファイル名の順で選ぶbest-of-nです。手法間でseedが異なる場合があります。 Entropy SA: n=1, seed=0, Cmax=55, file=ft06_result.json。エントロピー図と同じ代表試行です。機械M1・ジョブJ1からの1始まりで表示しますが、元JSONは0始まりです。横軸は問題の処理時間単位で、探索の実測秒ではありません。同じ問題の代表試行では横軸上限とジョブ色を揃えています。短い工程はラベルを省略し、色と凡例で識別します。", "png": "charts/schedule_9df9c768f3e2117146ec.png", "svg": "charts/schedule_9df9c768f3e2117146ec.svg", "seed": 0, "source_run": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\ft06_result.json", "makespan": 55, "candidate_count": 1, "shared_time_upper_bound": 55}], "reference_conflicts": {}}</script>
+  <script>"use strict";
+(() => {
+  const report = JSON.parse(document.getElementById("report-data").textContent);
+  const names = {ga:"GA",ga_periodic_sa:"Periodic SA",ga_entropy_sa:"Entropy SA"};
+  const colors = {ga:"#2878b5",ga_periodic_sa:"#e58a2b",ga_entropy_sa:"#32965c"};
+  const methods = Object.keys(names);
+  const expSelect = document.getElementById("experiment");
+  const instanceSelect = document.getElementById("instance");
+  const summary = document.getElementById("summary");
+  const gallery = document.getElementById("gallery");
+  let view = "overview";
+  const el = (tag, text, className) => {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  };
+  const number = (x, digits=3) => Number.isFinite(x) ? x.toLocaleString("en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits}) : "—";
+  const option = (value,text) => {const node=el("option",text);node.value=value;return node;};
+  for (const experiment of report.experiments) {
+    const budget=experiment.analysis?.budget?.label;
+    expSelect.append(option(experiment.id,budget?`${experiment.label} — ${budget}`:experiment.label));
+  }
+  const selectedExperiment = () => report.experiments.find(exp=>exp.id===expSelect.value);
+  const addCell = (row,text,header=false,className) => row.append(el(header?"th":"td",text,className));
+  function renderSummary(exp) {
+    summary.replaceChildren();
+    const details=document.getElementById("detail-table");details.replaceChildren();
+    if (view !== "overview" || !exp.analysis) return;
+    const analysis = exp.analysis;
+    const metrics = el("div",undefined,"metrics");
+    for (const method of methods) {
+      const stats = analysis.overall.methods[method];
+      const card = el("article",undefined,"metric");
+      const title = el("h2");
+      const dot = el("span",undefined,"dot");dot.style.background=colors[method];
+      title.append(dot,document.createTextNode(names[method]));
+      const value = el("div",number(stats.macro_mean_gap_percent),"value");
+      value.append(el("span","%","unit"));
+      card.append(title,value,el("p",`問題ごとに等重みの平均Gap · ${analysis.overall.referenced_instance_count} 問題`));
+      card.append(el("p",`平均探索時間 ${number(stats.macro_mean_elapsed_seconds,4)} s`));
+      metrics.append(card);
+    }
+    summary.append(metrics);
+    const wrap = el("div",undefined,"table-wrap"), table=el("table");
+    table.append(el("caption","問題別の平均Gap（%）／小さいほど良い・太字は同率を含む最良平均"));
+    const head=el("thead"), row=el("tr");
+    ["問題","参照値","対応seed数",...methods.map(m=>names[m])].forEach(x=>addCell(row,x,true));
+    head.append(row);table.append(head);
+    const body=el("tbody");
+    for (const item of analysis.instances) {
+      const tr=el("tr");
+      addCell(tr,item.instance);addCell(tr,item.reference?`${item.reference.value} (${item.reference.kind})`:"参照値なし");
+      addCell(tr,String(item.seed_count));
+      for (const method of methods) addCell(tr,number(item.methods[method].mean_gap_percent),false,item.mean_winners.includes(method)?"best":undefined);
+      body.append(tr);
+    }
+    table.append(body);wrap.append(table);details.append(wrap);
+  }
+  function renderQuality(exp) {
+    const container=document.getElementById("quality");container.replaceChildren();
+    container.append(el("p",`入力: ${exp.source_directory}`));
+    if (exp.analysis) {
+      const q=exp.analysis.quality;
+      container.append(el("p",`採用: ${q.complete_triplets} / ${q.expected_triplets} 組（1組 = 同一問題・seedの3手法）。失敗ファイル: ${q.failed_files}、重複キー: ${q.duplicates.length}、除外組: ${q.excluded_triplets.length}。`));
+      container.append(el("p","予算・設定・入力・実行バイナリの整合を確認し、3手法がそろった組だけを比較しています。参照値は実験時に保存されたmanifestから読み込みます。異なる実験の結果は混合しません。"));
+      if (q.excluded_triplets.length || q.unidentified_files.length || q.unexpected_runs.length) {
+        container.append(el("pre",JSON.stringify({excluded_triplets:q.excluded_triplets,unidentified_files:q.unidentified_files,unexpected_runs:q.unexpected_runs},null,2)));
+      }
+    } else {
+      container.append(el("p","単一の結果JSONを表示しています。手法間の統計比較はありません。保存されたスケジュールの整合性を確認しています。"));
+    }
+    const notes=[
+      "Gap = 100 × (makespan / 参照値 − 1)。最適値と既知最良値の区別は問題別の表に記載しています。参照値のない問題にGapを補いません。",
+      "改善推移の線は対応seedの中央値、帯は25–75パーセンタイルです。記録点の間は直前の観測値を使い、全表示手法・seedが観測された共通区間を表示します。改善が実際に起きた時刻はログ間隔の範囲で不明です。",
+      "エントロピーとガントチャートは手法ごとの代表試行です。既定では最小makespan、同率なら最小seedを選びます。平均的な挙動を表すとは限りません。--seed 指定時はそのseedを表示します。",
+      "SAの印はhistoryに記録された適用点のみです。log_intervalで省略された適用点は復元しません。entropy=nullは未計測として線を途切れさせます。閾値だけでSAの発動は決まらず、停滞・適用間隔も条件です。",
+      "標準偏差・四分位範囲は試行のばらつきです。信頼区間や有意差・同等性の検定結果ではありません。同じseedでも手法ごとに乱数の消費は異なります。"
+    ];
+    const list=el("ul");notes.forEach(text=>list.append(el("li",text)));container.append(list);
+    for (const warning of exp.warnings || []) container.append(el("p",warning,"warning"));
+  }
+  function render() {
+    const exp=selectedExperiment();if(!exp)return;
+    instanceSelect.disabled=view==="overview";
+    document.querySelectorAll("[data-view]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.view===view)));
+    const matched=exp.analysis?`${exp.analysis.quality.complete_triplets} 組の対応seed / ${exp.analysis.overall.included_instance_count} 問題`:"単一試行";
+    document.getElementById("selection-note").textContent=matched;
+    const notes={
+      overview:"各問題の平均Gapで比較し、全体値は問題ごとに等重みで平均しています。表・比較図は入力実験の全問題・全対応seedを対象にします。",
+      convergence:"評価回数と探索時間の両方で改善を比較します。線は中央値、帯は四分位範囲（IQR）です。--seed はこの集計には適用しません。",
+      entropy:"各手法の代表試行の多様性を表示します。凡例にseed、図の説明に選択基準を記載しています。",
+      schedule:"各手法の代表試行の最良スケジュールです。横軸は時刻、縦軸は機械、色はジョブ。表示番号は1から始まります。"
+    };
+    document.getElementById("view-note").textContent=notes[view];
+    renderSummary(exp);renderQuality(exp);gallery.replaceChildren();
+    const assets=report.assets.filter(a=>a.experiment===exp.id&&a.kind===view&&(view==="overview"||a.instance===instanceSelect.value));
+    for (const asset of assets) {
+      const figure=el("figure",undefined,"figure"),header=el("header"),links=el("div",undefined,"exports");
+      header.append(el("h2",asset.title));
+      for (const format of ["png","svg"]) {const a=el("a",`${format.toUpperCase()} ↓`);a.href=asset[format];a.download="";links.append(a);}
+      header.append(links);figure.append(header);
+      const image=el("img");image.src=asset.png;image.alt=asset.title;image.loading="lazy";image.decoding="async";
+      figure.append(image,el("figcaption",asset.caption));gallery.append(figure);
+    }
+    if(!assets.length)gallery.append(el("p","この条件で表示できる図はありません。集計対象・読み方・除外理由を確認してください。","empty"));
+  }
+  function changeExperiment() {
+    const exp=selectedExperiment();const previous=instanceSelect.value;
+    instanceSelect.replaceChildren();exp.detail_instances.forEach(name=>instanceSelect.append(option(name,name)));
+    if(exp.detail_instances.includes(previous))instanceSelect.value=previous;
+    const overview=document.querySelector('[data-view="overview"]');overview.disabled=!exp.analysis;
+    if(!exp.analysis&&view==="overview")view="convergence";
+    render();
+  }
+  expSelect.addEventListener("change",changeExperiment);
+  instanceSelect.addEventListener("change",render);
+  document.querySelectorAll("[data-view]").forEach(button=>button.addEventListener("click",()=>{view=button.dataset.view;render();}));
+  changeExperiment();
+})();
+</script>
+</body>
+</html>

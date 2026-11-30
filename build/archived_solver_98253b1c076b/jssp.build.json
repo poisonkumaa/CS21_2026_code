@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "target": "solver",
+  "mode": "release",
+  "compiler": {
+    "path": "C:\\Users\\dokuk\\mingw64\\bin\\g++.EXE",
+    "version": "g++.EXE (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0\nCopyright (C) 2018 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+  },
+  "flags": [
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-O2",
+    "-DNDEBUG",
+    "-static"
+  ],
+  "command": [
+    "C:\\Users\\dokuk\\mingw64\\bin\\g++.EXE",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-O2",
+    "-DNDEBUG",
+    "-static",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\vendor",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\main.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src\\evaluation.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src\\search.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src\\io.cpp",
+    "-o",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\jssp.exe"
+  ],
+  "sources": [
+    "main.cpp",
+    "src/evaluation.cpp",
+    "src/search.cpp",
+    "src/io.cpp"
+  ],
+  "source_sha256": {
+    "main.cpp": "c07e9208825301e7588b489328d74f1861030e4ab96a51335dd05101237c4e38",
+    "src/evaluation.cpp": "04f56819c72a96322e23eca859e3ea80ea729bdffb4561ee7589d195e57544d8",
+    "src/evaluation.hpp": "3b7099c81859597e56228f762292a813edb2189b7ad2ebf91eb667aaff3883ee",
+    "src/io.cpp": "c1dce45c6382b30fcad9719cc14842e78390bffedd7dc0db71d051c281fc7ca3",
+    "src/io.hpp": "333a1a6e1d3aab0b73ff4811eec34e07d56414ab4e4eaa44e4a375689352c9ae",
+    "src/model.hpp": "39b98948c40ee31006c4b140bbf4eaf997c473bd5615ca49b6830e8ee33e29d8",
+    "src/search.cpp": "2bf249644050d62a12c8cb9b41bffe1de57ba28f29e3e0bde06aeca534f72d36",
+    "src/search.hpp": "d21ebe08bc8c68f4612be14a6434b03bcf3a756fc9b46910c31a0c3b2420fe52",
+    "vendor/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63"
+  },
+  "executable": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\jssp.exe",
+  "binary_sha256": "98253b1c076be469a52952668e437ff7920afdea1600e4d40b5499335f669bd3",
+  "environment": {
+    "recorded_at": "2026-11-18T03:04:15.476549+00:00",
+    "os": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpu_count": 16,
+    "python_version": "3.11.5",
+    "python_executable": "C:\\Users\\dokuk\\anaconda3\\python.exe",
+    "git": {
+      "commit": "b2cb808b6b42a7ed6d73021bf1c4d2077ff387f7",
+      "dirty": true
+    }
+  }
+}

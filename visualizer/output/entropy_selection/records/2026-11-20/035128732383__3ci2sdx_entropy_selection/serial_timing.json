@@ -1,0 +1,43 @@
+{
+  "matched_runs": 84,
+  "workers": 1,
+  "batch_wall_seconds": 179.29996530001517,
+  "manifest_sha256": "dfbcdec0296c26f026eea30721e56fcafccfa29220cb433fe7620d79597b869c",
+  "methods": {
+    "entropy4": {
+      "runs": 12,
+      "mean_seconds": 2.529753,
+      "median_seconds": 2.13677565
+    },
+    "random4": {
+      "runs": 12,
+      "mean_seconds": 2.21638785,
+      "median_seconds": 2.0739670500000003
+    },
+    "fitness4": {
+      "runs": 12,
+      "mean_seconds": 2.00521025,
+      "median_seconds": 1.7782338000000002
+    },
+    "periodic2": {
+      "runs": 12,
+      "mean_seconds": 2.008093475,
+      "median_seconds": 1.7812926
+    },
+    "trigger035": {
+      "runs": 12,
+      "mean_seconds": 1.9636832583333335,
+      "median_seconds": 1.73844235
+    },
+    "ga": {
+      "runs": 12,
+      "mean_seconds": 2.56213745,
+      "median_seconds": 2.31809165
+    },
+    "sa": {
+      "runs": 12,
+      "mean_seconds": 0.8532079416666667,
+      "median_seconds": 0.73012615
+    }
+  }
+}

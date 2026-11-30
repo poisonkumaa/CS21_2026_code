@@ -1,0 +1,2883 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-19T18:43:12.862161+00:00",
+  "input_directory": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\results\\research_records\\2026-11-20\\entropy_elite_100k",
+  "total_runs": 1680,
+  "successful_runs": 1680,
+  "failed_runs": 0,
+  "timing": {
+    "solver_search_successful": {
+      "measured_runs": 1680,
+      "sum_seconds": 8608.584490400008,
+      "mean_seconds": 5.124157434761905
+    },
+    "solver_process_measured": {
+      "measured_runs": 1680,
+      "sum_seconds": 8824.398590397206,
+      "mean_seconds": 5.252618208569766
+    },
+    "workers": 8,
+    "batch_started_at": "2026-11-19T18:23:42.124248+00:00",
+    "batch_finished_at": "2026-11-19T18:43:12.862161+00:00",
+    "batch_wall_seconds": 1170.7411503000185
+  },
+  "groups": [
+    {
+      "instance": "dmu03",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3037,
+        "mean": 3115.9,
+        "median": 3107.0,
+        "sample_std": 51.403358481308345
+      },
+      "elapsed_seconds": {
+        "best": 4.0334759,
+        "mean": 5.85513403,
+        "median": 5.72342265,
+        "sample_std": 0.6086156307015629
+      },
+      "reference": {
+        "value": 2731,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2731,
+        "upper_bound": 2731,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.204686927865248,
+        "mean": 14.093738557305013,
+        "median": 13.767850604174292,
+        "sample_std": 1.8822174471368855
+      }
+    },
+    {
+      "instance": "dmu03",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2976,
+        "mean": 3063.45,
+        "median": 3061.5,
+        "sample_std": 58.645657621811495
+      },
+      "elapsed_seconds": {
+        "best": 3.3502777,
+        "mean": 4.458737205,
+        "median": 4.49478355,
+        "sample_std": 0.5317785979622291
+      },
+      "reference": {
+        "value": 2731,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2731,
+        "upper_bound": 2731,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.971072867081652,
+        "mean": 12.173196631270594,
+        "median": 12.101794214573413,
+        "sample_std": 2.1474059912783408
+      }
+    },
+    {
+      "instance": "dmu03",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2956,
+        "mean": 3040.3,
+        "median": 3041.5,
+        "sample_std": 43.74339047817757
+      },
+      "elapsed_seconds": {
+        "best": 4.3326716,
+        "mean": 5.78068123,
+        "median": 5.2653161,
+        "sample_std": 1.601248423424541
+      },
+      "reference": {
+        "value": 2731,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2731,
+        "upper_bound": 2731,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.238740388136211,
+        "mean": 11.325521786891246,
+        "median": 11.369461735627972,
+        "sample_std": 1.601735279318109
+      }
+    },
+    {
+      "instance": "dmu03",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2987,
+        "mean": 3053.3,
+        "median": 3050.5,
+        "sample_std": 45.73850157488535
+      },
+      "elapsed_seconds": {
+        "best": 3.4227236,
+        "mean": 4.43216175,
+        "median": 4.435522799999999,
+        "sample_std": 0.40084126833528977
+      },
+      "reference": {
+        "value": 2731,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2731,
+        "upper_bound": 2731,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.373855730501646,
+        "mean": 11.801537898205783,
+        "median": 11.699011351153422,
+        "sample_std": 1.6747895120792873
+      }
+    },
+    {
+      "instance": "dmu03",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2975,
+        "mean": 3059.7,
+        "median": 3065.5,
+        "sample_std": 38.406550976294874
+      },
+      "elapsed_seconds": {
+        "best": 3.2936578,
+        "mean": 4.24259391,
+        "median": 4.33956485,
+        "sample_std": 0.5018902616617773
+      },
+      "reference": {
+        "value": 2731,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2731,
+        "upper_bound": 2731,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.934456243134381,
+        "mean": 12.035884291468324,
+        "median": 12.248260710362501,
+        "sample_std": 1.4063182342107237
+      }
+    },
+    {
+      "instance": "dmu03",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3025,
+        "mean": 3093.05,
+        "median": 3074.5,
+        "sample_std": 53.790504933980976
+      },
+      "elapsed_seconds": {
+        "best": 3.0782839,
+        "mean": 4.902892675,
+        "median": 4.336452899999999,
+        "sample_std": 1.7580919442064888
+      },
+      "reference": {
+        "value": 2731,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2731,
+        "upper_bound": 2731,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 10.765287440497984,
+        "mean": 13.257048700109847,
+        "median": 12.577810325887949,
+        "sample_std": 1.969626691101463
+      }
+    },
+    {
+      "instance": "dmu03",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2919,
+        "mean": 3003.65,
+        "median": 3004.5,
+        "sample_std": 49.17773886627973
+      },
+      "elapsed_seconds": {
+        "best": 1.1739746,
+        "mean": 1.876053245,
+        "median": 1.82145415,
+        "sample_std": 0.5129195053877161
+      },
+      "reference": {
+        "value": 2731,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2731,
+        "upper_bound": 2731,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 6.883925302087146,
+        "mean": 9.983522519223724,
+        "median": 10.014646649578907,
+        "sample_std": 1.80072277064371
+      }
+    },
+    {
+      "instance": "dmu04",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2934,
+        "mean": 3086.4,
+        "median": 3110.0,
+        "sample_std": 80.12122394419464
+      },
+      "elapsed_seconds": {
+        "best": 3.9268705,
+        "mean": 5.7527691,
+        "median": 5.5027048999999995,
+        "sample_std": 1.437908188226598
+      },
+      "reference": {
+        "value": 2669,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2669,
+        "upper_bound": 2669,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.928812289246913,
+        "mean": 15.638816035968528,
+        "median": 16.523042337954287,
+        "sample_std": 3.001919218591032
+      }
+    },
+    {
+      "instance": "dmu04",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2883,
+        "mean": 3000.65,
+        "median": 2982.5,
+        "sample_std": 60.56338567328057
+      },
+      "elapsed_seconds": {
+        "best": 3.0706018,
+        "mean": 5.04849681,
+        "median": 4.23538785,
+        "sample_std": 1.9291916423778637
+      },
+      "reference": {
+        "value": 2669,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2669,
+        "upper_bound": 2669,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.017984263769208,
+        "mean": 12.426002248032969,
+        "median": 11.74597227426002,
+        "sample_std": 2.2691414639670464
+      }
+    },
+    {
+      "instance": "dmu04",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2920,
+        "mean": 2993,
+        "median": 2992.5,
+        "sample_std": 47.47076662758383
+      },
+      "elapsed_seconds": {
+        "best": 3.7847777,
+        "mean": 5.162825775,
+        "median": 4.976762900000001,
+        "sample_std": 1.1710601182276927
+      },
+      "reference": {
+        "value": 2669,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2669,
+        "upper_bound": 2669,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.404271262645182,
+        "mean": 12.139378044211316,
+        "median": 12.120644436118399,
+        "sample_std": 1.7785974757431169
+      }
+    },
+    {
+      "instance": "dmu04",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2934,
+        "mean": 3012,
+        "median": 3005.0,
+        "sample_std": 45.54927927097489
+      },
+      "elapsed_seconds": {
+        "best": 3.1793869,
+        "mean": 4.53007425,
+        "median": 4.40013845,
+        "sample_std": 1.0914378618284712
+      },
+      "reference": {
+        "value": 2669,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2669,
+        "upper_bound": 2669,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.928812289246913,
+        "mean": 12.851255151742224,
+        "median": 12.588984638441358,
+        "sample_std": 1.7066046935546972
+      }
+    },
+    {
+      "instance": "dmu04",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2932,
+        "mean": 3019.2,
+        "median": 3015.5,
+        "sample_std": 46.475347171773144
+      },
+      "elapsed_seconds": {
+        "best": 3.3014026,
+        "mean": 4.391409825,
+        "median": 4.26924405,
+        "sample_std": 0.880326392823838
+      },
+      "reference": {
+        "value": 2669,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2669,
+        "upper_bound": 2669,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.853877856875236,
+        "mean": 13.121019108280255,
+        "median": 12.982390408392654,
+        "sample_std": 1.741301879796669
+      }
+    },
+    {
+      "instance": "dmu04",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2866,
+        "mean": 3021.45,
+        "median": 3018.5,
+        "sample_std": 79.39407044013194
+      },
+      "elapsed_seconds": {
+        "best": 3.2171352,
+        "mean": 4.64411094,
+        "median": 4.19143135,
+        "sample_std": 1.6239816836487346
+      },
+      "reference": {
+        "value": 2669,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2669,
+        "upper_bound": 2669,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 7.381041588609971,
+        "mean": 13.20532034469839,
+        "median": 13.094792056950178,
+        "sample_std": 2.974674801054026
+      }
+    },
+    {
+      "instance": "dmu04",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2844,
+        "mean": 2923.35,
+        "median": 2920.0,
+        "sample_std": 47.006466520435694
+      },
+      "elapsed_seconds": {
+        "best": 1.1838595,
+        "mean": 1.7693201,
+        "median": 1.7479108499999998,
+        "sample_std": 0.448892464661155
+      },
+      "reference": {
+        "value": 2669,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2669,
+        "upper_bound": 2669,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 6.556762832521534,
+        "mean": 9.529786436867742,
+        "median": 9.404271262645182,
+        "sample_std": 1.7612014432534957
+      }
+    },
+    {
+      "instance": "dmu05",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3084,
+        "mean": 3187.85,
+        "median": 3163.5,
+        "sample_std": 72.97171405847322
+      },
+      "elapsed_seconds": {
+        "best": 4.0242783,
+        "mean": 6.10244339,
+        "median": 5.4329968,
+        "sample_std": 2.0865413002441726
+      },
+      "reference": {
+        "value": 2749,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2749,
+        "upper_bound": 2749,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 12.186249545289197,
+        "mean": 15.963986904328847,
+        "median": 15.078210258275737,
+        "sample_std": 2.6544821410866914
+      }
+    },
+    {
+      "instance": "dmu05",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3049,
+        "mean": 3099,
+        "median": 3089.0,
+        "sample_std": 32.641594388303496
+      },
+      "elapsed_seconds": {
+        "best": 3.130116,
+        "mean": 4.42629537,
+        "median": 4.40791795,
+        "sample_std": 0.5790621007109078
+      },
+      "reference": {
+        "value": 2749,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2749,
+        "upper_bound": 2749,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 10.913059294288828,
+        "mean": 12.731902510003636,
+        "median": 12.368133866860674,
+        "sample_std": 1.1873988500656054
+      }
+    },
+    {
+      "instance": "dmu05",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2972,
+        "mean": 3069.1,
+        "median": 3075.0,
+        "sample_std": 57.57548820553121
+      },
+      "elapsed_seconds": {
+        "best": 4.1609922,
+        "mean": 5.352928315,
+        "median": 5.0628867,
+        "sample_std": 1.0798292991114744
+      },
+      "reference": {
+        "value": 2749,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2749,
+        "upper_bound": 2749,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.112040742088023,
+        "mean": 11.644234267006182,
+        "median": 11.858857766460527,
+        "sample_std": 2.0944157222819655
+      }
+    },
+    {
+      "instance": "dmu05",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3002,
+        "mean": 3112.75,
+        "median": 3090.0,
+        "sample_std": 70.1178519201404
+      },
+      "elapsed_seconds": {
+        "best": 3.1401888,
+        "mean": 4.81473872,
+        "median": 4.4306252,
+        "sample_std": 1.4050070500065885
+      },
+      "reference": {
+        "value": 2749,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2749,
+        "upper_bound": 2749,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.203346671516922,
+        "mean": 13.23208439432521,
+        "median": 12.404510731174977,
+        "sample_std": 2.550667585308852
+      }
+    },
+    {
+      "instance": "dmu05",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2967,
+        "mean": 3083.6,
+        "median": 3077.5,
+        "sample_std": 64.32679723183226
+      },
+      "elapsed_seconds": {
+        "best": 3.2492556,
+        "mean": 4.365151005,
+        "median": 4.390098050000001,
+        "sample_std": 0.5853155398740693
+      },
+      "reference": {
+        "value": 2749,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2749,
+        "upper_bound": 2749,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 7.930156420516554,
+        "mean": 12.171698799563481,
+        "median": 11.949799927246262,
+        "sample_std": 2.340007174675599
+      }
+    },
+    {
+      "instance": "dmu05",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2982,
+        "mean": 3080.1,
+        "median": 3074.0,
+        "sample_std": 50.72723757094356
+      },
+      "elapsed_seconds": {
+        "best": 3.2697837,
+        "mean": 5.2170063550000005,
+        "median": 4.376874750000001,
+        "sample_std": 2.0078112402551276
+      },
+      "reference": {
+        "value": 2749,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2749,
+        "upper_bound": 2749,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.475809385231003,
+        "mean": 12.04437977446344,
+        "median": 11.822480902146225,
+        "sample_std": 1.8452978381572753
+      }
+    },
+    {
+      "instance": "dmu05",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2962,
+        "mean": 3023,
+        "median": 3011.5,
+        "sample_std": 42.09513035969837
+      },
+      "elapsed_seconds": {
+        "best": 1.194418,
+        "mean": 1.768107965,
+        "median": 1.6549455499999999,
+        "sample_std": 0.4572701663252656
+      },
+      "reference": {
+        "value": 2749,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2749,
+        "upper_bound": 2749,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 7.748272098945064,
+        "mean": 9.967260822117133,
+        "median": 9.548926882502728,
+        "sample_std": 1.5312888453873543
+      }
+    },
+    {
+      "instance": "dmu13",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 4192,
+        "mean": 4293.05,
+        "median": 4304.0,
+        "sample_std": 63.25426967074197
+      },
+      "elapsed_seconds": {
+        "best": 6.8154989,
+        "mean": 9.357540825,
+        "median": 8.8760222,
+        "sample_std": 2.893476580112567
+      },
+      "reference": {
+        "value": 3681,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3681,
+        "upper_bound": 3681,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 13.882097256180392,
+        "mean": 16.627275196957346,
+        "median": 16.924748709589778,
+        "sample_std": 1.7183990673931535
+      }
+    },
+    {
+      "instance": "dmu13",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 4153,
+        "mean": 4249.4,
+        "median": 4229.5,
+        "sample_std": 61.33291380481995
+      },
+      "elapsed_seconds": {
+        "best": 5.6828381,
+        "mean": 7.07379432,
+        "median": 7.15619665,
+        "sample_std": 1.000250698723165
+      },
+      "reference": {
+        "value": 3681,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3681,
+        "upper_bound": 3681,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 12.822602553653905,
+        "mean": 15.441456126052701,
+        "median": 14.900842162455852,
+        "sample_std": 1.6662024940184714
+      }
+    },
+    {
+      "instance": "dmu13",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 4120,
+        "mean": 4201.3,
+        "median": 4204.5,
+        "sample_std": 48.32902582136438
+      },
+      "elapsed_seconds": {
+        "best": 6.4693842,
+        "mean": 9.279917455,
+        "median": 9.15663985,
+        "sample_std": 2.318860932314674
+      },
+      "reference": {
+        "value": 3681,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3681,
+        "upper_bound": 3681,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.926107036131484,
+        "mean": 14.1347459929367,
+        "median": 14.221678891605539,
+        "sample_std": 1.312931970153879
+      }
+    },
+    {
+      "instance": "dmu13",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 4100,
+        "mean": 4222.7,
+        "median": 4212.5,
+        "sample_std": 63.11234761164119
+      },
+      "elapsed_seconds": {
+        "best": 5.4306649,
+        "mean": 8.05054086,
+        "median": 7.4911311000000005,
+        "sample_std": 2.263416494272319
+      },
+      "reference": {
+        "value": 3681,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3681,
+        "upper_bound": 3681,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.382776419451247,
+        "mean": 14.71610975278457,
+        "median": 14.439011138277635,
+        "sample_std": 1.7145435373985656
+      }
+    },
+    {
+      "instance": "dmu13",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 4096,
+        "mean": 4246.2,
+        "median": 4222.5,
+        "sample_std": 68.85958252315474
+      },
+      "elapsed_seconds": {
+        "best": 5.3467146,
+        "mean": 6.9592754900000005,
+        "median": 6.9560793499999996,
+        "sample_std": 0.895950062478603
+      },
+      "reference": {
+        "value": 3681,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3681,
+        "upper_bound": 3681,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.27411029611518,
+        "mean": 15.354523227383863,
+        "median": 14.710676446617764,
+        "sample_std": 1.8706759718325137
+      }
+    },
+    {
+      "instance": "dmu13",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 4148,
+        "mean": 4247.95,
+        "median": 4250.0,
+        "sample_std": 57.26069194574288
+      },
+      "elapsed_seconds": {
+        "best": 5.9730109,
+        "mean": 7.79436851,
+        "median": 7.4547403,
+        "sample_std": 1.537681698489427
+      },
+      "reference": {
+        "value": 3681,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3681,
+        "upper_bound": 3681,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 12.68676989948383,
+        "mean": 15.402064656343384,
+        "median": 15.457756044553106,
+        "sample_std": 1.5555743533209156
+      }
+    },
+    {
+      "instance": "dmu13",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 4039,
+        "mean": 4147.65,
+        "median": 4158.0,
+        "sample_std": 58.347664906146846
+      },
+      "elapsed_seconds": {
+        "best": 2.2198936,
+        "mean": 3.21239311,
+        "median": 3.18112995,
+        "sample_std": 0.7592376924514662
+      },
+      "reference": {
+        "value": 3681,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3681,
+        "upper_bound": 3681,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.725618038576478,
+        "mean": 12.67726161369193,
+        "median": 12.95843520782396,
+        "sample_std": 1.585103637765468
+      }
+    },
+    {
+      "instance": "dmu15",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3783,
+        "mean": 3877.9,
+        "median": 3879.5,
+        "sample_std": 55.6756584816778
+      },
+      "elapsed_seconds": {
+        "best": 7.3214539,
+        "mean": 9.164814195,
+        "median": 8.9536598,
+        "sample_std": 1.0721605546166386
+      },
+      "reference": {
+        "value": 3343,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3343,
+        "upper_bound": 3343,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 13.161830690996101,
+        "mean": 16.000598265031407,
+        "median": 16.048459467544127,
+        "sample_std": 1.665439978512648
+      }
+    },
+    {
+      "instance": "dmu15",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3726,
+        "mean": 3809.9,
+        "median": 3807.5,
+        "sample_std": 54.34674250636032
+      },
+      "elapsed_seconds": {
+        "best": 5.0676426,
+        "mean": 7.350420085,
+        "median": 6.9860211,
+        "sample_std": 2.049550125815415
+      },
+      "reference": {
+        "value": 3343,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3343,
+        "upper_bound": 3343,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.456775351480708,
+        "mean": 13.9664971582411,
+        "median": 13.894705354472027,
+        "sample_std": 1.6256877806269918
+      }
+    },
+    {
+      "instance": "dmu15",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3709,
+        "mean": 3806.85,
+        "median": 3801.0,
+        "sample_std": 68.21195681573414
+      },
+      "elapsed_seconds": {
+        "best": 8.5927711,
+        "mean": 10.32472906,
+        "median": 8.979458900000001,
+        "sample_std": 2.8666774663343237
+      },
+      "reference": {
+        "value": 3343,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3343,
+        "upper_bound": 3343,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 10.948250074783129,
+        "mean": 13.875261740951242,
+        "median": 13.700269219264127,
+        "sample_std": 2.0404414243414353
+      }
+    },
+    {
+      "instance": "dmu15",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3756,
+        "mean": 3819.25,
+        "median": 3818.0,
+        "sample_std": 42.998010969909075
+      },
+      "elapsed_seconds": {
+        "best": 5.8713642,
+        "mean": 7.560381335,
+        "median": 7.1756129,
+        "sample_std": 1.8057018449451514
+      },
+      "reference": {
+        "value": 3343,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3343,
+        "upper_bound": 3343,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 12.354172898594085,
+        "mean": 14.246186060424769,
+        "median": 14.208794495961708,
+        "sample_std": 1.286210319171673
+      }
+    },
+    {
+      "instance": "dmu15",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3725,
+        "mean": 3846.45,
+        "median": 3852.0,
+        "sample_std": 62.332280223771185
+      },
+      "elapsed_seconds": {
+        "best": 5.2208111,
+        "mean": 6.84636038,
+        "median": 6.89609875,
+        "sample_std": 0.9222729197450148
+      },
+      "reference": {
+        "value": 3343,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3343,
+        "upper_bound": 3343,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.426862099910263,
+        "mean": 15.059826503140892,
+        "median": 15.225845049356867,
+        "sample_std": 1.864561179293185
+      }
+    },
+    {
+      "instance": "dmu15",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3732,
+        "mean": 3856.5,
+        "median": 3845.0,
+        "sample_std": 63.27342503602499
+      },
+      "elapsed_seconds": {
+        "best": 5.3756651,
+        "mean": 7.88729102,
+        "median": 7.07472895,
+        "sample_std": 2.4286856325045307
+      },
+      "reference": {
+        "value": 3343,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3343,
+        "upper_bound": 3343,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.636254860903383,
+        "mean": 15.360454681423871,
+        "median": 15.016452288363746,
+        "sample_std": 1.8927138808263508
+      }
+    },
+    {
+      "instance": "dmu15",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 3650,
+        "mean": 3731.8,
+        "median": 3733.0,
+        "sample_std": 38.23831090742152
+      },
+      "elapsed_seconds": {
+        "best": 2.1334015,
+        "mean": 3.455518425,
+        "median": 3.16139765,
+        "sample_std": 1.2021631297979545
+      },
+      "reference": {
+        "value": 3343,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 3343,
+        "upper_bound": 3343,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.183368232126842,
+        "mean": 11.630272210589293,
+        "median": 11.66616811247383,
+        "sample_std": 1.1438322138026187
+      }
+    },
+    {
+      "instance": "la37",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1486,
+        "mean": 1514.3,
+        "median": 1512.5,
+        "sample_std": 17.72034216136329
+      },
+      "elapsed_seconds": {
+        "best": 3.0602212,
+        "mean": 4.27122371,
+        "median": 4.0881747,
+        "sample_std": 0.9689942385475038
+      },
+      "reference": {
+        "value": 1397,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1397,
+        "upper_bound": 1397,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 6.3707945597709426,
+        "mean": 8.396564065855403,
+        "median": 8.267716535433067,
+        "sample_std": 1.2684568476280076
+      }
+    },
+    {
+      "instance": "la37",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1448,
+        "mean": 1478.4,
+        "median": 1481.5,
+        "sample_std": 16.284962388657824
+      },
+      "elapsed_seconds": {
+        "best": 2.4074262,
+        "mean": 3.761903025,
+        "median": 3.2593095,
+        "sample_std": 1.3164177933363552
+      },
+      "reference": {
+        "value": 1397,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1397,
+        "upper_bound": 1397,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.65068002863278,
+        "mean": 5.826771653543307,
+        "median": 6.048675733715103,
+        "sample_std": 1.1657095482217499
+      }
+    },
+    {
+      "instance": "la37",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1449,
+        "mean": 1480.9,
+        "median": 1480.5,
+        "sample_std": 18.33862762471322
+      },
+      "elapsed_seconds": {
+        "best": 2.6056995,
+        "mean": 3.596499935,
+        "median": 3.64119455,
+        "sample_std": 0.39697186981845883
+      },
+      "reference": {
+        "value": 1397,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1397,
+        "upper_bound": 1397,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.7222619899785148,
+        "mean": 6.005726556907659,
+        "median": 5.977093772369358,
+        "sample_std": 1.3127149337661597
+      }
+    },
+    {
+      "instance": "la37",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1428,
+        "mean": 1481.9,
+        "median": 1482.0,
+        "sample_std": 23.54145280138845
+      },
+      "elapsed_seconds": {
+        "best": 2.5499969,
+        "mean": 3.52705578,
+        "median": 3.3220161,
+        "sample_std": 1.019230354882559
+      },
+      "reference": {
+        "value": 1397,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1397,
+        "upper_bound": 1397,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 2.2190408017179752,
+        "mean": 6.077308518253396,
+        "median": 6.084466714387982,
+        "sample_std": 1.6851433644515703
+      }
+    },
+    {
+      "instance": "la37",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1455,
+        "mean": 1487.2,
+        "median": 1489.0,
+        "sample_std": 18.883576824431607
+      },
+      "elapsed_seconds": {
+        "best": 2.3729469,
+        "mean": 3.58607771,
+        "median": 3.5139831,
+        "sample_std": 0.9664877596080997
+      },
+      "reference": {
+        "value": 1397,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1397,
+        "upper_bound": 1397,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 4.151753758052967,
+        "mean": 6.456692913385829,
+        "median": 6.585540443808158,
+        "sample_std": 1.351723466315793
+      }
+    },
+    {
+      "instance": "la37",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1444,
+        "mean": 1489.05,
+        "median": 1482.5,
+        "sample_std": 28.46692448217201
+      },
+      "elapsed_seconds": {
+        "best": 2.4199194,
+        "mean": 3.36932673,
+        "median": 3.17424935,
+        "sample_std": 0.9652964162658292
+      },
+      "reference": {
+        "value": 1397,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1397,
+        "upper_bound": 1397,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.364352183249819,
+        "mean": 6.589119541875448,
+        "median": 6.1202576950608485,
+        "sample_std": 2.0377182879149616
+      }
+    },
+    {
+      "instance": "la37",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1414,
+        "mean": 1462.1,
+        "median": 1465.0,
+        "sample_std": 24.13318309539356
+      },
+      "elapsed_seconds": {
+        "best": 0.8680458,
+        "mean": 1.333187055,
+        "median": 1.28452685,
+        "sample_std": 0.3717176782927085
+      },
+      "reference": {
+        "value": 1397,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1397,
+        "upper_bound": 1397,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 1.2168933428776008,
+        "mean": 4.65998568360773,
+        "median": 4.867573371510369,
+        "sample_std": 1.727500579484151
+      }
+    },
+    {
+      "instance": "swv06",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1933,
+        "mean": 2031.15,
+        "median": 2029.5,
+        "sample_std": 50.995639648482644
+      },
+      "elapsed_seconds": {
+        "best": 4.5833068,
+        "mean": 6.686881745,
+        "median": 5.7196488,
+        "sample_std": 2.1986085807133344
+      },
+      "reference": {
+        "value": 1667,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1667,
+        "upper_bound": 1667,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 15.956808638272335,
+        "mean": 21.844631073785244,
+        "median": 21.745650869826036,
+        "sample_std": 3.0591265535982415
+      }
+    },
+    {
+      "instance": "swv06",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1925,
+        "mean": 1993.25,
+        "median": 1987.0,
+        "sample_std": 43.400066698954326
+      },
+      "elapsed_seconds": {
+        "best": 3.1630603,
+        "mean": 4.290915825,
+        "median": 4.32009055,
+        "sample_std": 0.5466750470507636
+      },
+      "reference": {
+        "value": 1667,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1667,
+        "upper_bound": 1667,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 15.476904619076182,
+        "mean": 19.571085782843433,
+        "median": 19.196160767846425,
+        "sample_std": 2.6034833052762063
+      }
+    },
+    {
+      "instance": "swv06",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1895,
+        "mean": 1952.2,
+        "median": 1950.0,
+        "sample_std": 28.819949231117853
+      },
+      "elapsed_seconds": {
+        "best": 3.9385635,
+        "mean": 5.050575155,
+        "median": 5.24662155,
+        "sample_std": 0.49124060275209924
+      },
+      "reference": {
+        "value": 1667,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1667,
+        "upper_bound": 1667,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 13.677264547090573,
+        "mean": 17.10857828434313,
+        "median": 16.976604679064188,
+        "sample_std": 1.728851183630346
+      }
+    },
+    {
+      "instance": "swv06",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1916,
+        "mean": 1986.85,
+        "median": 1978.0,
+        "sample_std": 43.251133237359106
+      },
+      "elapsed_seconds": {
+        "best": 3.3963016,
+        "mean": 4.85967128,
+        "median": 4.4833877,
+        "sample_std": 1.4860012711386026
+      },
+      "reference": {
+        "value": 1667,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1667,
+        "upper_bound": 1667,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 14.937012597480503,
+        "mean": 19.187162567486503,
+        "median": 18.65626874625075,
+        "sample_std": 2.594549084424662
+      }
+    },
+    {
+      "instance": "swv06",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1918,
+        "mean": 1985.95,
+        "median": 1983.0,
+        "sample_std": 40.83145717136289
+      },
+      "elapsed_seconds": {
+        "best": 3.0207331,
+        "mean": 4.962132175,
+        "median": 4.42429115,
+        "sample_std": 1.6890282855455894
+      },
+      "reference": {
+        "value": 1667,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1667,
+        "upper_bound": 1667,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 15.056988602279553,
+        "mean": 19.133173365326936,
+        "median": 18.956208758248348,
+        "sample_std": 2.4493975507716184
+      }
+    },
+    {
+      "instance": "swv06",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1933,
+        "mean": 1988.7,
+        "median": 1977.0,
+        "sample_std": 43.09121292768338
+      },
+      "elapsed_seconds": {
+        "best": 3.8584389,
+        "mean": 4.7364453,
+        "median": 4.53729865,
+        "sample_std": 0.9957206795696047
+      },
+      "reference": {
+        "value": 1667,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1667,
+        "upper_bound": 1667,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 15.956808638272335,
+        "mean": 19.298140371925616,
+        "median": 18.596280743851235,
+        "sample_std": 2.584955784504104
+      }
+    },
+    {
+      "instance": "swv06",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1892,
+        "mean": 1938.05,
+        "median": 1942.5,
+        "sample_std": 27.70991652250527
+      },
+      "elapsed_seconds": {
+        "best": 1.3547468,
+        "mean": 2.094866515,
+        "median": 1.79032865,
+        "sample_std": 0.7693079077781784
+      },
+      "reference": {
+        "value": 1667,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1667,
+        "upper_bound": 1667,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 13.49730053989202,
+        "mean": 16.259748050389923,
+        "median": 16.526694661067786,
+        "sample_std": 1.6622625388425474
+      }
+    },
+    {
+      "instance": "swv09",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1914,
+        "mean": 1991.4,
+        "median": 1989.5,
+        "sample_std": 44.728890934277885
+      },
+      "elapsed_seconds": {
+        "best": 4.1944768,
+        "mean": 6.571331635,
+        "median": 6.2401617,
+        "sample_std": 2.0658925763710942
+      },
+      "reference": {
+        "value": 1655,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1655,
+        "upper_bound": 1655,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 15.649546827794559,
+        "mean": 20.326283987915406,
+        "median": 20.21148036253777,
+        "sample_std": 2.7026520201980593
+      }
+    },
+    {
+      "instance": "swv09",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1880,
+        "mean": 1943.95,
+        "median": 1941.5,
+        "sample_std": 41.67351171844495
+      },
+      "elapsed_seconds": {
+        "best": 3.4013535,
+        "mean": 4.92493349,
+        "median": 4.62291505,
+        "sample_std": 1.4036937995100598
+      },
+      "reference": {
+        "value": 1655,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1655,
+        "upper_bound": 1655,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 13.595166163142004,
+        "mean": 17.459214501510576,
+        "median": 17.311178247734137,
+        "sample_std": 2.5180369618395706
+      }
+    },
+    {
+      "instance": "swv09",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1889,
+        "mean": 1946.3,
+        "median": 1947.0,
+        "sample_std": 39.68308667960511
+      },
+      "elapsed_seconds": {
+        "best": 4.4159012,
+        "mean": 5.54160644,
+        "median": 5.207323499999999,
+        "sample_std": 1.4103937526146404
+      },
+      "reference": {
+        "value": 1655,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1655,
+        "upper_bound": 1655,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 14.13897280966767,
+        "mean": 17.6012084592145,
+        "median": 17.64350453172205,
+        "sample_std": 2.3977695878915486
+      }
+    },
+    {
+      "instance": "swv09",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1910,
+        "mean": 1964.9,
+        "median": 1954.0,
+        "sample_std": 37.81241789899743
+      },
+      "elapsed_seconds": {
+        "best": 3.5307119,
+        "mean": 4.65423164,
+        "median": 4.505781000000001,
+        "sample_std": 1.301449910388774
+      },
+      "reference": {
+        "value": 1655,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1655,
+        "upper_bound": 1655,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 15.407854984894254,
+        "mean": 18.725075528700906,
+        "median": 18.06646525679758,
+        "sample_std": 2.284738241631266
+      }
+    },
+    {
+      "instance": "swv09",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1899,
+        "mean": 1956.9,
+        "median": 1952.5,
+        "sample_std": 33.72005494157976
+      },
+      "elapsed_seconds": {
+        "best": 3.2940971,
+        "mean": 5.092968535,
+        "median": 4.468011349999999,
+        "sample_std": 1.6348604236889788
+      },
+      "reference": {
+        "value": 1655,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1655,
+        "upper_bound": 1655,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 14.743202416918422,
+        "mean": 18.241691842900302,
+        "median": 17.97583081570997,
+        "sample_std": 2.0374655553824623
+      }
+    },
+    {
+      "instance": "swv09",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1885,
+        "mean": 1976.95,
+        "median": 1976.0,
+        "sample_std": 38.33573981767433
+      },
+      "elapsed_seconds": {
+        "best": 3.3951565,
+        "mean": 4.57424668,
+        "median": 4.6296048,
+        "sample_std": 0.5782500645886914
+      },
+      "reference": {
+        "value": 1655,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1655,
+        "upper_bound": 1655,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 13.897280966767367,
+        "mean": 19.453172205438065,
+        "median": 19.395770392749245,
+        "sample_std": 2.316358901370052
+      }
+    },
+    {
+      "instance": "swv09",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1848,
+        "mean": 1926.15,
+        "median": 1930.0,
+        "sample_std": 29.628000625297542
+      },
+      "elapsed_seconds": {
+        "best": 1.3912079,
+        "mean": 1.88889122,
+        "median": 1.8145431,
+        "sample_std": 0.5267731330424968
+      },
+      "reference": {
+        "value": 1655,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1655,
+        "upper_bound": 1655,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 11.661631419939567,
+        "mean": 16.38368580060423,
+        "median": 16.616314199395767,
+        "sample_std": 1.7902115181448675
+      }
+    },
+    {
+      "instance": "ta01js",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1311,
+        "mean": 1358.95,
+        "median": 1359.5,
+        "sample_std": 26.583483198169656
+      },
+      "elapsed_seconds": {
+        "best": 2.7781067,
+        "mean": 4.601133175,
+        "median": 4.1472225,
+        "sample_std": 1.4024230352145386
+      },
+      "reference": {
+        "value": 1231,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1231,
+        "upper_bound": 1231,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 6.4987814784727815,
+        "mean": 10.393988627132414,
+        "median": 10.438667749796915,
+        "sample_std": 2.1595031030194685
+      }
+    },
+    {
+      "instance": "ta01js",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1290,
+        "mean": 1324.65,
+        "median": 1321.0,
+        "sample_std": 20.352873843371864
+      },
+      "elapsed_seconds": {
+        "best": 2.3546238,
+        "mean": 3.53641444,
+        "median": 3.3848894,
+        "sample_std": 1.0447650620976778
+      },
+      "reference": {
+        "value": 1231,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1231,
+        "upper_bound": 1231,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 4.792851340373683,
+        "mean": 7.607636068237208,
+        "median": 7.311129163281882,
+        "sample_std": 1.6533609945874805
+      }
+    },
+    {
+      "instance": "ta01js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1300,
+        "mean": 1327.1,
+        "median": 1324.5,
+        "sample_std": 15.680695473298236
+      },
+      "elapsed_seconds": {
+        "best": 2.710927,
+        "mean": 3.629852295,
+        "median": 3.49572985,
+        "sample_std": 0.8337437699880863
+      },
+      "reference": {
+        "value": 1231,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1231,
+        "upper_bound": 1231,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 5.605199025182772,
+        "mean": 7.806661251015433,
+        "median": 7.595450852965069,
+        "sample_std": 1.2738176663930338
+      }
+    },
+    {
+      "instance": "ta01js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1291,
+        "mean": 1332.55,
+        "median": 1332.5,
+        "sample_std": 22.368857580879812
+      },
+      "elapsed_seconds": {
+        "best": 2.6971952,
+        "mean": 3.431216285,
+        "median": 3.1392574,
+        "sample_std": 0.9888577342396137
+      },
+      "reference": {
+        "value": 1231,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1231,
+        "upper_bound": 1231,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 4.874086108854581,
+        "mean": 8.249390739236393,
+        "median": 8.245329000812351,
+        "sample_std": 1.8171289667652166
+      }
+    },
+    {
+      "instance": "ta01js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1284,
+        "mean": 1329.75,
+        "median": 1329.0,
+        "sample_std": 23.094485557333698
+      },
+      "elapsed_seconds": {
+        "best": 2.1315836,
+        "mean": 3.24568626,
+        "median": 3.40455135,
+        "sample_std": 0.9966598541698121
+      },
+      "reference": {
+        "value": 1231,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1231,
+        "upper_bound": 1231,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 4.305442729488229,
+        "mean": 8.021933387489847,
+        "median": 7.9610073111291655,
+        "sample_std": 1.8760751874357167
+      }
+    },
+    {
+      "instance": "ta01js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1288,
+        "mean": 1323.4,
+        "median": 1319.5,
+        "sample_std": 25.97853364850133
+      },
+      "elapsed_seconds": {
+        "best": 2.3586629,
+        "mean": 3.32627309,
+        "median": 3.0317665,
+        "sample_std": 1.1900137749366277
+      },
+      "reference": {
+        "value": 1231,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1231,
+        "upper_bound": 1231,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 4.630381803411865,
+        "mean": 7.506092607636067,
+        "median": 7.189277010560524,
+        "sample_std": 2.1103601664095306
+      }
+    },
+    {
+      "instance": "ta01js",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1263,
+        "mean": 1290.95,
+        "median": 1293.0,
+        "sample_std": 18.531552041117106
+      },
+      "elapsed_seconds": {
+        "best": 0.9181661,
+        "mean": 1.23290656,
+        "median": 1.2289163,
+        "sample_std": 0.14824801927261305
+      },
+      "reference": {
+        "value": 1231,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1231,
+        "upper_bound": 1231,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 2.599512591389108,
+        "mean": 4.870024370430545,
+        "median": 5.0365556458163985,
+        "sample_std": 1.5054063396520811
+      }
+    },
+    {
+      "instance": "ta11js",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1526,
+        "mean": 1565.85,
+        "median": 1560.5,
+        "sample_std": 27.013203399351525
+      },
+      "elapsed_seconds": {
+        "best": 4.4812673,
+        "mean": 5.597781825,
+        "median": 5.61494435,
+        "sample_std": 0.6851872319481902
+      },
+      "reference": {
+        "value": 1357,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1357,
+        "upper_bound": 1357,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 12.453942520265283,
+        "mean": 15.390567428150332,
+        "median": 14.99631540162123,
+        "sample_std": 1.9906561090163237
+      }
+    },
+    {
+      "instance": "ta11js",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1500,
+        "mean": 1541.95,
+        "median": 1540.0,
+        "sample_std": 23.862489833473614
+      },
+      "elapsed_seconds": {
+        "best": 2.9605502,
+        "mean": 4.3791907750000005,
+        "median": 4.16605435,
+        "sample_std": 1.471471198095894
+      },
+      "reference": {
+        "value": 1357,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1357,
+        "upper_bound": 1357,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 10.537951363301401,
+        "mean": 13.629329403095063,
+        "median": 13.485630066322774,
+        "sample_std": 1.7584738270798552
+      }
+    },
+    {
+      "instance": "ta11js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1473,
+        "mean": 1516.6,
+        "median": 1517.0,
+        "sample_std": 20.285851953361096
+      },
+      "elapsed_seconds": {
+        "best": 3.6018392,
+        "mean": 5.05642756,
+        "median": 4.8951628,
+        "sample_std": 1.3518451400305722
+      },
+      "reference": {
+        "value": 1357,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1357,
+        "upper_bound": 1357,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.548268238761981,
+        "mean": 11.76123802505527,
+        "median": 11.79071481208548,
+        "sample_std": 1.4949043443891743
+      }
+    },
+    {
+      "instance": "ta11js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1492,
+        "mean": 1525.95,
+        "median": 1510.0,
+        "sample_std": 28.919989444563846
+      },
+      "elapsed_seconds": {
+        "best": 3.0681058,
+        "mean": 4.63291205,
+        "median": 4.375313500000001,
+        "sample_std": 1.4380741002401045
+      },
+      "reference": {
+        "value": 1357,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1357,
+        "upper_bound": 1357,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.948415622697127,
+        "mean": 12.450257921886514,
+        "median": 11.274871039056745,
+        "sample_std": 2.1311709244335924
+      }
+    },
+    {
+      "instance": "ta11js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1483,
+        "mean": 1536.4,
+        "median": 1531.5,
+        "sample_std": 26.611038469421906
+      },
+      "elapsed_seconds": {
+        "best": 3.0836962,
+        "mean": 4.3176888,
+        "median": 4.3536041,
+        "sample_std": 0.5861599467057182
+      },
+      "reference": {
+        "value": 1357,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1357,
+        "upper_bound": 1357,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.285187914517312,
+        "mean": 13.220338983050848,
+        "median": 12.85924834193073,
+        "sample_std": 1.9610197840399375
+      }
+    },
+    {
+      "instance": "ta11js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1480,
+        "mean": 1534.95,
+        "median": 1533.0,
+        "sample_std": 29.342756660222854
+      },
+      "elapsed_seconds": {
+        "best": 2.9130567,
+        "mean": 4.52312063,
+        "median": 4.4156536,
+        "sample_std": 1.060112292200288
+      },
+      "reference": {
+        "value": 1357,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1357,
+        "upper_bound": 1357,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.064112011790716,
+        "mean": 13.113485630066323,
+        "median": 12.969786293294039,
+        "sample_std": 2.162325472381933
+      }
+    },
+    {
+      "instance": "ta11js",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1471,
+        "mean": 1501.55,
+        "median": 1495.0,
+        "sample_std": 18.233788762393267
+      },
+      "elapsed_seconds": {
+        "best": 1.2247399,
+        "mean": 1.862196655,
+        "median": 1.7448996,
+        "sample_std": 0.5748012208086992
+      },
+      "reference": {
+        "value": 1357,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1357,
+        "upper_bound": 1357,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.400884303610901,
+        "mean": 10.652173913043478,
+        "median": 10.169491525423723,
+        "sample_std": 1.3436837702574278
+      }
+    },
+    {
+      "instance": "ta12js",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1516,
+        "mean": 1585.1,
+        "median": 1586.0,
+        "sample_std": 30.87308485430396
+      },
+      "elapsed_seconds": {
+        "best": 4.1009284,
+        "mean": 5.751932695,
+        "median": 5.729232,
+        "sample_std": 0.7436185816093337
+      },
+      "reference": {
+        "value": 1367,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1367,
+        "upper_bound": 1367,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 10.899780541331383,
+        "mean": 15.954645208485733,
+        "median": 16.020482809070955,
+        "sample_std": 2.2584553660792954
+      }
+    },
+    {
+      "instance": "ta12js",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1514,
+        "mean": 1545.7,
+        "median": 1550.0,
+        "sample_std": 20.481313691419206
+      },
+      "elapsed_seconds": {
+        "best": 3.8679884,
+        "mean": 4.697826425,
+        "median": 4.57201945,
+        "sample_std": 0.9875547367020056
+      },
+      "reference": {
+        "value": 1367,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1367,
+        "upper_bound": 1367,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 10.753474762253102,
+        "mean": 13.072421360643746,
+        "median": 13.386978785662029,
+        "sample_std": 1.4982672780848012
+      }
+    },
+    {
+      "instance": "ta12js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1482,
+        "mean": 1531.35,
+        "median": 1528.0,
+        "sample_std": 27.79866524626109
+      },
+      "elapsed_seconds": {
+        "best": 4.2138673,
+        "mean": 5.424583305,
+        "median": 5.1967262000000005,
+        "sample_std": 0.8196930233936839
+      },
+      "reference": {
+        "value": 1367,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1367,
+        "upper_bound": 1367,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 8.412582297000725,
+        "mean": 12.022677395757134,
+        "median": 11.77761521580103,
+        "sample_std": 2.0335526880951784
+      }
+    },
+    {
+      "instance": "ta12js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1475,
+        "mean": 1530.6,
+        "median": 1532.0,
+        "sample_std": 25.450467889401832
+      },
+      "elapsed_seconds": {
+        "best": 3.2560176,
+        "mean": 4.55853998,
+        "median": 4.3996727,
+        "sample_std": 1.269242202296289
+      },
+      "reference": {
+        "value": 1367,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1367,
+        "upper_bound": 1367,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 7.900512070226773,
+        "mean": 11.967812728602782,
+        "median": 12.070226773957572,
+        "sample_std": 1.8617752662327613
+      }
+    },
+    {
+      "instance": "ta12js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1502,
+        "mean": 1553.3,
+        "median": 1554.0,
+        "sample_std": 22.35149824249396
+      },
+      "elapsed_seconds": {
+        "best": 3.5702136,
+        "mean": 4.468933965,
+        "median": 4.385764249999999,
+        "sample_std": 0.4830506267783395
+      },
+      "reference": {
+        "value": 1367,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1367,
+        "upper_bound": 1367,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 9.875640087783477,
+        "mean": 13.628383321141184,
+        "median": 13.679590343818582,
+        "sample_std": 1.635076681967366
+      }
+    },
+    {
+      "instance": "ta12js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1504,
+        "mean": 1538.9,
+        "median": 1538.0,
+        "sample_std": 23.652973552911625
+      },
+      "elapsed_seconds": {
+        "best": 3.1459801,
+        "mean": 5.120497715,
+        "median": 4.7316558,
+        "sample_std": 1.5489069492080343
+      },
+      "reference": {
+        "value": 1367,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1367,
+        "upper_bound": 1367,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 10.021945866861737,
+        "mean": 12.574981711777616,
+        "median": 12.509144111192393,
+        "sample_std": 1.730283361588268
+      }
+    },
+    {
+      "instance": "ta12js",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 1441,
+        "mean": 1487.15,
+        "median": 1492.0,
+        "sample_std": 24.764735113930815
+      },
+      "elapsed_seconds": {
+        "best": 1.2325154,
+        "mean": 1.80992122,
+        "median": 1.66768205,
+        "sample_std": 0.5818857193761039
+      },
+      "reference": {
+        "value": 1367,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 1367,
+        "upper_bound": 1367,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 5.4133138258961155,
+        "mean": 8.789319678127287,
+        "median": 9.144111192392103,
+        "sample_std": 1.8116119322553628
+      }
+    },
+    {
+      "instance": "ta35js",
+      "method": "ga",
+      "config_sha256": "997d0ebd0771c53a40df44b639e53f62e8b49bd2616b7fc92602ec3bbfbcd770",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2084,
+        "mean": 2139.25,
+        "median": 2140.0,
+        "sample_std": 30.698662751606008
+      },
+      "elapsed_seconds": {
+        "best": 7.1780489,
+        "mean": 11.327361035,
+        "median": 9.579437949999999,
+        "sample_std": 4.189361994633392
+      },
+      "reference": {
+        "value": 2007,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2007,
+        "upper_bound": 2007,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.836571998006977,
+        "mean": 6.5894369706028915,
+        "median": 6.626806178375688,
+        "sample_std": 1.5295796089489773
+      }
+    },
+    {
+      "instance": "ta35js",
+      "method": "ga_entropy_sa",
+      "config_sha256": "6ad66ca65076515550dbe1c308294866a4cec48ab46d00339308c2bea9a6b680",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2074,
+        "mean": 2108.45,
+        "median": 2101.5,
+        "sample_std": 25.342859473938404
+      },
+      "elapsed_seconds": {
+        "best": 5.7748032,
+        "mean": 7.62697449,
+        "median": 7.277909,
+        "sample_std": 1.8479666981145761
+      },
+      "reference": {
+        "value": 2007,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2007,
+        "upper_bound": 2007,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.3383158943697033,
+        "mean": 5.054808171400101,
+        "median": 4.7085201793722,
+        "sample_std": 1.2627234416511408
+      }
+    },
+    {
+      "instance": "ta35js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "758786aa594f82ea436215cbc95d57a7cddeaec5ff9d1bff065992f2a342c459",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2070,
+        "mean": 2105.25,
+        "median": 2113.0,
+        "sample_std": 23.089927172732818
+      },
+      "elapsed_seconds": {
+        "best": 8.0327409,
+        "mean": 10.274813265,
+        "median": 9.408461899999999,
+        "sample_std": 2.4520484140979497
+      },
+      "reference": {
+        "value": 2007,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2007,
+        "upper_bound": 2007,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.1390134529148073,
+        "mean": 4.895366218236173,
+        "median": 5.281514698555057,
+        "sample_std": 1.1504697146354157
+      }
+    },
+    {
+      "instance": "ta35js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "79d2e199ce091384e0327ffd2238848f0a55f5711d7a991d75844032f7752c98",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2073,
+        "mean": 2113.9,
+        "median": 2109.0,
+        "sample_std": 29.07322877801754
+      },
+      "elapsed_seconds": {
+        "best": 5.958038,
+        "mean": 7.88084463,
+        "median": 7.36642045,
+        "sample_std": 2.0309868813308563
+      },
+      "reference": {
+        "value": 2007,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2007,
+        "upper_bound": 2007,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.2884902840059738,
+        "mean": 5.326357747882412,
+        "median": 5.082212257100149,
+        "sample_std": 1.4485913691089949
+      }
+    },
+    {
+      "instance": "ta35js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "7a15964bb0ba4d4f9723b5c142d594dc83a4d39b2e1ea29cee93ceef28f24bbc",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2057,
+        "mean": 2101.9,
+        "median": 2095.5,
+        "sample_std": 29.908456822004112
+      },
+      "elapsed_seconds": {
+        "best": 5.6164177,
+        "mean": 7.579206685,
+        "median": 7.0814803,
+        "sample_std": 2.4302884220337346
+      },
+      "reference": {
+        "value": 2007,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2007,
+        "upper_bound": 2007,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 2.491280518186345,
+        "mean": 4.728450423517688,
+        "median": 4.409566517189845,
+        "sample_std": 1.4902071161935289
+      }
+    },
+    {
+      "instance": "ta35js",
+      "method": "ga_periodic_sa",
+      "config_sha256": "9dd69b17904c1b0100070e46c99209fa739d0c70cdbe7a1e21372841b3f52339",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2078,
+        "mean": 2111.1,
+        "median": 2105.5,
+        "sample_std": 21.6403618998827
+      },
+      "elapsed_seconds": {
+        "best": 5.7884654,
+        "mean": 8.347685225,
+        "median": 7.5071806,
+        "sample_std": 2.2766660807146204
+      },
+      "reference": {
+        "value": 2007,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2007,
+        "upper_bound": 2007,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 3.5376183358246216,
+        "mean": 5.186846038863977,
+        "median": 4.9078226208271065,
+        "sample_std": 1.078244240153598
+      }
+    },
+    {
+      "instance": "ta35js",
+      "method": "sa",
+      "config_sha256": "384f9b4a63bfdb829b9b46c4d1c1b372639f7deeaf5e98e8d482445fcd245282",
+      "total_runs": 20,
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "makespan": {
+        "best": 2029,
+        "mean": 2060.45,
+        "median": 2058.0,
+        "sample_std": 18.383273289653975
+      },
+      "elapsed_seconds": {
+        "best": 2.4396248,
+        "mean": 3.60105487,
+        "median": 3.4526849000000004,
+        "sample_std": 0.8653814631834704
+      },
+      "reference": {
+        "value": 2007,
+        "kind": "optimal",
+        "source": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\benchmarks-main\\jobshop\\solutions\\bks.json",
+        "lower_bound": 2007,
+        "upper_bound": 2007,
+        "dataset_status": "closed"
+      },
+      "relative_gap_percent": {
+        "best": 1.0961634280019839,
+        "mean": 2.663178873941204,
+        "median": 2.5411061285500747,
+        "sample_std": 0.9159578121402085
+      }
+    }
+  ],
+  "failures": []
+}

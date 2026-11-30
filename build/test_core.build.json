@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "target": "core_tests",
+  "mode": "release",
+  "compiler": {
+    "path": "C:\\Users\\dokuk\\mingw64\\bin\\g++.EXE",
+    "version": "g++.EXE (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0\nCopyright (C) 2018 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+  },
+  "flags": [
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-O2",
+    "-DNDEBUG",
+    "-static"
+  ],
+  "command": [
+    "C:\\Users\\dokuk\\mingw64\\bin\\g++.EXE",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-O2",
+    "-DNDEBUG",
+    "-static",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\vendor",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\tests\\test_core.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src\\evaluation.cpp",
+    "-o",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\test_core.exe"
+  ],
+  "sources": [
+    "tests/test_core.cpp",
+    "src/evaluation.cpp"
+  ],
+  "source_sha256": {
+    "src/evaluation.cpp": "5dfbf89dd5a84920188138773cf7b6b5505770cfc0fb77b17f6efd3e9663a39d",
+    "src/evaluation.hpp": "6b85d8b9b94f1b232cd840ce2331eea578cca7015c0e6daf81cb7c1f2fa2195f",
+    "src/io.hpp": "366ef6f529f8cbdc0a7b5716c7157b305c6feed197f814350e2723e0e2abf30a",
+    "src/model.hpp": "39b98948c40ee31006c4b140bbf4eaf997c473bd5615ca49b6830e8ee33e29d8",
+    "src/search.hpp": "b6bf5e0095e291e39e48504ffd95e4029f7cd8de41fd742f928e08195708cb9e",
+    "tests/test_core.cpp": "fc54fdeaedab8448073305619fcf3091f4de18365b288541a7b69f410195ef99",
+    "vendor/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63"
+  },
+  "executable": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\test_core.exe",
+  "binary_sha256": "41955657e1ae914d1e294ba80776a39f71155d7ed3908b029cfd39e18a630083",
+  "environment": {
+    "recorded_at": "2026-11-19T18:25:53.131502+00:00",
+    "os": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpu_count": 16,
+    "python_version": "3.11.5",
+    "python_executable": "C:\\Users\\dokuk\\anaconda3\\python.exe",
+    "git": {
+      "commit": "1ee9e994dc64dc9027aac5ed2c7c589acf1f858d",
+      "dirty": true
+    }
+  }
+}

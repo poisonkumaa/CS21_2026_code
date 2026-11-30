@@ -1,0 +1,5105 @@
+{
+  "manifests": {
+    "sa_threshold_0025_holdout": "a0b1b2c16a109e1da1866b8406b95603f76362baa3d19823147934ffc22595b2",
+    "sa_threshold_035_holdout": "f5b0e5457cfa97ffb218bbcee2aa7b61de53ae82dad2a85a1a4ee116073b730f"
+  },
+  "solver_sha256": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+  "reference_kinds": {
+    "optimal": 12
+  },
+  "overall": {
+    "instances": [
+      "dmu03",
+      "dmu04",
+      "dmu05",
+      "dmu13",
+      "dmu15",
+      "la37",
+      "swv06",
+      "swv09",
+      "ta01js",
+      "ta11js",
+      "ta12js",
+      "ta35js"
+    ],
+    "pairs": 240,
+    "methods": {
+      "entropy_0025": {
+        "counts": {
+          "entropy_blocked_eligible": 40563,
+          "entropy_observed": 143451,
+          "entropy_threshold_met": 47080,
+          "entropy_unobserved_eligible": 0,
+          "interval_met": 63936,
+          "selected_decisions": 8713,
+          "stagnation_interval_eligible": 49276,
+          "stagnation_met": 115805,
+          "started_decisions": 8713,
+          "total_decisions": 143451,
+          "sa_calls": 8713,
+          "sa_evaluations": 1736156,
+          "ga_evaluations": 5463844,
+          "global_improved_calls": 1085,
+          "individual_improved_calls": 1085,
+          "interrupted_calls": 61,
+          "started_above_035": 0
+        },
+        "mean_gap_pct": 13.897179649769209,
+        "calls_per_trial": 36.30416666666667,
+        "global_improvement_rate": 0.12452656949385975,
+        "blocked_fraction_of_eligible": 0.8231796412046433
+      },
+      "entropy_035": {
+        "counts": {
+          "entropy_blocked_eligible": 0,
+          "entropy_observed": 128717,
+          "entropy_threshold_met": 128322,
+          "entropy_unobserved_eligible": 0,
+          "interval_met": 24365,
+          "selected_decisions": 11513,
+          "stagnation_interval_eligible": 11513,
+          "stagnation_met": 98661,
+          "started_decisions": 11513,
+          "total_decisions": 128717,
+          "sa_calls": 11513,
+          "sa_evaluations": 2296006,
+          "ga_evaluations": 4903994,
+          "global_improved_calls": 1483,
+          "individual_improved_calls": 1483,
+          "interrupted_calls": 69,
+          "started_above_035": 0
+        },
+        "mean_gap_pct": 13.551575034847742,
+        "calls_per_trial": 47.97083333333333,
+        "global_improvement_rate": 0.12881090940675757,
+        "blocked_fraction_of_eligible": 0.0
+      },
+      "stagnation": {
+        "counts": {
+          "entropy_blocked_eligible": 6452,
+          "entropy_observed": 128717,
+          "entropy_threshold_met": 49727,
+          "entropy_unobserved_eligible": 0,
+          "interval_met": 24365,
+          "selected_decisions": 11513,
+          "stagnation_interval_eligible": 11513,
+          "stagnation_met": 98661,
+          "started_decisions": 11513,
+          "total_decisions": 128717,
+          "sa_calls": 11513,
+          "sa_evaluations": 2296006,
+          "ga_evaluations": 4903994,
+          "global_improved_calls": 1483,
+          "individual_improved_calls": 1483,
+          "interrupted_calls": 69,
+          "started_above_035": 0
+        },
+        "mean_gap_pct": 13.551575034847742,
+        "calls_per_trial": 47.97083333333333,
+        "global_improvement_rate": 0.12881090940675757,
+        "blocked_fraction_of_eligible": 0.5604099713367497
+      }
+    },
+    "comparisons": {
+      "entropy_0025_vs_entropy_035": {
+        "win_tie_loss": [
+          99,
+          9,
+          132
+        ],
+        "instance_mean_win_tie_loss": [
+          3,
+          0,
+          9
+        ],
+        "mean_gap_difference_pp": 0.3456046149214665,
+        "median_seed_gap_difference_pp": 0.2833154584119707,
+        "matches": {
+          "result": 1,
+          "budget": 2,
+          "history": 0,
+          "chromosome": 2,
+          "schedule": 2,
+          "events_except_threshold_flag": 0,
+          "trigger_counts_except_threshold_fields": 0,
+          "trigger_generation_sequence": 0
+        }
+      },
+      "entropy_0025_vs_stagnation": {
+        "win_tie_loss": [
+          99,
+          9,
+          132
+        ],
+        "instance_mean_win_tie_loss": [
+          3,
+          0,
+          9
+        ],
+        "mean_gap_difference_pp": 0.3456046149214665,
+        "median_seed_gap_difference_pp": 0.2833154584119707,
+        "matches": {
+          "result": 1,
+          "budget": 2,
+          "history": 0,
+          "chromosome": 2,
+          "schedule": 2,
+          "events_except_threshold_flag": 0,
+          "trigger_counts_except_threshold_fields": 0,
+          "trigger_generation_sequence": 0
+        }
+      },
+      "entropy_035_vs_stagnation": {
+        "win_tie_loss": [
+          0,
+          240,
+          0
+        ],
+        "instance_mean_win_tie_loss": [
+          0,
+          12,
+          0
+        ],
+        "mean_gap_difference_pp": 0.0,
+        "median_seed_gap_difference_pp": 0.0,
+        "matches": {
+          "result": 240,
+          "budget": 240,
+          "history": 240,
+          "chromosome": 240,
+          "schedule": 240,
+          "events_except_threshold_flag": 240,
+          "trigger_counts_except_threshold_fields": 240,
+          "trigger_generation_sequence": 240
+        }
+      }
+    }
+  },
+  "categories": {
+    "toy": {
+      "instances": [
+        "la37",
+        "ta01js",
+        "ta35js"
+      ],
+      "pairs": 60,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 9833,
+            "entropy_observed": 35492,
+            "entropy_threshold_met": 12261,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 15002,
+            "selected_decisions": 2251,
+            "stagnation_interval_eligible": 12084,
+            "stagnation_met": 29874,
+            "started_decisions": 2251,
+            "total_decisions": 35492,
+            "sa_calls": 2251,
+            "sa_evaluations": 448192,
+            "ga_evaluations": 1351808,
+            "global_improved_calls": 218,
+            "individual_improved_calls": 218,
+            "interrupted_calls": 18,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 7.994058049393983,
+          "calls_per_trial": 37.516666666666666,
+          "global_improvement_rate": 0.09684584629053754,
+          "blocked_fraction_of_eligible": 0.8137206223104932
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 32005,
+            "entropy_threshold_met": 32005,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 5600,
+            "selected_decisions": 2912,
+            "stagnation_interval_eligible": 2912,
+            "stagnation_met": 25874,
+            "started_decisions": 2912,
+            "total_decisions": 32005,
+            "sa_calls": 2912,
+            "sa_evaluations": 580566,
+            "ga_evaluations": 1219434,
+            "global_improved_calls": 291,
+            "individual_improved_calls": 291,
+            "interrupted_calls": 17,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 7.431830988046977,
+          "calls_per_trial": 48.53333333333333,
+          "global_improvement_rate": 0.09993131868131869,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 1544,
+            "entropy_observed": 32005,
+            "entropy_threshold_met": 13277,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 5600,
+            "selected_decisions": 2912,
+            "stagnation_interval_eligible": 2912,
+            "stagnation_met": 25874,
+            "started_decisions": 2912,
+            "total_decisions": 32005,
+            "sa_calls": 2912,
+            "sa_evaluations": 580566,
+            "ga_evaluations": 1219434,
+            "global_improved_calls": 291,
+            "individual_improved_calls": 291,
+            "interrupted_calls": 17,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 7.431830988046977,
+          "calls_per_trial": 48.53333333333333,
+          "global_improvement_rate": 0.09993131868131869,
+          "blocked_fraction_of_eligible": 0.5302197802197802
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            18,
+            5,
+            37
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            3
+          ],
+          "mean_gap_difference_pp": 0.5622270613470061,
+          "median_seed_gap_difference_pp": 0.44679122664500404,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            18,
+            5,
+            37
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            3
+          ],
+          "mean_gap_difference_pp": 0.5622270613470061,
+          "median_seed_gap_difference_pp": 0.44679122664500404,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            60,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            3,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 60,
+            "budget": 60,
+            "history": 60,
+            "chromosome": 60,
+            "schedule": 60,
+            "events_except_threshold_flag": 60,
+            "trigger_counts_except_threshold_fields": 60,
+            "trigger_generation_sequence": 60
+          }
+        }
+      }
+    },
+    "easy": {
+      "instances": [
+        "dmu03",
+        "dmu15",
+        "ta12js"
+      ],
+      "pairs": 60,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 6818,
+            "entropy_observed": 34688,
+            "entropy_threshold_met": 14376,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 12809,
+            "selected_decisions": 2403,
+            "stagnation_interval_eligible": 9221,
+            "stagnation_met": 27321,
+            "started_decisions": 2403,
+            "total_decisions": 34688,
+            "sa_calls": 2403,
+            "sa_evaluations": 478688,
+            "ga_evaluations": 1321312,
+            "global_improved_calls": 323,
+            "individual_improved_calls": 323,
+            "interrupted_calls": 17,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.540741434368883,
+          "calls_per_trial": 40.05,
+          "global_improvement_rate": 0.1344153141905951,
+          "blocked_fraction_of_eligible": 0.739399197484004
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 32236,
+            "entropy_threshold_met": 32236,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 6266,
+            "selected_decisions": 2866,
+            "stagnation_interval_eligible": 2866,
+            "stagnation_met": 24676,
+            "started_decisions": 2866,
+            "total_decisions": 32236,
+            "sa_calls": 2866,
+            "sa_evaluations": 571808,
+            "ga_evaluations": 1228192,
+            "global_improved_calls": 349,
+            "individual_improved_calls": 349,
+            "interrupted_calls": 16,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.4203939892187,
+          "calls_per_trial": 47.766666666666666,
+          "global_improvement_rate": 0.1217725052337753,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 1242,
+            "entropy_observed": 32236,
+            "entropy_threshold_met": 16277,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 6266,
+            "selected_decisions": 2866,
+            "stagnation_interval_eligible": 2866,
+            "stagnation_met": 24676,
+            "started_decisions": 2866,
+            "total_decisions": 32236,
+            "sa_calls": 2866,
+            "sa_evaluations": 571808,
+            "ga_evaluations": 1228192,
+            "global_improved_calls": 349,
+            "individual_improved_calls": 349,
+            "interrupted_calls": 16,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.4203939892187,
+          "calls_per_trial": 47.766666666666666,
+          "global_improvement_rate": 0.1217725052337753,
+          "blocked_fraction_of_eligible": 0.4333565945568737
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            26,
+            1,
+            33
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            2
+          ],
+          "mean_gap_difference_pp": 0.12034744515018175,
+          "median_seed_gap_difference_pp": 0.49404316904424717,
+          "matches": {
+            "result": 0,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            26,
+            1,
+            33
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            2
+          ],
+          "mean_gap_difference_pp": 0.12034744515018175,
+          "median_seed_gap_difference_pp": 0.49404316904424717,
+          "matches": {
+            "result": 0,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            60,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            3,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 60,
+            "budget": 60,
+            "history": 60,
+            "chromosome": 60,
+            "schedule": 60,
+            "events_except_threshold_flag": 60,
+            "trigger_counts_except_threshold_fields": 60,
+            "trigger_generation_sequence": 60
+          }
+        }
+      }
+    },
+    "medium": {
+      "instances": [
+        "dmu04",
+        "dmu05",
+        "ta11js"
+      ],
+      "pairs": 60,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 8520,
+            "entropy_observed": 35372,
+            "entropy_threshold_met": 12976,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 14636,
+            "selected_decisions": 2270,
+            "stagnation_interval_eligible": 10790,
+            "stagnation_met": 28003,
+            "started_decisions": 2270,
+            "total_decisions": 35372,
+            "sa_calls": 2270,
+            "sa_evaluations": 452646,
+            "ga_evaluations": 1347354,
+            "global_improved_calls": 299,
+            "individual_improved_calls": 299,
+            "interrupted_calls": 12,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.142212053396936,
+          "calls_per_trial": 37.833333333333336,
+          "global_improvement_rate": 0.13171806167400882,
+          "blocked_fraction_of_eligible": 0.7896200185356812
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 32184,
+            "entropy_threshold_met": 32184,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 6109,
+            "selected_decisions": 2875,
+            "stagnation_interval_eligible": 2875,
+            "stagnation_met": 23997,
+            "started_decisions": 2875,
+            "total_decisions": 32184,
+            "sa_calls": 2875,
+            "sa_evaluations": 573836,
+            "ga_evaluations": 1226164,
+            "global_improved_calls": 432,
+            "individual_improved_calls": 432,
+            "interrupted_calls": 12,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.958978983500854,
+          "calls_per_trial": 47.916666666666664,
+          "global_improvement_rate": 0.1502608695652174,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 1564,
+            "entropy_observed": 32184,
+            "entropy_threshold_met": 12697,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 6109,
+            "selected_decisions": 2875,
+            "stagnation_interval_eligible": 2875,
+            "stagnation_met": 23997,
+            "started_decisions": 2875,
+            "total_decisions": 32184,
+            "sa_calls": 2875,
+            "sa_evaluations": 573836,
+            "ga_evaluations": 1226164,
+            "global_improved_calls": 432,
+            "individual_improved_calls": 432,
+            "interrupted_calls": 12,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.958978983500854,
+          "calls_per_trial": 47.916666666666664,
+          "global_improvement_rate": 0.1502608695652174,
+          "blocked_fraction_of_eligible": 0.544
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            29,
+            2,
+            29
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            2
+          ],
+          "mean_gap_difference_pp": 0.18323306989608193,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 1,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 2,
+            "schedule": 2,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            29,
+            2,
+            29
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            2
+          ],
+          "mean_gap_difference_pp": 0.18323306989608193,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 1,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 2,
+            "schedule": 2,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            60,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            3,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 60,
+            "budget": 60,
+            "history": 60,
+            "chromosome": 60,
+            "schedule": 60,
+            "events_except_threshold_flag": 60,
+            "trigger_counts_except_threshold_fields": 60,
+            "trigger_generation_sequence": 60
+          }
+        }
+      }
+    },
+    "hard": {
+      "instances": [
+        "dmu13",
+        "swv06",
+        "swv09"
+      ],
+      "pairs": 60,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 15392,
+            "entropy_observed": 37899,
+            "entropy_threshold_met": 7467,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 21489,
+            "selected_decisions": 1789,
+            "stagnation_interval_eligible": 17181,
+            "stagnation_met": 30607,
+            "started_decisions": 1789,
+            "total_decisions": 37899,
+            "sa_calls": 1789,
+            "sa_evaluations": 356630,
+            "ga_evaluations": 1443370,
+            "global_improved_calls": 245,
+            "individual_improved_calls": 245,
+            "interrupted_calls": 14,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 18.911707061917035,
+          "calls_per_trial": 29.816666666666666,
+          "global_improvement_rate": 0.1369480156512018,
+          "blocked_fraction_of_eligible": 0.895873348466329
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 32292,
+            "entropy_threshold_met": 31897,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 6390,
+            "selected_decisions": 2860,
+            "stagnation_interval_eligible": 2860,
+            "stagnation_met": 24114,
+            "started_decisions": 2860,
+            "total_decisions": 32292,
+            "sa_calls": 2860,
+            "sa_evaluations": 569796,
+            "ga_evaluations": 1230204,
+            "global_improved_calls": 411,
+            "individual_improved_calls": 411,
+            "interrupted_calls": 24,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 18.39509617862444,
+          "calls_per_trial": 47.666666666666664,
+          "global_improvement_rate": 0.1437062937062937,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 2102,
+            "entropy_observed": 32292,
+            "entropy_threshold_met": 7476,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 6390,
+            "selected_decisions": 2860,
+            "stagnation_interval_eligible": 2860,
+            "stagnation_met": 24114,
+            "started_decisions": 2860,
+            "total_decisions": 32292,
+            "sa_calls": 2860,
+            "sa_evaluations": 569796,
+            "ga_evaluations": 1230204,
+            "global_improved_calls": 411,
+            "individual_improved_calls": 411,
+            "interrupted_calls": 24,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 18.39509617862444,
+          "calls_per_trial": 47.666666666666664,
+          "global_improvement_rate": 0.1437062937062937,
+          "blocked_fraction_of_eligible": 0.734965034965035
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            26,
+            1,
+            33
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            2
+          ],
+          "mean_gap_difference_pp": 0.5166108832925962,
+          "median_seed_gap_difference_pp": 0.14997000599880023,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            26,
+            1,
+            33
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            2
+          ],
+          "mean_gap_difference_pp": 0.5166108832925962,
+          "median_seed_gap_difference_pp": 0.14997000599880023,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            60,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            3,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 60,
+            "budget": 60,
+            "history": 60,
+            "chromosome": 60,
+            "schedule": 60,
+            "events_except_threshold_flag": 60,
+            "trigger_counts_except_threshold_fields": 60,
+            "trigger_generation_sequence": 60
+          }
+        }
+      }
+    }
+  },
+  "by_instance": {
+    "dmu03": {
+      "instances": [
+        "dmu03"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 2287,
+            "entropy_observed": 11567,
+            "entropy_threshold_met": 4349,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 4289,
+            "selected_decisions": 799,
+            "stagnation_interval_eligible": 3086,
+            "stagnation_met": 9136,
+            "started_decisions": 799,
+            "total_decisions": 11567,
+            "sa_calls": 799,
+            "sa_evaluations": 159292,
+            "ga_evaluations": 440708,
+            "global_improved_calls": 104,
+            "individual_improved_calls": 104,
+            "interrupted_calls": 4,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.220065909923106,
+          "calls_per_trial": 39.95,
+          "global_improvement_rate": 0.13016270337922403,
+          "blocked_fraction_of_eligible": 0.7410887880751782
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10705,
+            "entropy_threshold_met": 10705,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1974,
+            "selected_decisions": 963,
+            "stagnation_interval_eligible": 963,
+            "stagnation_met": 8339,
+            "started_decisions": 963,
+            "total_decisions": 10705,
+            "sa_calls": 963,
+            "sa_evaluations": 192066,
+            "ga_evaluations": 407934,
+            "global_improved_calls": 113,
+            "individual_improved_calls": 113,
+            "interrupted_calls": 6,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.936287074331746,
+          "calls_per_trial": 48.15,
+          "global_improvement_rate": 0.11734164070612668,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 526,
+            "entropy_observed": 10705,
+            "entropy_threshold_met": 4371,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1974,
+            "selected_decisions": 963,
+            "stagnation_interval_eligible": 963,
+            "stagnation_met": 8339,
+            "started_decisions": 963,
+            "total_decisions": 10705,
+            "sa_calls": 963,
+            "sa_evaluations": 192066,
+            "ga_evaluations": 407934,
+            "global_improved_calls": 113,
+            "individual_improved_calls": 113,
+            "interrupted_calls": 6,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.936287074331746,
+          "calls_per_trial": 48.15,
+          "global_improvement_rate": 0.11734164070612668,
+          "blocked_fraction_of_eligible": 0.5462097611630322
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            7,
+            1,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.2837788355913585,
+          "median_seed_gap_difference_pp": 0.5126327352618089,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            7,
+            1,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.2837788355913585,
+          "median_seed_gap_difference_pp": 0.5126327352618089,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "dmu04": {
+      "instances": [
+        "dmu04"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 1945,
+            "entropy_observed": 11514,
+            "entropy_threshold_met": 5152,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 4134,
+            "selected_decisions": 809,
+            "stagnation_interval_eligible": 2754,
+            "stagnation_met": 8741,
+            "started_decisions": 809,
+            "total_decisions": 11514,
+            "sa_calls": 809,
+            "sa_evaluations": 161420,
+            "ga_evaluations": 438580,
+            "global_improved_calls": 123,
+            "individual_improved_calls": 123,
+            "interrupted_calls": 4,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.542525290370925,
+          "calls_per_trial": 40.45,
+          "global_improvement_rate": 0.15203955500618047,
+          "blocked_fraction_of_eligible": 0.7062454611474219
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10754,
+            "entropy_threshold_met": 10754,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2090,
+            "selected_decisions": 956,
+            "stagnation_interval_eligible": 956,
+            "stagnation_met": 7864,
+            "started_decisions": 956,
+            "total_decisions": 10754,
+            "sa_calls": 956,
+            "sa_evaluations": 190326,
+            "ga_evaluations": 409674,
+            "global_improved_calls": 155,
+            "individual_improved_calls": 155,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.151367553390783,
+          "calls_per_trial": 47.8,
+          "global_improvement_rate": 0.16213389121338911,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 476,
+            "entropy_observed": 10754,
+            "entropy_threshold_met": 4621,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2090,
+            "selected_decisions": 956,
+            "stagnation_interval_eligible": 956,
+            "stagnation_met": 7864,
+            "started_decisions": 956,
+            "total_decisions": 10754,
+            "sa_calls": 956,
+            "sa_evaluations": 190326,
+            "ga_evaluations": 409674,
+            "global_improved_calls": 155,
+            "individual_improved_calls": 155,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.151367553390783,
+          "calls_per_trial": 47.8,
+          "global_improvement_rate": 0.16213389121338911,
+          "blocked_fraction_of_eligible": 0.497907949790795
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            13,
+            0,
+            7
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            0
+          ],
+          "mean_gap_difference_pp": -0.6088422630198577,
+          "median_seed_gap_difference_pp": -0.9179467965530161,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            13,
+            0,
+            7
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            0
+          ],
+          "mean_gap_difference_pp": -0.6088422630198577,
+          "median_seed_gap_difference_pp": -0.9179467965530161,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "dmu05": {
+      "instances": [
+        "dmu05"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 2992,
+            "entropy_observed": 11855,
+            "entropy_threshold_met": 3925,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 5078,
+            "selected_decisions": 745,
+            "stagnation_interval_eligible": 3737,
+            "stagnation_met": 9347,
+            "started_decisions": 745,
+            "total_decisions": 11855,
+            "sa_calls": 745,
+            "sa_evaluations": 148406,
+            "ga_evaluations": 451594,
+            "global_improved_calls": 100,
+            "individual_improved_calls": 100,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.957802837395416,
+          "calls_per_trial": 37.25,
+          "global_improvement_rate": 0.1342281879194631,
+          "blocked_fraction_of_eligible": 0.8006422263848006
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10731,
+            "entropy_threshold_met": 10731,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2062,
+            "selected_decisions": 956,
+            "stagnation_interval_eligible": 956,
+            "stagnation_met": 7836,
+            "started_decisions": 956,
+            "total_decisions": 10731,
+            "sa_calls": 956,
+            "sa_evaluations": 191164,
+            "ga_evaluations": 408836,
+            "global_improved_calls": 163,
+            "individual_improved_calls": 163,
+            "interrupted_calls": 1,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.222990178246635,
+          "calls_per_trial": 47.8,
+          "global_improvement_rate": 0.1705020920502092,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 501,
+            "entropy_observed": 10731,
+            "entropy_threshold_met": 4234,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2062,
+            "selected_decisions": 956,
+            "stagnation_interval_eligible": 956,
+            "stagnation_met": 7836,
+            "started_decisions": 956,
+            "total_decisions": 10731,
+            "sa_calls": 956,
+            "sa_evaluations": 191164,
+            "ga_evaluations": 408836,
+            "global_improved_calls": 163,
+            "individual_improved_calls": 163,
+            "interrupted_calls": 1,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.222990178246635,
+          "calls_per_trial": 47.8,
+          "global_improvement_rate": 0.1705020920502092,
+          "blocked_fraction_of_eligible": 0.5240585774058577
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            7,
+            1,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.7348126591487814,
+          "median_seed_gap_difference_pp": 0.8184794470716624,
+          "matches": {
+            "result": 1,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 1,
+            "schedule": 1,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            7,
+            1,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.7348126591487814,
+          "median_seed_gap_difference_pp": 0.8184794470716624,
+          "matches": {
+            "result": 1,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 1,
+            "schedule": 1,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "dmu13": {
+      "instances": [
+        "dmu13"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 2002,
+            "entropy_observed": 11538,
+            "entropy_threshold_met": 5252,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 4222,
+            "selected_decisions": 807,
+            "stagnation_interval_eligible": 2809,
+            "stagnation_met": 8856,
+            "started_decisions": 807,
+            "total_decisions": 11538,
+            "sa_calls": 807,
+            "sa_evaluations": 160564,
+            "ga_evaluations": 439436,
+            "global_improved_calls": 111,
+            "individual_improved_calls": 111,
+            "interrupted_calls": 9,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 15.313773431132844,
+          "calls_per_trial": 40.35,
+          "global_improvement_rate": 0.137546468401487,
+          "blocked_fraction_of_eligible": 0.7127091491634033
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10756,
+            "entropy_threshold_met": 10756,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2114,
+            "selected_decisions": 955,
+            "stagnation_interval_eligible": 955,
+            "stagnation_met": 8095,
+            "started_decisions": 955,
+            "total_decisions": 10756,
+            "sa_calls": 955,
+            "sa_evaluations": 190206,
+            "ga_evaluations": 409794,
+            "global_improved_calls": 130,
+            "individual_improved_calls": 130,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 15.723988046726433,
+          "calls_per_trial": 47.75,
+          "global_improvement_rate": 0.13612565445026178,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 421,
+            "entropy_observed": 10756,
+            "entropy_threshold_met": 5281,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2114,
+            "selected_decisions": 955,
+            "stagnation_interval_eligible": 955,
+            "stagnation_met": 8095,
+            "started_decisions": 955,
+            "total_decisions": 10756,
+            "sa_calls": 955,
+            "sa_evaluations": 190206,
+            "ga_evaluations": 409794,
+            "global_improved_calls": 130,
+            "individual_improved_calls": 130,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 15.723988046726433,
+          "calls_per_trial": 47.75,
+          "global_improvement_rate": 0.13612565445026178,
+          "blocked_fraction_of_eligible": 0.4408376963350785
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            14,
+            0,
+            6
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            0
+          ],
+          "mean_gap_difference_pp": -0.4102146155935887,
+          "median_seed_gap_difference_pp": -0.29883183917413747,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            14,
+            0,
+            6
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            0
+          ],
+          "mean_gap_difference_pp": -0.4102146155935887,
+          "median_seed_gap_difference_pp": -0.29883183917413747,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "dmu15": {
+      "instances": [
+        "dmu15"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 2028,
+            "entropy_observed": 11488,
+            "entropy_threshold_met": 5608,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 4059,
+            "selected_decisions": 816,
+            "stagnation_interval_eligible": 2844,
+            "stagnation_met": 9062,
+            "started_decisions": 816,
+            "total_decisions": 11488,
+            "sa_calls": 816,
+            "sa_evaluations": 162468,
+            "ga_evaluations": 437532,
+            "global_improved_calls": 103,
+            "individual_improved_calls": 103,
+            "interrupted_calls": 7,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 15.729883338318876,
+          "calls_per_trial": 40.8,
+          "global_improvement_rate": 0.12622549019607843,
+          "blocked_fraction_of_eligible": 0.7130801687763713
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10765,
+            "entropy_threshold_met": 10765,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2137,
+            "selected_decisions": 952,
+            "stagnation_interval_eligible": 952,
+            "stagnation_met": 8009,
+            "started_decisions": 952,
+            "total_decisions": 10765,
+            "sa_calls": 952,
+            "sa_evaluations": 189876,
+            "ga_evaluations": 410124,
+            "global_improved_calls": 134,
+            "individual_improved_calls": 134,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 15.239306012563565,
+          "calls_per_trial": 47.6,
+          "global_improvement_rate": 0.1407563025210084,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 328,
+            "entropy_observed": 10765,
+            "entropy_threshold_met": 6338,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2137,
+            "selected_decisions": 952,
+            "stagnation_interval_eligible": 952,
+            "stagnation_met": 8009,
+            "started_decisions": 952,
+            "total_decisions": 10765,
+            "sa_calls": 952,
+            "sa_evaluations": 189876,
+            "ga_evaluations": 410124,
+            "global_improved_calls": 134,
+            "individual_improved_calls": 134,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 15.239306012563565,
+          "calls_per_trial": 47.6,
+          "global_improvement_rate": 0.1407563025210084,
+          "blocked_fraction_of_eligible": 0.3445378151260504
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            8,
+            0,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.4905773257553096,
+          "median_seed_gap_difference_pp": 0.6281782829793598,
+          "matches": {
+            "result": 0,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            8,
+            0,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.4905773257553096,
+          "median_seed_gap_difference_pp": 0.6281782829793598,
+          "matches": {
+            "result": 0,
+            "budget": 1,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "la37": {
+      "instances": [
+        "la37"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 4803,
+            "entropy_observed": 12311,
+            "entropy_threshold_met": 3248,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 6306,
+            "selected_decisions": 658,
+            "stagnation_interval_eligible": 5461,
+            "stagnation_met": 10736,
+            "started_decisions": 658,
+            "total_decisions": 12311,
+            "sa_calls": 658,
+            "sa_evaluations": 131104,
+            "ga_evaluations": 468896,
+            "global_improved_calls": 57,
+            "individual_improved_calls": 57,
+            "interrupted_calls": 3,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 8.428775948460988,
+          "calls_per_trial": 32.9,
+          "global_improvement_rate": 0.08662613981762918,
+          "blocked_fraction_of_eligible": 0.8795092473905878
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10644,
+            "entropy_threshold_met": 10644,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1798,
+            "selected_decisions": 976,
+            "stagnation_interval_eligible": 976,
+            "stagnation_met": 8804,
+            "started_decisions": 976,
+            "total_decisions": 10644,
+            "sa_calls": 976,
+            "sa_evaluations": 194438,
+            "ga_evaluations": 405562,
+            "global_improved_calls": 84,
+            "individual_improved_calls": 84,
+            "interrupted_calls": 7,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 7.841803865425913,
+          "calls_per_trial": 48.8,
+          "global_improvement_rate": 0.0860655737704918,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 534,
+            "entropy_observed": 10644,
+            "entropy_threshold_met": 4204,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1798,
+            "selected_decisions": 976,
+            "stagnation_interval_eligible": 976,
+            "stagnation_met": 8804,
+            "started_decisions": 976,
+            "total_decisions": 10644,
+            "sa_calls": 976,
+            "sa_evaluations": 194438,
+            "ga_evaluations": 405562,
+            "global_improved_calls": 84,
+            "individual_improved_calls": 84,
+            "interrupted_calls": 7,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 7.841803865425913,
+          "calls_per_trial": 48.8,
+          "global_improvement_rate": 0.0860655737704918,
+          "blocked_fraction_of_eligible": 0.5471311475409836
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            5,
+            3,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.5869720830350752,
+          "median_seed_gap_difference_pp": 0.644237652111668,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            5,
+            3,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.5869720830350752,
+          "median_seed_gap_difference_pp": 0.644237652111668,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "swv06": {
+      "instances": [
+        "swv06"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 6255,
+            "entropy_observed": 13025,
+            "entropy_threshold_met": 1286,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 8210,
+            "selected_decisions": 521,
+            "stagnation_interval_eligible": 6776,
+            "stagnation_met": 10793,
+            "started_decisions": 521,
+            "total_decisions": 13025,
+            "sa_calls": 521,
+            "sa_evaluations": 103972,
+            "ga_evaluations": 496028,
+            "global_improved_calls": 61,
+            "individual_improved_calls": 61,
+            "interrupted_calls": 3,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 21.055788842231554,
+          "calls_per_trial": 26.05,
+          "global_improvement_rate": 0.11708253358925144,
+          "blocked_fraction_of_eligible": 0.9231109799291618
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10778,
+            "entropy_threshold_met": 10591,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2171,
+            "selected_decisions": 951,
+            "stagnation_interval_eligible": 951,
+            "stagnation_met": 7987,
+            "started_decisions": 951,
+            "total_decisions": 10778,
+            "sa_calls": 951,
+            "sa_evaluations": 189434,
+            "ga_evaluations": 410566,
+            "global_improved_calls": 137,
+            "individual_improved_calls": 137,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 20.12897420515897,
+          "calls_per_trial": 47.55,
+          "global_improvement_rate": 0.1440588853838065,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 808,
+            "entropy_observed": 10778,
+            "entropy_threshold_met": 1428,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2171,
+            "selected_decisions": 951,
+            "stagnation_interval_eligible": 951,
+            "stagnation_met": 7987,
+            "started_decisions": 951,
+            "total_decisions": 10778,
+            "sa_calls": 951,
+            "sa_evaluations": 189434,
+            "ga_evaluations": 410566,
+            "global_improved_calls": 137,
+            "individual_improved_calls": 137,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 20.12897420515897,
+          "calls_per_trial": 47.55,
+          "global_improvement_rate": 0.1440588853838065,
+          "blocked_fraction_of_eligible": 0.8496319663512093
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            4,
+            1,
+            15
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.9268146370725855,
+          "median_seed_gap_difference_pp": 0.3899220155968806,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            4,
+            1,
+            15
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.9268146370725855,
+          "median_seed_gap_difference_pp": 0.3899220155968806,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "swv09": {
+      "instances": [
+        "swv09"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 7135,
+            "entropy_observed": 13336,
+            "entropy_threshold_met": 929,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 9057,
+            "selected_decisions": 461,
+            "stagnation_interval_eligible": 7596,
+            "stagnation_met": 10958,
+            "started_decisions": 461,
+            "total_decisions": 13336,
+            "sa_calls": 461,
+            "sa_evaluations": 92094,
+            "ga_evaluations": 507906,
+            "global_improved_calls": 73,
+            "individual_improved_calls": 73,
+            "interrupted_calls": 2,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 20.365558912386707,
+          "calls_per_trial": 23.05,
+          "global_improvement_rate": 0.15835140997830802,
+          "blocked_fraction_of_eligible": 0.9393101632438126
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10758,
+            "entropy_threshold_met": 10550,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2105,
+            "selected_decisions": 954,
+            "stagnation_interval_eligible": 954,
+            "stagnation_met": 8032,
+            "started_decisions": 954,
+            "total_decisions": 10758,
+            "sa_calls": 954,
+            "sa_evaluations": 190156,
+            "ga_evaluations": 409844,
+            "global_improved_calls": 144,
+            "individual_improved_calls": 144,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 19.332326283987914,
+          "calls_per_trial": 47.7,
+          "global_improvement_rate": 0.1509433962264151,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 873,
+            "entropy_observed": 10758,
+            "entropy_threshold_met": 767,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2105,
+            "selected_decisions": 954,
+            "stagnation_interval_eligible": 954,
+            "stagnation_met": 8032,
+            "started_decisions": 954,
+            "total_decisions": 10758,
+            "sa_calls": 954,
+            "sa_evaluations": 190156,
+            "ga_evaluations": 409844,
+            "global_improved_calls": 144,
+            "individual_improved_calls": 144,
+            "interrupted_calls": 8,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 19.332326283987914,
+          "calls_per_trial": 47.7,
+          "global_improvement_rate": 0.1509433962264151,
+          "blocked_fraction_of_eligible": 0.9150943396226415
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            8,
+            0,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 1.0332326283987916,
+          "median_seed_gap_difference_pp": 0.4833836858006042,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            8,
+            0,
+            12
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 1.0332326283987916,
+          "median_seed_gap_difference_pp": 0.4833836858006042,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "ta01js": {
+      "instances": [
+        "ta01js"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 2975,
+            "entropy_observed": 11702,
+            "entropy_threshold_met": 4011,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 4641,
+            "selected_decisions": 777,
+            "stagnation_interval_eligible": 3752,
+            "stagnation_met": 10029,
+            "started_decisions": 777,
+            "total_decisions": 11702,
+            "sa_calls": 777,
+            "sa_evaluations": 154338,
+            "ga_evaluations": 445662,
+            "global_improved_calls": 59,
+            "individual_improved_calls": 59,
+            "interrupted_calls": 9,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 9.723801787164907,
+          "calls_per_trial": 38.85,
+          "global_improvement_rate": 0.07593307593307594,
+          "blocked_fraction_of_eligible": 0.792910447761194
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10651,
+            "entropy_threshold_met": 10651,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1813,
+            "selected_decisions": 974,
+            "stagnation_interval_eligible": 974,
+            "stagnation_met": 8650,
+            "started_decisions": 974,
+            "total_decisions": 10651,
+            "sa_calls": 974,
+            "sa_evaluations": 194234,
+            "ga_evaluations": 405766,
+            "global_improved_calls": 95,
+            "individual_improved_calls": 95,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 8.83834281072299,
+          "calls_per_trial": 48.7,
+          "global_improvement_rate": 0.09753593429158111,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 523,
+            "entropy_observed": 10651,
+            "entropy_threshold_met": 4498,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1813,
+            "selected_decisions": 974,
+            "stagnation_interval_eligible": 974,
+            "stagnation_met": 8650,
+            "started_decisions": 974,
+            "total_decisions": 10651,
+            "sa_calls": 974,
+            "sa_evaluations": 194234,
+            "ga_evaluations": 405766,
+            "global_improved_calls": 95,
+            "individual_improved_calls": 95,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 8.83834281072299,
+          "calls_per_trial": 48.7,
+          "global_improvement_rate": 0.09753593429158111,
+          "blocked_fraction_of_eligible": 0.5369609856262834
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            5,
+            0,
+            15
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.8854589764419171,
+          "median_seed_gap_difference_pp": 0.6904955320877335,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            5,
+            0,
+            15
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.8854589764419171,
+          "median_seed_gap_difference_pp": 0.6904955320877335,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "ta11js": {
+      "instances": [
+        "ta11js"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 3583,
+            "entropy_observed": 12003,
+            "entropy_threshold_met": 3899,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 5424,
+            "selected_decisions": 716,
+            "stagnation_interval_eligible": 4299,
+            "stagnation_met": 9915,
+            "started_decisions": 716,
+            "total_decisions": 12003,
+            "sa_calls": 716,
+            "sa_evaluations": 142820,
+            "ga_evaluations": 457180,
+            "global_improved_calls": 76,
+            "individual_improved_calls": 76,
+            "interrupted_calls": 3,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.926308032424465,
+          "calls_per_trial": 35.8,
+          "global_improvement_rate": 0.10614525139664804,
+          "blocked_fraction_of_eligible": 0.8334496394510351
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10699,
+            "entropy_threshold_met": 10699,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1957,
+            "selected_decisions": 963,
+            "stagnation_interval_eligible": 963,
+            "stagnation_met": 8297,
+            "started_decisions": 963,
+            "total_decisions": 10699,
+            "sa_calls": 963,
+            "sa_evaluations": 192346,
+            "ga_evaluations": 407654,
+            "global_improved_calls": 114,
+            "individual_improved_calls": 114,
+            "interrupted_calls": 3,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.502579218865144,
+          "calls_per_trial": 48.15,
+          "global_improvement_rate": 0.11838006230529595,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 587,
+            "entropy_observed": 10699,
+            "entropy_threshold_met": 3842,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1957,
+            "selected_decisions": 963,
+            "stagnation_interval_eligible": 963,
+            "stagnation_met": 8297,
+            "started_decisions": 963,
+            "total_decisions": 10699,
+            "sa_calls": 963,
+            "sa_evaluations": 192346,
+            "ga_evaluations": 407654,
+            "global_improved_calls": 114,
+            "individual_improved_calls": 114,
+            "interrupted_calls": 3,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.502579218865144,
+          "calls_per_trial": 48.15,
+          "global_improvement_rate": 0.11838006230529595,
+          "blocked_fraction_of_eligible": 0.6095534787123572
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            9,
+            1,
+            10
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.42372881355932207,
+          "median_seed_gap_difference_pp": 0.4421518054532056,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 1,
+            "schedule": 1,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            9,
+            1,
+            10
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.42372881355932207,
+          "median_seed_gap_difference_pp": 0.4421518054532056,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 1,
+            "schedule": 1,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "ta12js": {
+      "instances": [
+        "ta12js"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 2503,
+            "entropy_observed": 11633,
+            "entropy_threshold_met": 4419,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 4461,
+            "selected_decisions": 788,
+            "stagnation_interval_eligible": 3291,
+            "stagnation_met": 9123,
+            "started_decisions": 788,
+            "total_decisions": 11633,
+            "sa_calls": 788,
+            "sa_evaluations": 156928,
+            "ga_evaluations": 443072,
+            "global_improved_calls": 116,
+            "individual_improved_calls": 116,
+            "interrupted_calls": 6,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 13.672275054864667,
+          "calls_per_trial": 39.4,
+          "global_improvement_rate": 0.14720812182741116,
+          "blocked_fraction_of_eligible": 0.7605591005773321
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10766,
+            "entropy_threshold_met": 10766,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2155,
+            "selected_decisions": 951,
+            "stagnation_interval_eligible": 951,
+            "stagnation_met": 8328,
+            "started_decisions": 951,
+            "total_decisions": 10766,
+            "sa_calls": 951,
+            "sa_evaluations": 189866,
+            "ga_evaluations": 410134,
+            "global_improved_calls": 102,
+            "individual_improved_calls": 102,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.08558888076079,
+          "calls_per_trial": 47.55,
+          "global_improvement_rate": 0.10725552050473186,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 388,
+            "entropy_observed": 10766,
+            "entropy_threshold_met": 5568,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 2155,
+            "selected_decisions": 951,
+            "stagnation_interval_eligible": 951,
+            "stagnation_met": 8328,
+            "started_decisions": 951,
+            "total_decisions": 10766,
+            "sa_calls": 951,
+            "sa_evaluations": 189866,
+            "ga_evaluations": 410134,
+            "global_improved_calls": 102,
+            "individual_improved_calls": 102,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 14.08558888076079,
+          "calls_per_trial": 47.55,
+          "global_improvement_rate": 0.10725552050473186,
+          "blocked_fraction_of_eligible": 0.40799158780231337
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            11,
+            0,
+            9
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            0
+          ],
+          "mean_gap_difference_pp": -0.41331382589612287,
+          "median_seed_gap_difference_pp": -0.4389173372348208,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            11,
+            0,
+            9
+          ],
+          "instance_mean_win_tie_loss": [
+            1,
+            0,
+            0
+          ],
+          "mean_gap_difference_pp": -0.41331382589612287,
+          "median_seed_gap_difference_pp": -0.4389173372348208,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    },
+    "ta35js": {
+      "instances": [
+        "ta35js"
+      ],
+      "pairs": 20,
+      "methods": {
+        "entropy_0025": {
+          "counts": {
+            "entropy_blocked_eligible": 2055,
+            "entropy_observed": 11479,
+            "entropy_threshold_met": 5002,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 4055,
+            "selected_decisions": 816,
+            "stagnation_interval_eligible": 2871,
+            "stagnation_met": 9109,
+            "started_decisions": 816,
+            "total_decisions": 11479,
+            "sa_calls": 816,
+            "sa_evaluations": 162750,
+            "ga_evaluations": 437250,
+            "global_improved_calls": 102,
+            "individual_improved_calls": 102,
+            "interrupted_calls": 6,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 5.829596412556054,
+          "calls_per_trial": 40.8,
+          "global_improvement_rate": 0.125,
+          "blocked_fraction_of_eligible": 0.7157784743991641
+        },
+        "entropy_035": {
+          "counts": {
+            "entropy_blocked_eligible": 0,
+            "entropy_observed": 10710,
+            "entropy_threshold_met": 10710,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1989,
+            "selected_decisions": 962,
+            "stagnation_interval_eligible": 962,
+            "stagnation_met": 8420,
+            "started_decisions": 962,
+            "total_decisions": 10710,
+            "sa_calls": 962,
+            "sa_evaluations": 191894,
+            "ga_evaluations": 408106,
+            "global_improved_calls": 112,
+            "individual_improved_calls": 112,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 5.615346287992028,
+          "calls_per_trial": 48.1,
+          "global_improvement_rate": 0.11642411642411643,
+          "blocked_fraction_of_eligible": 0.0
+        },
+        "stagnation": {
+          "counts": {
+            "entropy_blocked_eligible": 487,
+            "entropy_observed": 10710,
+            "entropy_threshold_met": 4575,
+            "entropy_unobserved_eligible": 0,
+            "interval_met": 1989,
+            "selected_decisions": 962,
+            "stagnation_interval_eligible": 962,
+            "stagnation_met": 8420,
+            "started_decisions": 962,
+            "total_decisions": 10710,
+            "sa_calls": 962,
+            "sa_evaluations": 191894,
+            "ga_evaluations": 408106,
+            "global_improved_calls": 112,
+            "individual_improved_calls": 112,
+            "interrupted_calls": 5,
+            "started_above_035": 0
+          },
+          "mean_gap_pct": 5.615346287992028,
+          "calls_per_trial": 48.1,
+          "global_improvement_rate": 0.11642411642411643,
+          "blocked_fraction_of_eligible": 0.5062370062370062
+        }
+      },
+      "comparisons": {
+        "entropy_0025_vs_entropy_035": {
+          "win_tie_loss": [
+            8,
+            2,
+            10
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.21425012456402592,
+          "median_seed_gap_difference_pp": 0.07473841554559044,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_0025_vs_stagnation": {
+          "win_tie_loss": [
+            8,
+            2,
+            10
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            0,
+            1
+          ],
+          "mean_gap_difference_pp": 0.21425012456402592,
+          "median_seed_gap_difference_pp": 0.07473841554559044,
+          "matches": {
+            "result": 0,
+            "budget": 0,
+            "history": 0,
+            "chromosome": 0,
+            "schedule": 0,
+            "events_except_threshold_flag": 0,
+            "trigger_counts_except_threshold_fields": 0,
+            "trigger_generation_sequence": 0
+          }
+        },
+        "entropy_035_vs_stagnation": {
+          "win_tie_loss": [
+            0,
+            20,
+            0
+          ],
+          "instance_mean_win_tie_loss": [
+            0,
+            1,
+            0
+          ],
+          "mean_gap_difference_pp": 0.0,
+          "median_seed_gap_difference_pp": 0.0,
+          "matches": {
+            "result": 20,
+            "budget": 20,
+            "history": 20,
+            "chromosome": 20,
+            "schedule": 20,
+            "events_except_threshold_flag": 20,
+            "trigger_counts_except_threshold_fields": 20,
+            "trigger_generation_sequence": 20
+          }
+        }
+      }
+    }
+  },
+  "old_vs_new_stagnation_matches": {},
+  "paired_scores": [
+    {
+      "instance": "dmu03",
+      "seed": 0,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3136,
+        "entropy_035": 3175,
+        "stagnation": 3175
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 1,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3157,
+        "entropy_035": 3191,
+        "stagnation": 3191
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 2,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3166,
+        "entropy_035": 3100,
+        "stagnation": 3100
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 3,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3168,
+        "entropy_035": 3173,
+        "stagnation": 3173
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 4,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3057,
+        "entropy_035": 3032,
+        "stagnation": 3032
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 5,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3137,
+        "entropy_035": 3106,
+        "stagnation": 3106
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 6,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3145,
+        "entropy_035": 3121,
+        "stagnation": 3121
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 7,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3065,
+        "entropy_035": 3186,
+        "stagnation": 3186
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 8,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3136,
+        "entropy_035": 3123,
+        "stagnation": 3123
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 9,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3145,
+        "entropy_035": 3161,
+        "stagnation": 3161
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 10,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3140,
+        "entropy_035": 3058,
+        "stagnation": 3058
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 11,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3061,
+        "entropy_035": 3061,
+        "stagnation": 3061
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 12,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3154,
+        "entropy_035": 3104,
+        "stagnation": 3104
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 13,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3039,
+        "entropy_035": 3029,
+        "stagnation": 3029
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 14,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3100,
+        "entropy_035": 3131,
+        "stagnation": 3131
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 15,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3022,
+        "entropy_035": 3076,
+        "stagnation": 3076
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 16,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3177,
+        "entropy_035": 3123,
+        "stagnation": 3123
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 17,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3185,
+        "entropy_035": 3131,
+        "stagnation": 3131
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 18,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3110,
+        "entropy_035": 3079,
+        "stagnation": 3079
+      }
+    },
+    {
+      "instance": "dmu03",
+      "seed": 19,
+      "ref": 2731,
+      "makespans": {
+        "entropy_0025": 3087,
+        "entropy_035": 3072,
+        "stagnation": 3072
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 0,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 2966,
+        "entropy_035": 3011,
+        "stagnation": 3011
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 1,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 2991,
+        "entropy_035": 3041,
+        "stagnation": 3041
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 2,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 2979,
+        "entropy_035": 2998,
+        "stagnation": 2998
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 3,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3019,
+        "entropy_035": 2969,
+        "stagnation": 2969
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 4,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 2986,
+        "entropy_035": 2969,
+        "stagnation": 2969
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 5,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3064,
+        "entropy_035": 3121,
+        "stagnation": 3121
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 6,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3020,
+        "entropy_035": 3105,
+        "stagnation": 3105
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 7,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3114,
+        "entropy_035": 3125,
+        "stagnation": 3125
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 8,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3083,
+        "entropy_035": 3069,
+        "stagnation": 3069
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 9,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3045,
+        "entropy_035": 2948,
+        "stagnation": 2948
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 10,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3046,
+        "entropy_035": 3031,
+        "stagnation": 3031
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 11,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3065,
+        "entropy_035": 3019,
+        "stagnation": 3019
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 12,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3021,
+        "entropy_035": 3070,
+        "stagnation": 3070
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 13,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 2975,
+        "entropy_035": 3031,
+        "stagnation": 3031
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 14,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3130,
+        "entropy_035": 3133,
+        "stagnation": 3133
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 15,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3043,
+        "entropy_035": 3118,
+        "stagnation": 3118
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 16,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 2953,
+        "entropy_035": 2983,
+        "stagnation": 2983
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 17,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3071,
+        "entropy_035": 3162,
+        "stagnation": 3162
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 18,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 3064,
+        "entropy_035": 3024,
+        "stagnation": 3024
+      }
+    },
+    {
+      "instance": "dmu04",
+      "seed": 19,
+      "ref": 2669,
+      "makespans": {
+        "entropy_0025": 2974,
+        "entropy_035": 3007,
+        "stagnation": 3007
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 0,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3081,
+        "entropy_035": 3173,
+        "stagnation": 3173
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 1,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3168,
+        "entropy_035": 3122,
+        "stagnation": 3122
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 2,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3050,
+        "entropy_035": 3140,
+        "stagnation": 3140
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 3,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3137,
+        "entropy_035": 3199,
+        "stagnation": 3199
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 4,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3076,
+        "entropy_035": 3042,
+        "stagnation": 3042
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 5,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3107,
+        "entropy_035": 3105,
+        "stagnation": 3105
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 6,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3120,
+        "entropy_035": 3120,
+        "stagnation": 3120
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 7,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3036,
+        "entropy_035": 3109,
+        "stagnation": 3109
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 8,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3157,
+        "entropy_035": 3127,
+        "stagnation": 3127
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 9,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3114,
+        "entropy_035": 3027,
+        "stagnation": 3027
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 10,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3171,
+        "entropy_035": 3175,
+        "stagnation": 3175
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 11,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3185,
+        "entropy_035": 3076,
+        "stagnation": 3076
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 12,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3143,
+        "entropy_035": 3075,
+        "stagnation": 3075
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 13,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3255,
+        "entropy_035": 3025,
+        "stagnation": 3025
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 14,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3102,
+        "entropy_035": 3055,
+        "stagnation": 3055
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 15,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3230,
+        "entropy_035": 3237,
+        "stagnation": 3237
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 16,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3126,
+        "entropy_035": 3105,
+        "stagnation": 3105
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 17,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3194,
+        "entropy_035": 3199,
+        "stagnation": 3199
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 18,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3118,
+        "entropy_035": 3079,
+        "stagnation": 3079
+      }
+    },
+    {
+      "instance": "dmu05",
+      "seed": 19,
+      "ref": 2749,
+      "makespans": {
+        "entropy_0025": 3084,
+        "entropy_035": 3060,
+        "stagnation": 3060
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 0,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4271,
+        "entropy_035": 4296,
+        "stagnation": 4296
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 1,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4271,
+        "entropy_035": 4238,
+        "stagnation": 4238
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 2,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4257,
+        "entropy_035": 4245,
+        "stagnation": 4245
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 3,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4154,
+        "entropy_035": 4228,
+        "stagnation": 4228
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 4,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4208,
+        "entropy_035": 4209,
+        "stagnation": 4209
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 5,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4267,
+        "entropy_035": 4315,
+        "stagnation": 4315
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 6,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4271,
+        "entropy_035": 4239,
+        "stagnation": 4239
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 7,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4168,
+        "entropy_035": 4183,
+        "stagnation": 4183
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 8,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4197,
+        "entropy_035": 4200,
+        "stagnation": 4200
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 9,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4260,
+        "entropy_035": 4282,
+        "stagnation": 4282
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 10,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4240,
+        "entropy_035": 4254,
+        "stagnation": 4254
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 11,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4238,
+        "entropy_035": 4243,
+        "stagnation": 4243
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 12,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4223,
+        "entropy_035": 4251,
+        "stagnation": 4251
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 13,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4155,
+        "entropy_035": 4235,
+        "stagnation": 4235
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 14,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4288,
+        "entropy_035": 4355,
+        "stagnation": 4355
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 15,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4269,
+        "entropy_035": 4333,
+        "stagnation": 4333
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 16,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4316,
+        "entropy_035": 4304,
+        "stagnation": 4304
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 17,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4342,
+        "entropy_035": 4330,
+        "stagnation": 4330
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 18,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4205,
+        "entropy_035": 4213,
+        "stagnation": 4213
+      }
+    },
+    {
+      "instance": "dmu13",
+      "seed": 19,
+      "ref": 3681,
+      "makespans": {
+        "entropy_0025": 4294,
+        "entropy_035": 4243,
+        "stagnation": 4243
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 0,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3882,
+        "entropy_035": 3862,
+        "stagnation": 3862
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 1,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3865,
+        "entropy_035": 3810,
+        "stagnation": 3810
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 2,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 4056,
+        "entropy_035": 3967,
+        "stagnation": 3967
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 3,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3859,
+        "entropy_035": 3769,
+        "stagnation": 3769
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 4,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3781,
+        "entropy_035": 3806,
+        "stagnation": 3806
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 5,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3848,
+        "entropy_035": 3764,
+        "stagnation": 3764
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 6,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3827,
+        "entropy_035": 3844,
+        "stagnation": 3844
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 7,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3991,
+        "entropy_035": 4061,
+        "stagnation": 4061
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 8,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3841,
+        "entropy_035": 3853,
+        "stagnation": 3853
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 9,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3857,
+        "entropy_035": 3804,
+        "stagnation": 3804
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 10,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3937,
+        "entropy_035": 3915,
+        "stagnation": 3915
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 11,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3869,
+        "entropy_035": 3892,
+        "stagnation": 3892
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 12,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3881,
+        "entropy_035": 3858,
+        "stagnation": 3858
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 13,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3887,
+        "entropy_035": 3865,
+        "stagnation": 3865
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 14,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3810,
+        "entropy_035": 3812,
+        "stagnation": 3812
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 15,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3803,
+        "entropy_035": 3763,
+        "stagnation": 3763
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 16,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3819,
+        "entropy_035": 3894,
+        "stagnation": 3894
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 17,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3831,
+        "entropy_035": 3786,
+        "stagnation": 3786
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 18,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3901,
+        "entropy_035": 3889,
+        "stagnation": 3889
+      }
+    },
+    {
+      "instance": "dmu15",
+      "seed": 19,
+      "ref": 3343,
+      "makespans": {
+        "entropy_0025": 3832,
+        "entropy_035": 3835,
+        "stagnation": 3835
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 0,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1510,
+        "entropy_035": 1476,
+        "stagnation": 1476
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 1,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1485,
+        "entropy_035": 1485,
+        "stagnation": 1485
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 2,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1493,
+        "entropy_035": 1493,
+        "stagnation": 1493
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 3,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1491,
+        "entropy_035": 1488,
+        "stagnation": 1488
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 4,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1470,
+        "entropy_035": 1499,
+        "stagnation": 1499
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 5,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1518,
+        "entropy_035": 1507,
+        "stagnation": 1507
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 6,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1508,
+        "entropy_035": 1496,
+        "stagnation": 1496
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 7,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1521,
+        "entropy_035": 1491,
+        "stagnation": 1491
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 8,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1527,
+        "entropy_035": 1537,
+        "stagnation": 1537
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 9,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1515,
+        "entropy_035": 1527,
+        "stagnation": 1527
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 10,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1564,
+        "entropy_035": 1564,
+        "stagnation": 1564
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 11,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1521,
+        "entropy_035": 1496,
+        "stagnation": 1496
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 12,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1507,
+        "entropy_035": 1468,
+        "stagnation": 1468
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 13,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1482,
+        "entropy_035": 1500,
+        "stagnation": 1500
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 14,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1565,
+        "entropy_035": 1540,
+        "stagnation": 1540
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 15,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1528,
+        "entropy_035": 1536,
+        "stagnation": 1536
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 16,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1511,
+        "entropy_035": 1487,
+        "stagnation": 1487
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 17,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1550,
+        "entropy_035": 1532,
+        "stagnation": 1532
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 18,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1509,
+        "entropy_035": 1502,
+        "stagnation": 1502
+      }
+    },
+    {
+      "instance": "la37",
+      "seed": 19,
+      "ref": 1397,
+      "makespans": {
+        "entropy_0025": 1520,
+        "entropy_035": 1507,
+        "stagnation": 1507
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 0,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1994,
+        "entropy_035": 1991,
+        "stagnation": 1991
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 1,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2064,
+        "entropy_035": 2037,
+        "stagnation": 2037
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 2,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2027,
+        "entropy_035": 1984,
+        "stagnation": 1984
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 3,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1948,
+        "entropy_035": 1945,
+        "stagnation": 1945
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 4,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2076,
+        "entropy_035": 2020,
+        "stagnation": 2020
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 5,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1977,
+        "entropy_035": 1994,
+        "stagnation": 1994
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 6,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2072,
+        "entropy_035": 2068,
+        "stagnation": 2068
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 7,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1973,
+        "entropy_035": 1973,
+        "stagnation": 1973
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 8,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1983,
+        "entropy_035": 1974,
+        "stagnation": 1974
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 9,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1997,
+        "entropy_035": 1999,
+        "stagnation": 1999
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 10,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1978,
+        "entropy_035": 2025,
+        "stagnation": 2025
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 11,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2080,
+        "entropy_035": 1990,
+        "stagnation": 1990
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 12,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2009,
+        "entropy_035": 1987,
+        "stagnation": 1987
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 13,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2005,
+        "entropy_035": 2003,
+        "stagnation": 2003
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 14,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2014,
+        "entropy_035": 1987,
+        "stagnation": 1987
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 15,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 1967,
+        "entropy_035": 1965,
+        "stagnation": 1965
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 16,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2125,
+        "entropy_035": 2028,
+        "stagnation": 2028
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 17,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2000,
+        "entropy_035": 2062,
+        "stagnation": 2062
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 18,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2051,
+        "entropy_035": 2020,
+        "stagnation": 2020
+      }
+    },
+    {
+      "instance": "swv06",
+      "seed": 19,
+      "ref": 1667,
+      "makespans": {
+        "entropy_0025": 2020,
+        "entropy_035": 1999,
+        "stagnation": 1999
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 0,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2018,
+        "entropy_035": 1917,
+        "stagnation": 1917
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 1,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2010,
+        "entropy_035": 1941,
+        "stagnation": 1941
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 2,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1918,
+        "entropy_035": 1906,
+        "stagnation": 1906
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 3,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2004,
+        "entropy_035": 2025,
+        "stagnation": 2025
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 4,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1970,
+        "entropy_035": 1975,
+        "stagnation": 1975
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 5,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2031,
+        "entropy_035": 2027,
+        "stagnation": 2027
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 6,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1975,
+        "entropy_035": 1906,
+        "stagnation": 1906
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 7,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2034,
+        "entropy_035": 1988,
+        "stagnation": 1988
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 8,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1976,
+        "entropy_035": 2009,
+        "stagnation": 2009
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 9,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1986,
+        "entropy_035": 1923,
+        "stagnation": 1923
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 10,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1997,
+        "entropy_035": 2000,
+        "stagnation": 2000
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 11,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2036,
+        "entropy_035": 2060,
+        "stagnation": 2060
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 12,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2022,
+        "entropy_035": 1998,
+        "stagnation": 1998
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 13,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2024,
+        "entropy_035": 2002,
+        "stagnation": 2002
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 14,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 2048,
+        "entropy_035": 2007,
+        "stagnation": 2007
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 15,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1962,
+        "entropy_035": 1938,
+        "stagnation": 1938
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 16,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1931,
+        "entropy_035": 1930,
+        "stagnation": 1930
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 17,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1946,
+        "entropy_035": 1960,
+        "stagnation": 1960
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 18,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1983,
+        "entropy_035": 2010,
+        "stagnation": 2010
+      }
+    },
+    {
+      "instance": "swv09",
+      "seed": 19,
+      "ref": 1655,
+      "makespans": {
+        "entropy_0025": 1970,
+        "entropy_035": 1977,
+        "stagnation": 1977
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 0,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1386,
+        "entropy_035": 1362,
+        "stagnation": 1362
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 1,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1331,
+        "entropy_035": 1325,
+        "stagnation": 1325
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 2,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1318,
+        "entropy_035": 1317,
+        "stagnation": 1317
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 3,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1308,
+        "entropy_035": 1309,
+        "stagnation": 1309
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 4,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1336,
+        "entropy_035": 1345,
+        "stagnation": 1345
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 5,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1385,
+        "entropy_035": 1348,
+        "stagnation": 1348
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 6,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1345,
+        "entropy_035": 1330,
+        "stagnation": 1330
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 7,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1367,
+        "entropy_035": 1321,
+        "stagnation": 1321
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 8,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1370,
+        "entropy_035": 1350,
+        "stagnation": 1350
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 9,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1337,
+        "entropy_035": 1339,
+        "stagnation": 1339
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 10,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1349,
+        "entropy_035": 1345,
+        "stagnation": 1345
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 11,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1350,
+        "entropy_035": 1339,
+        "stagnation": 1339
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 12,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1329,
+        "entropy_035": 1314,
+        "stagnation": 1314
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 13,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1348,
+        "entropy_035": 1341,
+        "stagnation": 1341
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 14,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1327,
+        "entropy_035": 1313,
+        "stagnation": 1313
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 15,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1375,
+        "entropy_035": 1394,
+        "stagnation": 1394
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 16,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1361,
+        "entropy_035": 1351,
+        "stagnation": 1351
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 17,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1359,
+        "entropy_035": 1379,
+        "stagnation": 1379
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 18,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1386,
+        "entropy_035": 1332,
+        "stagnation": 1332
+      }
+    },
+    {
+      "instance": "ta01js",
+      "seed": 19,
+      "ref": 1231,
+      "makespans": {
+        "entropy_0025": 1347,
+        "entropy_035": 1342,
+        "stagnation": 1342
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 0,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1529,
+        "entropy_035": 1542,
+        "stagnation": 1542
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 1,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1605,
+        "entropy_035": 1571,
+        "stagnation": 1571
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 2,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1543,
+        "entropy_035": 1574,
+        "stagnation": 1574
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 3,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1576,
+        "entropy_035": 1605,
+        "stagnation": 1605
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 4,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1569,
+        "entropy_035": 1571,
+        "stagnation": 1571
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 5,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1560,
+        "entropy_035": 1560,
+        "stagnation": 1560
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 6,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1561,
+        "entropy_035": 1509,
+        "stagnation": 1509
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 7,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1542,
+        "entropy_035": 1512,
+        "stagnation": 1512
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 8,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1521,
+        "entropy_035": 1570,
+        "stagnation": 1570
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 9,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1540,
+        "entropy_035": 1563,
+        "stagnation": 1563
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 10,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1582,
+        "entropy_035": 1570,
+        "stagnation": 1570
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 11,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1539,
+        "entropy_035": 1525,
+        "stagnation": 1525
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 12,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1517,
+        "entropy_035": 1482,
+        "stagnation": 1482
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 13,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1573,
+        "entropy_035": 1557,
+        "stagnation": 1557
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 14,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1612,
+        "entropy_035": 1558,
+        "stagnation": 1558
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 15,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1587,
+        "entropy_035": 1568,
+        "stagnation": 1568
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 16,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1544,
+        "entropy_035": 1552,
+        "stagnation": 1552
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 17,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1601,
+        "entropy_035": 1575,
+        "stagnation": 1575
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 18,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1556,
+        "entropy_035": 1566,
+        "stagnation": 1566
+      }
+    },
+    {
+      "instance": "ta11js",
+      "seed": 19,
+      "ref": 1357,
+      "makespans": {
+        "entropy_0025": 1534,
+        "entropy_035": 1546,
+        "stagnation": 1546
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 0,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1499,
+        "entropy_035": 1529,
+        "stagnation": 1529
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 1,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1578,
+        "entropy_035": 1557,
+        "stagnation": 1557
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 2,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1501,
+        "entropy_035": 1528,
+        "stagnation": 1528
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 3,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1528,
+        "entropy_035": 1531,
+        "stagnation": 1531
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 4,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1523,
+        "entropy_035": 1532,
+        "stagnation": 1532
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 5,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1504,
+        "entropy_035": 1497,
+        "stagnation": 1497
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 6,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1598,
+        "entropy_035": 1640,
+        "stagnation": 1640
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 7,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1596,
+        "entropy_035": 1561,
+        "stagnation": 1561
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 8,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1557,
+        "entropy_035": 1580,
+        "stagnation": 1580
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 9,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1594,
+        "entropy_035": 1567,
+        "stagnation": 1567
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 10,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1549,
+        "entropy_035": 1540,
+        "stagnation": 1540
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 11,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1572,
+        "entropy_035": 1603,
+        "stagnation": 1603
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 12,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1571,
+        "entropy_035": 1644,
+        "stagnation": 1644
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 13,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1585,
+        "entropy_035": 1617,
+        "stagnation": 1617
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 14,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1542,
+        "entropy_035": 1553,
+        "stagnation": 1553
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 15,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1513,
+        "entropy_035": 1491,
+        "stagnation": 1491
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 16,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1563,
+        "entropy_035": 1533,
+        "stagnation": 1533
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 17,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1539,
+        "entropy_035": 1522,
+        "stagnation": 1522
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 18,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1616,
+        "entropy_035": 1607,
+        "stagnation": 1607
+      }
+    },
+    {
+      "instance": "ta12js",
+      "seed": 19,
+      "ref": 1367,
+      "makespans": {
+        "entropy_0025": 1550,
+        "entropy_035": 1559,
+        "stagnation": 1559
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 0,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2144,
+        "entropy_035": 2097,
+        "stagnation": 2097
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 1,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2084,
+        "entropy_035": 2125,
+        "stagnation": 2125
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 2,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2173,
+        "entropy_035": 2192,
+        "stagnation": 2192
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 3,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2112,
+        "entropy_035": 2101,
+        "stagnation": 2101
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 4,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2095,
+        "entropy_035": 2125,
+        "stagnation": 2125
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 5,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2160,
+        "entropy_035": 2162,
+        "stagnation": 2162
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 6,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2127,
+        "entropy_035": 2127,
+        "stagnation": 2127
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 7,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2109,
+        "entropy_035": 2109,
+        "stagnation": 2109
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 8,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2109,
+        "entropy_035": 2142,
+        "stagnation": 2142
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 9,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2138,
+        "entropy_035": 2149,
+        "stagnation": 2149
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 10,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2108,
+        "entropy_035": 2101,
+        "stagnation": 2101
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 11,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2132,
+        "entropy_035": 2100,
+        "stagnation": 2100
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 12,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2129,
+        "entropy_035": 2086,
+        "stagnation": 2086
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 13,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2169,
+        "entropy_035": 2120,
+        "stagnation": 2120
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 14,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2082,
+        "entropy_035": 2089,
+        "stagnation": 2089
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 15,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2120,
+        "entropy_035": 2098,
+        "stagnation": 2098
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 16,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2083,
+        "entropy_035": 2080,
+        "stagnation": 2080
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 17,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2159,
+        "entropy_035": 2145,
+        "stagnation": 2145
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 18,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2114,
+        "entropy_035": 2117,
+        "stagnation": 2117
+      }
+    },
+    {
+      "instance": "ta35js",
+      "seed": 19,
+      "ref": 2007,
+      "makespans": {
+        "entropy_0025": 2133,
+        "entropy_035": 2129,
+        "stagnation": 2129
+      }
+    }
+  ]
+}

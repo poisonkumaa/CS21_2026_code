@@ -1,0 +1,498 @@
+{
+  "method": "ga_entropy_sa",
+  "difference": "0.025 - 0.35",
+  "cohorts": {
+    "original": {
+      "sources": [
+        {
+          "directory": "sa_trigger_evaluations",
+          "binary_sha256": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+          "config_sha256": "ad8f072a2ed41ac76d1e1d116a8f2f0fb89bcc74e14e21ad71c9658d79fa8d5b",
+          "manifest_sha256": "5565ba9cf01fd8b68ad68d6740b089167b7ff2f575e80111e4704a0070b84de7"
+        },
+        {
+          "directory": "sa_threshold_0025_original",
+          "binary_sha256": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+          "config_sha256": "408ff6b9f1f67371874c0e21504d3b647da67bff6e99fd9046135c2332a75907",
+          "manifest_sha256": "464cf1f2cfc160c122b23308ca39d9c9346bf90266fc369f4d7968ad0fdaa1c5"
+        }
+      ],
+      "per_instance": {
+        "dmu01": {
+          "difficulty": "medium",
+          "optimal_makespan": 2563,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 16.572376121732344,
+            "0.025": 16.80647678501756
+          },
+          "sa_calls": {
+            "0.35": 48.3,
+            "0.025": 36.35
+          }
+        },
+        "ta14js": {
+          "difficulty": "toy",
+          "optimal_makespan": 1345,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 9.988847583643123,
+            "0.025": 10.817843866171003
+          },
+          "sa_calls": {
+            "0.35": 47.9,
+            "0.025": 33.75
+          }
+        },
+        "abz9": {
+          "difficulty": "medium",
+          "optimal_makespan": 678,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 13.200589970501476,
+            "0.025": 13.392330383480825
+          },
+          "sa_calls": {
+            "0.35": 48.3,
+            "0.025": 41.55
+          }
+        },
+        "ta33js": {
+          "difficulty": "hard",
+          "optimal_makespan": 1791,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 17.18034617532105,
+            "0.025": 17.922948073701843
+          },
+          "sa_calls": {
+            "0.35": 47.25,
+            "0.025": 42.2
+          }
+        },
+        "dmu14": {
+          "difficulty": "toy",
+          "optimal_makespan": 3394,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 12.776959340011786,
+            "0.025": 12.961107837360046
+          },
+          "sa_calls": {
+            "0.35": 47.25,
+            "0.025": 42.3
+          }
+        },
+        "ta17js": {
+          "difficulty": "toy",
+          "optimal_makespan": 1462,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 11.258549931600546,
+            "0.025": 11.521887824897401
+          },
+          "sa_calls": {
+            "0.35": 47.95,
+            "0.025": 41.15
+          }
+        },
+        "dmu02": {
+          "difficulty": "easy",
+          "optimal_makespan": 2706,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 13.488543976348854,
+            "0.025": 13.35920177383592
+          },
+          "sa_calls": {
+            "0.35": 48.1,
+            "0.025": 37.65
+          }
+        },
+        "ta31js": {
+          "difficulty": "easy",
+          "optimal_makespan": 1764,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 14.912131519274377,
+            "0.025": 15.189909297052154
+          },
+          "sa_calls": {
+            "0.35": 47.8,
+            "0.025": 42.35
+          }
+        },
+        "abz8": {
+          "difficulty": "hard",
+          "optimal_makespan": 667,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 14.070464767616192,
+            "0.025": 13.823088455772114
+          },
+          "sa_calls": {
+            "0.35": 48.3,
+            "0.025": 43.15
+          }
+        },
+        "abz7": {
+          "difficulty": "easy",
+          "optimal_makespan": 656,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 11.882621951219512,
+            "0.025": 11.83689024390244
+          },
+          "sa_calls": {
+            "0.35": 48.5,
+            "0.025": 40.1
+          }
+        },
+        "dmu43": {
+          "difficulty": "hard",
+          "optimal_makespan": 3441,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 17.029933158965417,
+            "0.025": 17.73902935193258
+          },
+          "sa_calls": {
+            "0.35": 48.1,
+            "0.025": 20
+          }
+        },
+        "ta34js": {
+          "difficulty": "medium",
+          "optimal_makespan": 1828,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 15.735776805251641,
+            "0.025": 15.309080962800875
+          },
+          "sa_calls": {
+            "0.35": 47.75,
+            "0.025": 41.55
+          }
+        }
+      },
+      "groups": {
+        "toy": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 11.341452285085152,
+            "0.025": 11.766946509476151,
+            "difference": 0.4254942243909987
+          },
+          "sa_calls": {
+            "0.35": 47.7,
+            "0.025": 39.06666666666666,
+            "difference": -8.63333333333334
+          }
+        },
+        "easy": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 13.427765815614247,
+            "0.025": 13.462000438263505,
+            "difference": 0.03423462264925803
+          },
+          "sa_calls": {
+            "0.35": 48.13333333333333,
+            "0.025": 40.03333333333333,
+            "difference": -8.100000000000001
+          }
+        },
+        "medium": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 15.169580965828487,
+            "0.025": 15.169296043766419,
+            "difference": -0.0002849220620682047
+          },
+          "sa_calls": {
+            "0.35": 48.11666666666667,
+            "0.025": 39.81666666666666,
+            "difference": -8.300000000000004
+          }
+        },
+        "hard": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 16.093581367300885,
+            "0.025": 16.495021960468847,
+            "difference": 0.4014405931679619
+          },
+          "sa_calls": {
+            "0.35": 47.88333333333333,
+            "0.025": 35.11666666666667,
+            "difference": -12.766666666666666
+          }
+        },
+        "all": {
+          "instances": 12,
+          "pairs": 240,
+          "gap_percent": {
+            "0.35": 14.008095108457193,
+            "0.025": 14.22331623799373,
+            "difference": 0.2152211295365376
+          },
+          "sa_calls": {
+            "0.35": 47.958333333333336,
+            "0.025": 38.50833333333333,
+            "difference": -9.450000000000003
+          }
+        }
+      }
+    },
+    "holdout": {
+      "sources": [
+        {
+          "directory": "sa_threshold_035_holdout",
+          "binary_sha256": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+          "config_sha256": "ad8f072a2ed41ac76d1e1d116a8f2f0fb89bcc74e14e21ad71c9658d79fa8d5b",
+          "manifest_sha256": "f5b0e5457cfa97ffb218bbcee2aa7b61de53ae82dad2a85a1a4ee116073b730f"
+        },
+        {
+          "directory": "sa_threshold_0025_holdout",
+          "binary_sha256": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+          "config_sha256": "408ff6b9f1f67371874c0e21504d3b647da67bff6e99fd9046135c2332a75907",
+          "manifest_sha256": "a0b1b2c16a109e1da1866b8406b95603f76362baa3d19823147934ffc22595b2"
+        }
+      ],
+      "per_instance": {
+        "swv06": {
+          "difficulty": "hard",
+          "optimal_makespan": 1667,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 20.12897420515897,
+            "0.025": 21.055788842231554
+          },
+          "sa_calls": {
+            "0.35": 47.55,
+            "0.025": 26.05
+          }
+        },
+        "swv09": {
+          "difficulty": "hard",
+          "optimal_makespan": 1655,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 19.332326283987914,
+            "0.025": 20.365558912386707
+          },
+          "sa_calls": {
+            "0.35": 47.7,
+            "0.025": 23.05
+          }
+        },
+        "ta11js": {
+          "difficulty": "medium",
+          "optimal_makespan": 1357,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 14.502579218865144,
+            "0.025": 14.926308032424465
+          },
+          "sa_calls": {
+            "0.35": 48.15,
+            "0.025": 35.8
+          }
+        },
+        "dmu04": {
+          "difficulty": "medium",
+          "optimal_makespan": 2669,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 14.151367553390783,
+            "0.025": 13.542525290370925
+          },
+          "sa_calls": {
+            "0.35": 47.8,
+            "0.025": 40.45
+          }
+        },
+        "dmu03": {
+          "difficulty": "easy",
+          "optimal_makespan": 2731,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 13.936287074331746,
+            "0.025": 14.220065909923106
+          },
+          "sa_calls": {
+            "0.35": 48.15,
+            "0.025": 39.95
+          }
+        },
+        "la37": {
+          "difficulty": "toy",
+          "optimal_makespan": 1397,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 7.841803865425913,
+            "0.025": 8.428775948460988
+          },
+          "sa_calls": {
+            "0.35": 48.8,
+            "0.025": 32.9
+          }
+        },
+        "dmu13": {
+          "difficulty": "hard",
+          "optimal_makespan": 3681,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 15.723988046726433,
+            "0.025": 15.313773431132844
+          },
+          "sa_calls": {
+            "0.35": 47.75,
+            "0.025": 40.35
+          }
+        },
+        "dmu05": {
+          "difficulty": "medium",
+          "optimal_makespan": 2749,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 13.222990178246635,
+            "0.025": 13.957802837395416
+          },
+          "sa_calls": {
+            "0.35": 47.8,
+            "0.025": 37.25
+          }
+        },
+        "dmu15": {
+          "difficulty": "easy",
+          "optimal_makespan": 3343,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 15.239306012563565,
+            "0.025": 15.729883338318876
+          },
+          "sa_calls": {
+            "0.35": 47.6,
+            "0.025": 40.8
+          }
+        },
+        "ta01js": {
+          "difficulty": "toy",
+          "optimal_makespan": 1231,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 8.83834281072299,
+            "0.025": 9.723801787164907
+          },
+          "sa_calls": {
+            "0.35": 48.7,
+            "0.025": 38.85
+          }
+        },
+        "ta12js": {
+          "difficulty": "easy",
+          "optimal_makespan": 1367,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 14.08558888076079,
+            "0.025": 13.672275054864667
+          },
+          "sa_calls": {
+            "0.35": 47.55,
+            "0.025": 39.4
+          }
+        },
+        "ta35js": {
+          "difficulty": "toy",
+          "optimal_makespan": 2007,
+          "seeds": 20,
+          "gap_percent": {
+            "0.35": 5.615346287992028,
+            "0.025": 5.829596412556054
+          },
+          "sa_calls": {
+            "0.35": 48.1,
+            "0.025": 40.8
+          }
+        }
+      },
+      "groups": {
+        "toy": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 7.431830988046977,
+            "0.025": 7.994058049393983,
+            "difference": 0.5622270613470057
+          },
+          "sa_calls": {
+            "0.35": 48.53333333333333,
+            "0.025": 37.516666666666666,
+            "difference": -11.016666666666666
+          }
+        },
+        "easy": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 14.4203939892187,
+            "0.025": 14.540741434368883,
+            "difference": 0.12034744515018225
+          },
+          "sa_calls": {
+            "0.35": 47.766666666666666,
+            "0.025": 40.05,
+            "difference": -7.716666666666669
+          }
+        },
+        "medium": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 13.958978983500854,
+            "0.025": 14.142212053396936,
+            "difference": 0.18323306989608135
+          },
+          "sa_calls": {
+            "0.35": 47.916666666666664,
+            "0.025": 37.833333333333336,
+            "difference": -10.083333333333329
+          }
+        },
+        "hard": {
+          "instances": 3,
+          "pairs": 60,
+          "gap_percent": {
+            "0.35": 18.39509617862444,
+            "0.025": 18.911707061917035,
+            "difference": 0.5166108832925964
+          },
+          "sa_calls": {
+            "0.35": 47.666666666666664,
+            "0.025": 29.816666666666666,
+            "difference": -17.849999999999998
+          }
+        },
+        "all": {
+          "instances": 12,
+          "pairs": 240,
+          "gap_percent": {
+            "0.35": 13.551575034847742,
+            "0.025": 13.897179649769209,
+            "difference": 0.34560461492146644
+          },
+          "sa_calls": {
+            "0.35": 47.97083333333333,
+            "0.025": 36.30416666666667,
+            "difference": -11.666666666666664
+          }
+        }
+      }
+    }
+  }
+}

@@ -115,5 +115,5 @@ def _offspring(ui):
     ])
 
 
-def render_observations(ui):
-    return _generations(ui) + _offspring(ui)
+def render_observations(ui, entropy_scale=""):
+    return _generations(ui) + entropy_scale + _offspring(ui)

@@ -1,0 +1,15 @@
+<div id="machine-order-gantt">
+  <style>
+    #machine-order-gantt {display:grid;gap:calc(var(--font-size-base,14px)*.7)}
+    #machine-order-gantt .g-row {display:grid;grid-template-columns:5.4em minmax(0,1fr);align-items:center;gap:.45em}
+    #machine-order-gantt .g-track {display:flex;min-width:0}
+    #machine-order-gantt .operation {display:grid;text-align:center;justify-items:center;align-content:center;gap:.12em;padding:.45em 0;min-width:0;color:var(--foreground);font-variant-numeric:tabular-nums}
+    #machine-order-gantt .j2 {flex:75 0 0;background:color-mix(in srgb,var(--viz-series-1,var(--blue)) 28%,var(--background))}
+    #machine-order-gantt .j3 {flex:49 0 0;background:color-mix(in srgb,var(--viz-series-2,var(--orange)) 28%,var(--background))}
+    #machine-order-gantt .axis {display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);font-variant-numeric:tabular-nums}
+  </style>
+  <h3>機械M4のガントチャート</h3>
+  <div class="g-row"><span>個体A<br><span class="text-small">集団内4番</span></span><div class="g-track"><span class="operation j2">J2<span class="text-small">317–392</span></span><span class="operation j3">J3<span class="text-small">392–441</span></span></div></div>
+  <div class="g-row"><span>個体B<br><span class="text-small">集団内29番</span></span><div class="g-track"><span class="operation j3">J3<span class="text-small">317–366</span></span><span class="operation j2">J2<span class="text-small">366–441</span></span></div></div>
+  <div class="g-row"><span></span><div class="axis text-small"><span>317</span><span>時刻 →</span><span>441</span></div></div>
+</div>

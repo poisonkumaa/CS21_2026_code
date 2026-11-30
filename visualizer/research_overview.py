@@ -21,11 +21,17 @@ from cli_ja import JapaneseArgumentParser, format_error
 from report_records import dated_report
 
 if __package__:
+    from .entropy_scale import render_section as render_entropy_scale
+    from .gantt_example import render_section as render_gantt_example
+    from .sa_vs_proposed import render_section as render_sa_vs_proposed
     from .research_overview_history import RECORDS as EARLY
     from .research_overview_nov24 import RECORDS as NOV24
     from .research_overview_observations import render_observations
     from .research_overview_performance import render_performance
 else:
+    from entropy_scale import render_section as render_entropy_scale
+    from gantt_example import render_section as render_gantt_example
+    from sa_vs_proposed import render_section as render_sa_vs_proposed
     from research_overview_history import RECORDS as EARLY
     from research_overview_nov24 import RECORDS as NOV24
     from research_overview_observations import render_observations
@@ -36,9 +42,14 @@ DATA26 = "results/research_records/2026-11-26/sa_100k_comparison"
 DOC25 = "docs/research_records/2026-11-25"
 MARKER = '<meta name="generator" content="JSSP research overview">'
 ROOT_TOKEN = "@@RESEARCH_ROOT@@"
+ZOOM_DIALOG = """<dialog id="zoom-view" aria-labelledby="zoom-title"><header><h2 id="zoom-title">図の拡大表示</h2>
+<form method="dialog"><button>閉じる</button></form></header><div class="pan" tabindex="0" aria-label="拡大図をスクロール"><img alt=""></div></dialog>"""
 NAV = [
     ("summary", "主要結果"), ("selection", "H選抜と再現性"), ("generations", "世代ごとの推移"),
-    ("offspring", "親と子の品質"), ("performance", "5方式の性能"), ("budget", "評価予算と固定時間"),
+    ("entropy-scale", "H＝0.0449の読み方"),
+    ("gantt-example", "ガントチャートの例"),
+    ("offspring", "親と子の品質"), ("sa-vs-proposed", "単独SAと提案手法"),
+    ("performance", "5方式の性能"), ("budget", "評価予算と固定時間"),
     ("critical", "クリティカルパス"), ("history", "実験の経緯"),
 ]
 
@@ -182,22 +193,26 @@ def render():
     ui = Report()
     extension = ui.json(DATA25 + "/all_pairs_extension/analysis.json")
     baseline = ui.json(DATA26 + "/analysis.json")
-    nav = "".join(f'<a href="#{anchor}">{title}</a>' for anchor, title in NAV)
+    scale = render_entropy_scale(ui)
+    gantt = render_gantt_example(ui)
+    comparison = render_sa_vs_proposed(ui)
+    cutoff = "2026-11-30" if scale or gantt or comparison else "2026-11-26"
+    optional = {"entropy-scale": scale, "gantt-example": gantt, "sa-vs-proposed": comparison}
+    nav = "".join(f'<a href="#{anchor}">{title}</a>' for anchor, title in NAV if optional.get(anchor, True))
     css = (HERE / "research_overview.css").read_text(encoding="utf-8")
     js = (HERE / "research_overview.js").read_text(encoding="utf-8")
-    body = "".join([summary(ui, extension, baseline), selection(ui, extension), render_observations(ui),
-                    render_performance(ui), archive(ui)])
+    body = "".join([summary(ui, extension, baseline), selection(ui, extension), render_observations(ui, scale + gantt),
+                    comparison, render_performance(ui), archive(ui)])
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">{MARKER}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>順序エントロピーとGA＋SAの実験結果｜JSSP研究記録</title><style>{css}</style></head>
 <body id="top"><a class="skip" href="#summary">本文へ移動</a>
-<header class="cover"><div class="wrap"><p class="dateline">卒業研究 ／ 実験記録　<time datetime="2026-11-26">2026年11月26日まで</time></p>
+<header class="cover"><div class="wrap"><p class="dateline">卒業研究 ／ 実験記録　<time datetime="{cutoff}">2026年11月{cutoff[-2:]}日まで</time></p>
 <h1>順序エントロピーとGA＋SAの実験結果</h1>
 <p class="intro">ジョブショップスケジューリング問題で、遺伝的アルゴリズム（GA）と焼きなまし法（SA）を比較した。集団に異なる処理順序を残すことは、得られる最良解にどう影響したか。</p></div></header>
 <div class="wrap layout"><nav aria-label="目次"><strong>目次</strong>{nav}</nav>
 <main>{body}<footer><p>本文・図表とCSVのダウンロードはこのHTMLだけで利用できます。「研究フォルダ内の資料」は、研究フォルダの元の位置から参照できます。</p><a href="#top">ページの先頭へ戻る</a></footer></main></div>
-<dialog id="zoom-view" aria-labelledby="zoom-title"><header><h2 id="zoom-title">図の拡大表示</h2>
-<form method="dialog"><button>閉じる</button></form></header><div class="pan" tabindex="0" aria-label="拡大図をスクロール"><img alt=""></div></dialog>
+{ZOOM_DIALOG}
 <script>{js}</script>
 </body></html>"""
 

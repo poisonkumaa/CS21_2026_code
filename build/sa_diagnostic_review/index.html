@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SA発動条件の診断</title>
+  <style>
+body { font-family: system-ui, sans-serif; color: #243141; background: #f4f6f8; margin: 0; }
+main { max-width: 1250px; margin: auto; padding: 30px; }
+section, figure { background: white; padding: 24px; margin: 20px 0; border-radius: 10px; }
+h1 { font-size: 32px; } p, figcaption { line-height: 1.8; }
+img { width: 100%; height: auto; margin-top: 16px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { border-bottom: 1px solid #dce2e8; text-align: right; padding: 9px; }
+th:first-child, td:first-child { text-align: left; }
+.scroll { overflow: auto; } select { font-size: 16px; padding: 8px; margin: 8px; }
+summary { cursor: pointer; margin: 12px 0; } a { color: #175fa5; }
+.muted { color: #566575; } li { margin: 8px 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body><main>
+  <h1>SA発動条件の診断</h1>
+  <a href="diagnostics.json" download>全イベント・機械可読JSON</a>
+  <p>Entropy SA と Stagnation SAを同じ問題・seed・固定評価予算で比較します。
+     差は <b>Entropy − Stagnation</b> で、負値ならEntropy側のmakespanが小さいことを示します。
+     全体のGapは問題別平均を等重みで平均します。</p>
+  
+        <section>
+          <h2>Synthetic diagnostic review <small>— 固定 100 評価</small></h2>
+          <p>採用 4/4 ペア。
+             問題等重みの平均Gap差（Entropy − Stagnation）:
+             <b>7.5000 pp</b>。
+             発動世代列一致: 4/4 ペア。</p>
+          <div class="scroll"><table><thead><tr><th>手法</th><th>全判定</th><th>停滞・間隔の候補</th><th>候補中H超過</th><th>候補中H未計測</th><th>発動条件成立</th><th>SA開始世代</th></tr></thead><tbody><tr><td>Entropy SA</td><td>4</td><td>4</td><td>0</td><td>0</td><td>4</td><td>4</td></tr><tr><td>Stagnation SA</td><td>4</td><td>4</td><td>0</td><td>0</td><td>4</td><td>4</td></tr></tbody></table></div>
+          <h3>問題別の最終結果</h3>
+          <div class="scroll"><table><thead><tr><th>問題</th><th>公開難易度</th><th>seed数</th><th>Entropy Gap %</th><th>Stagnation Gap %</th><th>差 pp</th><th>発動列一致</th></tr></thead><tbody><tr><td>a</td><td>未分類</td><td>2</td><td>20.0000</td><td>15.0000</td><td>5.0000</td><td>2/2</td></tr><tr><td>b</td><td>未分類</td><td>2</td><td>20.0000</td><td>10.0000</td><td>10.0000</td><td>2/2</td></tr></tbody></table></div>
+          <p class="muted">公開難易度はmanifest内の分類と入力SHA-256・問題サイズが一致した場合だけ表示します。</p>
+          
+            <figure>
+              <h3>最終Gapとエントロピー条件の影響</h3>
+              <a href="charts/sa-overview_393d4dedc20498dc6d2e.svg" download>SVG</a> ·
+              <a href="charts/sa-overview_393d4dedc20498dc6d2e.png" download>PNG</a>
+              <img src="charts/sa-overview_393d4dedc20498dc6d2e.png" alt="最終Gapとエントロピー条件の影響" loading="lazy">
+              <figcaption>完全対応seedだけを集計しています。右は残予算と独立の条件判定数です。Stagnation SAでは仮にH条件を追加した場合の超過数で、実際の拒否数ではありません。</figcaption>
+            </figure>
+            <figure>
+              <h3>全SAイベント：a / seed=0</h3>
+              <a href="charts/sa-events_2b04270fdb663c816623.svg" download>SVG</a> ·
+              <a href="charts/sa-events_2b04270fdb663c816623.png" download>PNG</a>
+              <img src="charts/sa-events_2b04270fdb663c816623.png" alt="全SAイベント：a / seed=0" loading="lazy">
+              <figcaption>両手法で同じseedを表示しています。既定は利用可能な最小seedで、最良結果を選んでいません。点は省略なしの個体別SA呼出しです。同世代の複数対象は重なります。Hは集団値、改善量は対象個体の局所最良で、全体最良の改善とは区別します。中断された呼出しも含みます。</figcaption>
+            </figure>
+            <figure>
+              <h3>全SAイベント：b / seed=0</h3>
+              <a href="charts/sa-events_2face2e6de3c8adf87cb.svg" download>SVG</a> ·
+              <a href="charts/sa-events_2face2e6de3c8adf87cb.png" download>PNG</a>
+              <img src="charts/sa-events_2face2e6de3c8adf87cb.png" alt="全SAイベント：b / seed=0" loading="lazy">
+              <figcaption>両手法で同じseedを表示しています。既定は利用可能な最小seedで、最良結果を選んでいません。点は省略なしの個体別SA呼出しです。同世代の複数対象は重なります。Hは集団値、改善量は対象個体の局所最良で、全体最良の改善とは区別します。中断された呼出しも含みます。</figcaption>
+            </figure>
+          <details><summary>全seedの発動世代列とH閾値超過数</summary><div class="scroll"><table><thead><tr><th>問題</th><th>seed</th><th>世代列</th><th>Entropy SAの世代</th><th>Stagnation SAの世代</th><th>Entropy H超過</th><th>Stagnation 仮のH超過</th></tr></thead><tbody><tr><td>a</td><td>0</td><td>一致</td><td>4</td><td>4</td><td>0</td><td>0</td></tr><tr><td>a</td><td>1</td><td>一致</td><td>4</td><td>4</td><td>0</td><td>0</td></tr><tr><td>b</td><td>0</td><td>一致</td><td>4</td><td>4</td><td>0</td><td>0</td></tr><tr><td>b</td><td>1</td><td>一致</td><td>4</td><td>4</td><td>0</td><td>0</td></tr></tbody></table></div></details>
+          <details>
+            <summary>QA・除外理由</summary><ul><li>結果ファイル 8件 / 不正・失敗 0件 / 欠損 0件 / 重複キー 0件 / 予定外 0件</li></ul>
+            <p>固定参照値・設定・ファイルハッシュの詳細は <a href="diagnostics.json">診断JSON</a> に保存しています。</p>
+          </details>
+        </section>
+  <section>
+    <h2>個体ごとの全SAイベント</h2>
+    <p>試行を選ぶと、その試行の全呼出しを表示します。受理された現在解と返却された局所最良解は区別しています。
+       historyの間引きには依存しません。</p>
+    <label>条件 <select id="condition"></select></label>
+    <label>問題・seed <select id="pair"></select></label>
+    <div id="event-table" class="scroll"></div>
+  </section>
+  <section class="muted">
+    <h2>数え方と比較範囲</h2>
+    <p>H超過数は「停滞・間隔を満たす判定でHが閾値を超えた数」で、残予算の確認前に数えます。
+       Stagnation側では仮のH条件による超過数です。発動条件成立と実際のSA開始世代数、対象個体ごとの呼出数は区別します。</p>
+    <p>同じseedでも発動が分岐すると乱数の消費と探索経路も分岐します。
+       発動列一致だけで探索全体の同一性は結論づけません。H条件の集計から因果的な効果を断定しません。</p>
+    <p>参照値はmanifestの固定スナップショットです。既知最良値との差は真の最適値との差とは限りません。
+       公開参照値は同じ計算予算で測った他ソルバーの成績ではありません。
+       記述的な比較で、有意差・同等性・一般的な優越を判定するものではありません。</p>
+  </section>
+  <script id="data" type="application/json">{"methods": ["ga_entropy_sa", "ga_stagnation_sa"], "experiments": [{"label": "Synthetic diagnostic review", "pairs": [{"instance": "a", "seed": 0, "methods": {"ga_entropy_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 115, "individual_makespan_after": 110, "current_makespan_after": 111, "global_best_before": 115, "global_best_after": 110, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}, "ga_stagnation_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 125, "individual_makespan_after": 120, "current_makespan_after": 121, "global_best_before": 125, "global_best_after": 120, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}}}, {"instance": "a", "seed": 1, "methods": {"ga_entropy_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 135, "individual_makespan_after": 130, "current_makespan_after": 131, "global_best_before": 135, "global_best_after": 130, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}, "ga_stagnation_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 115, "individual_makespan_after": 110, "current_makespan_after": 111, "global_best_before": 115, "global_best_after": 110, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}}}, {"instance": "b", "seed": 0, "methods": {"ga_entropy_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 1205, "individual_makespan_after": 1200, "current_makespan_after": 1201, "global_best_before": 1205, "global_best_after": 1200, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}, "ga_stagnation_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 1105, "individual_makespan_after": 1100, "current_makespan_after": 1101, "global_best_before": 1105, "global_best_after": 1100, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}}}, {"instance": "b", "seed": 1, "methods": {"ga_entropy_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 1205, "individual_makespan_after": 1200, "current_makespan_after": 1201, "global_best_before": 1205, "global_best_after": 1200, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}, "ga_stagnation_sa": {"sa_events": [{"call_index": 1, "generation": 4, "target_index": 0, "entropy_before_sa": 0.5, "stagnation": 2, "generations_since_last_sa": 4, "stagnation_condition_met": true, "interval_condition_met": true, "entropy_condition_met": true, "individual_makespan_before": 1105, "individual_makespan_after": 1100, "current_makespan_after": 1101, "global_best_before": 1105, "global_best_after": 1100, "evaluations_before": 40, "evaluations_after": 45, "sa_evaluations_before": 0, "sa_evaluations_after": 5, "neighbor_evaluations": 5, "accepted_moves": 3, "accepted_improving_moves": 1, "accepted_equal_moves": 1, "accepted_worsening_moves": 1, "local_best_improvements": 1, "initial_temperature": 10.0, "final_temperature": 9.0, "elapsed_seconds_before": 0.1, "elapsed_seconds_after": 0.11, "duration_seconds": 0.01, "interrupted": false, "termination_reason": "iteration_limit"}]}}}]}]}</script>
+  <script>
+"use strict";
+(() => {
+  const data = JSON.parse(document.getElementById("data").textContent);
+  const condition = document.getElementById("condition");
+  const pair = document.getElementById("pair");
+  const output = document.getElementById("event-table");
+  const names = {ga_entropy_sa: "Entropy SA", ga_stagnation_sa: "Stagnation SA"};
+  const element = (tag, text) => {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  data.experiments.forEach((experiment, index) => {
+    const option = element("option", experiment.label);
+    option.value = index;
+    condition.append(option);
+  });
+  function render() {
+    output.replaceChildren();
+    const experiment = data.experiments[condition.value];
+    const selected = experiment?.pairs[pair.value];
+    if (!selected) {
+      output.append(element("p", "採用できる対応ペアがありません。"));
+      return;
+    }
+    const table = element("table"), head = element("tr");
+    ["手法", "call", "世代", "対象順位(0始まり)", "H直前", "開始値", "返却最良値",
+     "最終現在値", "全体最良改善", "評価数", "受理 改善/同値/悪化", "局所best更新",
+     "中断", "終了理由"].forEach(value => head.append(element("th", value)));
+    table.append(head);
+    let eventCount = 0;
+    for (const method of data.methods) {
+      for (const event of selected.methods[method].sa_events) {
+        const row = element("tr");
+        const accepted = [event.accepted_improving_moves, event.accepted_equal_moves,
+                          event.accepted_worsening_moves].join("/");
+        const values = [
+          names[method], event.call_index, event.generation, event.target_index,
+          event.entropy_before_sa === null ? "未計測" : event.entropy_before_sa.toFixed(4),
+          event.individual_makespan_before, event.individual_makespan_after,
+          event.current_makespan_after, event.global_best_before - event.global_best_after,
+          event.neighbor_evaluations, accepted, event.local_best_improvements,
+          event.interrupted ? "あり" : "なし", event.termination_reason
+        ];
+        values.forEach(value => row.append(element("td", value)));
+        table.append(row);
+        eventCount += 1;
+      }
+    }
+    output.append(eventCount ? table : element("p", "この対応seedではSAの開始がありません。"));
+  }
+  function changeCondition() {
+    pair.replaceChildren();
+    data.experiments[condition.value]?.pairs.forEach((selected, index) => {
+      const option = element("option", selected.instance + " / seed=" + selected.seed);
+      option.value = index;
+      pair.append(option);
+    });
+    render();
+  }
+  condition.addEventListener("change", changeCondition);
+  pair.addEventListener("change", render);
+  changeCondition();
+})();
+</script>
+</main></body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "solver_sha256": "ae04ee6b4e8e1fb874beca500220f71b2cf6b12b48f0c9856f9ec948d0171882",
+  "instance_sha256": "0cc5ca77665766f7829c20722a9439800ee2b34e8271ed9f0ca98c41b0c3ab3b",
+  "oracle_sha256": "2eaaa46ebfec994197035997ddedbf7b9babe541bf81fc272533aa5557376d26",
+  "seed": 3,
+  "checks": [
+    {
+      "variant": "elite_pool_sa_band_entropy",
+      "initial_fingerprint": "bb4bcac6c8053772",
+      "moves": 100,
+      "checked_chunks": 10,
+      "continued_boundaries": 6,
+      "worsening_moves": 6,
+      "continuations_with_worse_current": 2
+    },
+    {
+      "variant": "elite_pool_sa_band_random",
+      "initial_fingerprint": "bb4bcac6c8053772",
+      "moves": 100,
+      "checked_chunks": 10,
+      "continued_boundaries": 6,
+      "worsening_moves": 6,
+      "continuations_with_worse_current": 2
+    },
+    {
+      "variant": "elite_multistart_sa_band_entropy",
+      "initial_fingerprint": "bb4bcac6c8053772",
+      "moves": 496,
+      "checked_chunks": 50,
+      "continued_boundaries": 46,
+      "worsening_moves": 10,
+      "continuations_with_worse_current": 3
+    }
+  ]
+}

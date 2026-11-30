@@ -1,0 +1,443 @@
+{
+  "audited_at": "2026-11-18T09:38:01.359218+00:00",
+  "script_sha256": "55a3cd17bb2fd3bc6daeed00564b38418fb6cfcd36b04f16df7777ff1d6b1bad",
+  "source": {
+    "new_directory": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\results\\sa_trigger_evaluations",
+    "old_directory": "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\results\\difficulty_balanced_evaluations",
+    "new_manifest_sha256": "5565ba9cf01fd8b68ad68d6740b089167b7ff2f575e80111e4704a0070b84de7",
+    "old_manifest_sha256": "1ac15922e7cae4184a070a75d1d1233db86ef3d3acea987d0aeffc67a2f051b4",
+    "new_binary_sha256": "ee0c758c447c6e5ee710a6e02847be4d92bbea2b8ed4cbc9cd698a8cea3338bc",
+    "old_binary_sha256": "98253b1c076be469a52952668e437ff7920afdea1600e4d40b5499335f669bd3"
+  },
+  "clock_fields_excluded": [
+    "duration_seconds",
+    "elapsed_seconds",
+    "elapsed_seconds_after",
+    "elapsed_seconds_before",
+    "ga_seconds",
+    "process_seconds",
+    "sa_seconds"
+  ],
+  "schedule_start_end_are_compared": true,
+  "new_trial_count": 480,
+  "old_trial_count": 720,
+  "paired_count": 240,
+  "old_vs_new_entropy_equal_counts": {
+    "input_hash": 240,
+    "config_hash": 240,
+    "config": 240,
+    "instance": 240,
+    "status_and_schema": 240,
+    "result": 240,
+    "budget": 240,
+    "history": 240,
+    "chromosome": 240,
+    "schedule": 240
+  },
+  "old_vs_new_entropy_mismatches": [],
+  "entropy_vs_stagnation_equal_counts": {
+    "input_hash": 240,
+    "config_except_method": 240,
+    "trigger_counts": 240,
+    "event_sequence": 240,
+    "all_non_time_events": 240,
+    "result": 240,
+    "budget": 240,
+    "history": 240,
+    "chromosome": 240,
+    "schedule": 240
+  },
+  "entropy_vs_stagnation_mismatches": [],
+  "methods": {
+    "ga_entropy_sa": {
+      "trigger_counts": {
+        "entropy_blocked_eligible": 0,
+        "entropy_observed": 128774,
+        "entropy_threshold_met": 128559,
+        "entropy_unobserved_eligible": 0,
+        "interval_met": 24461,
+        "selected_decisions": 11510,
+        "stagnation_interval_eligible": 11510,
+        "stagnation_met": 99747,
+        "started_decisions": 11510,
+        "total_decisions": 128774
+      },
+      "events": {
+        "runs": 240,
+        "calls": 11510,
+        "runs_with_entropy_blocking": 0,
+        "runs_with_unobserved_H": 0,
+        "individual_improved_calls": 1362,
+        "global_improved_calls": 1362,
+        "interrupted_calls": 82,
+        "zero_evaluation_calls": 0,
+        "individual_total_improvement": 13334,
+        "global_total_improvement": 13334,
+        "neighbor_evaluations": 2294086,
+        "accepted_moves": 800744,
+        "accepted_improving_moves": 10637,
+        "accepted_equal_moves": 778575,
+        "accepted_worsening_moves": 11532,
+        "local_best_improvements": 1944
+      }
+    },
+    "ga_stagnation_sa": {
+      "trigger_counts": {
+        "entropy_blocked_eligible": 0,
+        "entropy_observed": 128774,
+        "entropy_threshold_met": 128559,
+        "entropy_unobserved_eligible": 0,
+        "interval_met": 24461,
+        "selected_decisions": 11510,
+        "stagnation_interval_eligible": 11510,
+        "stagnation_met": 99747,
+        "started_decisions": 11510,
+        "total_decisions": 128774
+      },
+      "events": {
+        "runs": 240,
+        "calls": 11510,
+        "runs_with_entropy_blocking": 0,
+        "runs_with_unobserved_H": 0,
+        "individual_improved_calls": 1362,
+        "global_improved_calls": 1362,
+        "interrupted_calls": 82,
+        "zero_evaluation_calls": 0,
+        "individual_total_improvement": 13334,
+        "global_total_improvement": 13334,
+        "neighbor_evaluations": 2294086,
+        "accepted_moves": 800744,
+        "accepted_improving_moves": 10637,
+        "accepted_equal_moves": 778575,
+        "accepted_worsening_moves": 11532,
+        "local_best_improvements": 1944
+      }
+    }
+  },
+  "categories_mean_gap_percent": {
+    "toy": {
+      "ga_entropy_sa": 11.341452285085152,
+      "ga_stagnation_sa": 11.341452285085152
+    },
+    "easy": {
+      "ga_entropy_sa": 13.427765815614247,
+      "ga_stagnation_sa": 13.427765815614247
+    },
+    "medium": {
+      "ga_entropy_sa": 15.169580965828487,
+      "ga_stagnation_sa": 15.169580965828487
+    },
+    "hard": {
+      "ga_entropy_sa": 16.093581367300885,
+      "ga_stagnation_sa": 16.093581367300885
+    }
+  },
+  "category_diagnostics": {
+    "toy": {
+      "ga_entropy_sa": {
+        "runs": 60,
+        "sa_calls": 2862,
+        "mean_sa_calls": 47.7,
+        "individual_improved_calls": 348,
+        "global_improved_calls": 348,
+        "sa_evaluations": 570192,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      },
+      "ga_stagnation_sa": {
+        "runs": 60,
+        "sa_calls": 2862,
+        "mean_sa_calls": 47.7,
+        "individual_improved_calls": 348,
+        "global_improved_calls": 348,
+        "sa_evaluations": 570192,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      }
+    },
+    "easy": {
+      "ga_entropy_sa": {
+        "runs": 60,
+        "sa_calls": 2888,
+        "mean_sa_calls": 48.13333333333333,
+        "individual_improved_calls": 324,
+        "global_improved_calls": 324,
+        "sa_evaluations": 575314,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      },
+      "ga_stagnation_sa": {
+        "runs": 60,
+        "sa_calls": 2888,
+        "mean_sa_calls": 48.13333333333333,
+        "individual_improved_calls": 324,
+        "global_improved_calls": 324,
+        "sa_evaluations": 575314,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      }
+    },
+    "medium": {
+      "ga_entropy_sa": {
+        "runs": 60,
+        "sa_calls": 2887,
+        "mean_sa_calls": 48.11666666666667,
+        "individual_improved_calls": 363,
+        "global_improved_calls": 363,
+        "sa_evaluations": 575646,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      },
+      "ga_stagnation_sa": {
+        "runs": 60,
+        "sa_calls": 2887,
+        "mean_sa_calls": 48.11666666666667,
+        "individual_improved_calls": 363,
+        "global_improved_calls": 363,
+        "sa_evaluations": 575646,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      }
+    },
+    "hard": {
+      "ga_entropy_sa": {
+        "runs": 60,
+        "sa_calls": 2873,
+        "mean_sa_calls": 47.88333333333333,
+        "individual_improved_calls": 327,
+        "global_improved_calls": 327,
+        "sa_evaluations": 572934,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      },
+      "ga_stagnation_sa": {
+        "runs": 60,
+        "sa_calls": 2873,
+        "mean_sa_calls": 47.88333333333333,
+        "individual_improved_calls": 327,
+        "global_improved_calls": 327,
+        "sa_evaluations": 572934,
+        "total_evaluations": 1800000,
+        "entropy_blocked_eligible": 0
+      }
+    }
+  },
+  "instances": [
+    {
+      "instance": "abz7",
+      "difficulty": "easy",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 11.882621951219512,
+          "mean_makespan": 733.95,
+          "best_makespan": 717
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 11.882621951219512,
+          "mean_makespan": 733.95,
+          "best_makespan": 717
+        }
+      }
+    },
+    {
+      "instance": "abz8",
+      "difficulty": "hard",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 14.070464767616192,
+          "mean_makespan": 760.85,
+          "best_makespan": 744
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 14.070464767616192,
+          "mean_makespan": 760.85,
+          "best_makespan": 744
+        }
+      }
+    },
+    {
+      "instance": "abz9",
+      "difficulty": "medium",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 13.200589970501476,
+          "mean_makespan": 767.5,
+          "best_makespan": 738
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 13.200589970501476,
+          "mean_makespan": 767.5,
+          "best_makespan": 738
+        }
+      }
+    },
+    {
+      "instance": "dmu01",
+      "difficulty": "medium",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 16.572376121732344,
+          "mean_makespan": 2987.75,
+          "best_makespan": 2816
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 16.572376121732344,
+          "mean_makespan": 2987.75,
+          "best_makespan": 2816
+        }
+      }
+    },
+    {
+      "instance": "dmu02",
+      "difficulty": "easy",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 13.488543976348854,
+          "mean_makespan": 3071,
+          "best_makespan": 2942
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 13.488543976348854,
+          "mean_makespan": 3071,
+          "best_makespan": 2942
+        }
+      }
+    },
+    {
+      "instance": "dmu14",
+      "difficulty": "toy",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 12.776959340011786,
+          "mean_makespan": 3827.65,
+          "best_makespan": 3741
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 12.776959340011786,
+          "mean_makespan": 3827.65,
+          "best_makespan": 3741
+        }
+      }
+    },
+    {
+      "instance": "dmu43",
+      "difficulty": "hard",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 17.029933158965417,
+          "mean_makespan": 4027,
+          "best_makespan": 3875
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 17.029933158965417,
+          "mean_makespan": 4027,
+          "best_makespan": 3875
+        }
+      }
+    },
+    {
+      "instance": "ta14js",
+      "difficulty": "toy",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 9.988847583643123,
+          "mean_makespan": 1479.35,
+          "best_makespan": 1440
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 9.988847583643123,
+          "mean_makespan": 1479.35,
+          "best_makespan": 1440
+        }
+      }
+    },
+    {
+      "instance": "ta17js",
+      "difficulty": "toy",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 11.258549931600546,
+          "mean_makespan": 1626.6,
+          "best_makespan": 1591
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 11.258549931600546,
+          "mean_makespan": 1626.6,
+          "best_makespan": 1591
+        }
+      }
+    },
+    {
+      "instance": "ta31js",
+      "difficulty": "easy",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 14.912131519274377,
+          "mean_makespan": 2027.05,
+          "best_makespan": 1966
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 14.912131519274377,
+          "mean_makespan": 2027.05,
+          "best_makespan": 1966
+        }
+      }
+    },
+    {
+      "instance": "ta33js",
+      "difficulty": "hard",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 17.18034617532105,
+          "mean_makespan": 2098.7,
+          "best_makespan": 2034
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 17.18034617532105,
+          "mean_makespan": 2098.7,
+          "best_makespan": 2034
+        }
+      }
+    },
+    {
+      "instance": "ta34js",
+      "difficulty": "medium",
+      "methods": {
+        "ga_entropy_sa": {
+          "n": 20,
+          "mean_gap_percent": 15.735776805251641,
+          "mean_makespan": 2115.65,
+          "best_makespan": 2053
+        },
+        "ga_stagnation_sa": {
+          "n": 20,
+          "mean_gap_percent": 15.735776805251641,
+          "mean_makespan": 2115.65,
+          "best_makespan": 2053
+        }
+      }
+    }
+  ]
+}

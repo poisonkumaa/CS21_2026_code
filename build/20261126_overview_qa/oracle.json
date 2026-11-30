@@ -1,0 +1,83 @@
+{
+  "100k_gap_pct_from_600_runs": {
+    "entropy4": 9.561,
+    "ga_entropy4": 10.121,
+    "ga_random4": 12.118,
+    "random4": 10.27,
+    "sa": 7.713
+  },
+  "cohorts": {
+    "old5": {
+      "pairs": 40,
+      "diff_pp": -0.697,
+      "wins": {
+        "H": 26,
+        "random": 11,
+        "tie": 3
+      },
+      "higher_timeaveraged_H": 40
+    },
+    "new15": {
+      "pairs": 120,
+      "diff_pp": -0.708,
+      "wins": {
+        "random": 47,
+        "H": 71,
+        "tie": 2
+      },
+      "higher_timeaveraged_H": 120
+    },
+    "combined": {
+      "pairs": 160,
+      "diff_pp": -0.706,
+      "wins": {
+        "H": 97,
+        "random": 58,
+        "tie": 5
+      },
+      "higher_timeaveraged_H": 160
+    }
+  },
+  "generation_curves": {
+    "0": {
+      "entropy4": [
+        25.584,
+        0.32532
+      ],
+      "random4": [
+        25.584,
+        0.32532
+      ]
+    },
+    "1": {
+      "entropy4": [
+        24.594,
+        0.29591
+      ],
+      "random4": [
+        24.594,
+        0.29392
+      ]
+    },
+    "16": {
+      "entropy4": [
+        17.137,
+        0.17387
+      ],
+      "random4": [
+        17.2,
+        0.13058
+      ]
+    },
+    "1787": {
+      "entropy4": [
+        9.561,
+        0.04491
+      ],
+      "random4": [
+        10.27,
+        0.02502
+      ]
+    }
+  }
+}

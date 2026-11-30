@@ -1,0 +1,56 @@
+<div id="cp-jssp-order-jp" lang="ja">
+  <style>
+    #cp-jssp-order-jp .cp-row{display:grid;grid-template-columns:3.7em minmax(0,1fr);gap:.5em;align-items:center;margin-top:.55em}
+    #cp-jssp-order-jp .cp-track{height:2.4em;position:relative;background:var(--muted,#eee)}
+    #cp-jssp-order-jp .cp-op{position:absolute;top:0;bottom:0;display:grid;place-items:center;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--foreground,#182930);background:color-mix(in srgb,var(--foreground,#182930) 13%,var(--background,white));transition:left .32s ease}
+    #cp-jssp-order-jp .cp-op.cp-critical{background:color-mix(in srgb,var(--viz-series-1,#367e8c) 38%,var(--background,white));font-weight:500}
+    #cp-jssp-order-jp .cp-axis{display:flex;justify-content:space-between}
+    #cp-jssp-order-jp .cp-path{margin-top:.8em}
+    @media(prefers-reduced-motion:reduce){#cp-jssp-order-jp .cp-op{transition:none}}
+  </style>
+  <label class="form-check"><input class="form-check-input" type="checkbox" id="cp-order-reverse"><span class="form-check-label">機械2でB₁をA₂より先に処理する</span></label>
+  <div role="img" aria-label="機械ごとの工程表" id="cp-order-plot">
+    <div class="cp-row"><span>機械1</span><div class="cp-track"><span class="cp-op" data-op="A1">A₁</span><span class="cp-op" data-op="B2">B₂</span></div></div>
+    <div class="cp-row"><span>機械2</span><div class="cp-track"><span class="cp-op" data-op="A2">A₂</span><span class="cp-op" data-op="B1">B₁</span></div></div>
+    <div class="cp-row text-small"><span>時刻</span><div class="cp-axis"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span><span>10</span><span>12</span><span>14</span></div></div>
+  </div>
+  <p class="cp-path tabular-nums" aria-live="polite"></p>
+</div>
+<script>
+(() => {
+  const root = document.getElementById("cp-jssp-order-jp");
+  const control = root.querySelector("input");
+  const operations = [
+    {key:"A1", label:"A₁", duration:3, start:[0,0]},
+    {key:"A2", label:"A₂", duration:5, start:[3,4]},
+    {key:"B1", label:"B₁", duration:4, start:[8,0]},
+    {key:"B2", label:"B₂", duration:2, start:[12,4]}
+  ];
+  function render(reversed) {
+    const i = reversed ? 1 : 0;
+    control.checked = reversed;
+    const steps = [];
+    for (const op of operations) {
+      const mark = root.querySelector('[data-op="'+op.key+'"]');
+      const start = op.start[i];
+      const critical = !reversed || op.key === "A2" || op.key === "B1";
+      mark.style.left = (100 * start / 14) + "%";
+      mark.style.width = (100 * op.duration / 14) + "%";
+      mark.classList.toggle("cp-critical",critical);
+      mark.title = op.label + "　時刻" + start + "〜" + (start + op.duration) + (critical ? "（クリティカル）" : "");
+      steps.push(mark.title);
+    }
+    root.querySelector("#cp-order-plot").setAttribute("aria-label",steps.join("、"));
+    root.querySelector(".cp-path").textContent = reversed ? "クリティカルパス　B₁ → A₂　／　完了時刻 9" : "クリティカルパス　A₁ → A₂ → B₁ → B₂　／　完了時刻 14";
+  }
+  render(window.openai?.widgetState?.modelContent?.bFirst === true);
+  control.addEventListener("change",() => {
+    render(control.checked);
+    window.openai?.setWidgetState?.({modelContent:{bFirst:control.checked},privateContent:null})?.catch(() => {});
+  });
+  window.addEventListener("openai:set_globals",e => {
+    const state = e.detail?.globals?.widgetState;
+    if (state) render(state.modelContent?.bFirst === true);
+  });
+})();
+</script>

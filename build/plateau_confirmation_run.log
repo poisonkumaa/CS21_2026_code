@@ -1,0 +1,21 @@
+[1/20] dmu04 / ga_entropy_sa / seed=0: ok
+[2/20] la37 / sa / seed=0: ok
+[3/20] swv06 / ga_periodic_sa / seed=0: ok
+[4/20] la37 / ga_entropy_sa / seed=0: ok
+[5/20] swv06 / ga_entropy_sa / seed=0: ok
+[6/20] dmu04 / ga_periodic_sa / seed=0: ok
+[7/20] dmu04 / ga_entropy_sa / seed=0: ok
+[8/20] la37 / ga_periodic_sa / seed=0: ok
+[9/20] dmu04 / ga / seed=0: ok
+[10/20] la37 / ga_entropy_sa / seed=0: ok
+[11/20] swv06 / ga_entropy_sa / seed=0: ok
+[12/20] dmu03 / ga / seed=0: ok
+[13/20] dmu03 / ga_periodic_sa / seed=0: ok
+[14/20] dmu04 / sa / seed=0: ok
+[15/20] dmu03 / ga_entropy_sa / seed=0: ok
+[16/20] dmu03 / ga_entropy_sa / seed=0: ok
+[17/20] la37 / ga / seed=0: ok
+[18/20] dmu03 / sa / seed=0: ok
+[19/20] swv06 / sa / seed=0: ok
+[20/20] swv06 / ga / seed=0: ok
+集計結果: C:\Users\dokuk\Documents\研究室\CS21_2026_code\results\plateau_confirmation\summary.json （成功20件 / 全20件）

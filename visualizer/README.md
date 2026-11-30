@@ -1,6 +1,12 @@
 # 結果の可視化
 
-[研究結果の総合HTML](output/research_overview/index.html) には、初期の難易度別実験から11月26日の単独SA比較まで、表・図・主要な数値のCSVを埋め込んでいます。HTMLだけをコピーしても閲覧できます。「研究フォルダ内の資料」へのリンクを使う場合は元の場所から開いてください。
+総合HTMLの「単独SAと提案手法」では、100,001評価時の8問別の平均メイクスパン、公開最適値からのGap、対応差と15 seedの勝敗を確認できます。`python visualizer/visualizer.py sa-vs-proposed --open` で11月25～26日の試行を再集計し、図・表・CSVを日付別に保存します。
+
+総合HTMLの「ガントチャートの例」では、ta20js の同一世代に共存する2個体を全15機械と1機械の拡大図で比較できます。`python visualizer/visualizer.py gantt-example --open` で保存した40個体の工程表から再生成します。
+
+[研究結果の総合HTML](output/research_overview/index.html) には、初期の難易度別実験、11月26日の単独SA比較、11月30日の集団Hと順序不一致の分析を収録しています。表・図・主要な数値のCSVはHTMLだけをコピーしても閲覧できます。「研究フォルダ内の資料」へのリンクは元の場所から開いてください。
+
+`python visualizer/visualizer.py entropy-scale --open` で、40個体の票数から世代交代後の順序不一致を集計し、2枚の図と解説を日付別に保存します。対象は追加8問・15 seed・2方式の第1,787世代です。
 
 研究フォルダで `python visualizer/visualizer.py overview --open` を実行すると、保存済みの集計から再生成して開きます。内容を更新した際は `output/research_overview/records/` に日付版を追加し、固定の入口に最新版を表示します。
 

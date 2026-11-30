@@ -1,0 +1,74 @@
+{
+  "entropy4": {
+    "operations_per_schedule": 300,
+    "n_disagreement": 58,
+    "machine_diff": 2,
+    "machine_1based": 4,
+    "jobs_1based": [
+      2,
+      3
+    ],
+    "actual_machine_windows_1based": [
+      [
+        [
+          2,
+          317,
+          392
+        ],
+        [
+          3,
+          392,
+          441
+        ]
+      ],
+      [
+        [
+          3,
+          317,
+          366
+        ],
+        [
+          2,
+          366,
+          441
+        ]
+      ]
+    ]
+  },
+  "random4": {
+    "operations_per_schedule": 300,
+    "n_disagreement": 15,
+    "machine_diff": 1,
+    "machine_1based": 12,
+    "jobs_1based": [
+      20,
+      13
+    ],
+    "actual_machine_windows_1based": [
+      [
+        [
+          20,
+          866,
+          946
+        ],
+        [
+          13,
+          946,
+          1032
+        ]
+      ],
+      [
+        [
+          13,
+          866,
+          952
+        ],
+        [
+          20,
+          952,
+          1032
+        ]
+      ]
+    ]
+  }
+}

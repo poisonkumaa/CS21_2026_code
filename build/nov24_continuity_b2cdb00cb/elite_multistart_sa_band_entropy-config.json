@@ -1,0 +1,1 @@
+{"method": "elite_multistart_sa", "archive_selection": "band_entropy", "pool_debug_snapshots": true, "log_best_improvements": true, "initial_candidates": 4, "archive_size": 4, "active_chains": 2, "sa_chunk_evaluations": 10, "chain_lifetime_evaluations": 40, "max_evaluations": 500, "time_limit_seconds": 0, "crossover_rate": 1, "mutation_rate": 0.2}

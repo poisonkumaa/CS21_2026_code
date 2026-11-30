@@ -1,0 +1,197 @@
+{
+  "toy": {
+    "methods": {
+      "old30k": {
+        "gap_pct": 8.608590902429317,
+        "evals": 30000,
+        "duration": 0.28519453,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.166094,
+        "max_elapsed": 0.563194,
+        "max_last_temperature": 0.1794688429155257
+      },
+      "new30k": {
+        "gap_pct": 5.895233446384372,
+        "evals": 30000,
+        "duration": 0.4731449933333333,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.2384489,
+        "max_elapsed": 0.945369,
+        "max_last_temperature": 0.01
+      }
+    },
+    "pairs": {
+      "new30k_vs_old30k": {
+        "gap_diff_pp": -2.7133574560449443,
+        "seed_wtl": [
+          52,
+          0,
+          8
+        ],
+        "problem_wtl": [
+          3,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "easy": {
+    "methods": {
+      "old30k": {
+        "gap_pct": 16.263939295302333,
+        "evals": 30000,
+        "duration": 0.343369495,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.2321559,
+        "max_elapsed": 0.7030931,
+        "max_last_temperature": 0.1794688429155257
+      },
+      "new30k": {
+        "gap_pct": 13.19761193405788,
+        "evals": 30000,
+        "duration": 0.5434579116666667,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.3582946,
+        "max_elapsed": 0.9019068,
+        "max_last_temperature": 0.01
+      }
+    },
+    "pairs": {
+      "new30k_vs_old30k": {
+        "gap_diff_pp": -3.0663273612444524,
+        "seed_wtl": [
+          53,
+          1,
+          6
+        ],
+        "problem_wtl": [
+          3,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "medium": {
+    "methods": {
+      "old30k": {
+        "gap_pct": 15.180051283995205,
+        "evals": 30000,
+        "duration": 0.27314535166666665,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.2200624,
+        "max_elapsed": 0.3637743,
+        "max_last_temperature": 0.1794688429155257
+      },
+      "new30k": {
+        "gap_pct": 13.143511638328816,
+        "evals": 30000,
+        "duration": 0.44359022666666664,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.3568268,
+        "max_elapsed": 0.5487433,
+        "max_last_temperature": 0.01
+      }
+    },
+    "pairs": {
+      "new30k_vs_old30k": {
+        "gap_diff_pp": -2.036539645666389,
+        "seed_wtl": [
+          44,
+          0,
+          16
+        ],
+        "problem_wtl": [
+          3,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "hard": {
+    "methods": {
+      "old30k": {
+        "gap_pct": 21.72174323723285,
+        "evals": 30000,
+        "duration": 0.35132016666666666,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.2457686,
+        "max_elapsed": 0.7273119,
+        "max_last_temperature": 0.1794688429155257
+      },
+      "new30k": {
+        "gap_pct": 18.805223896755155,
+        "evals": 30000,
+        "duration": 0.5595339633333334,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.3564071,
+        "max_elapsed": 0.9630089,
+        "max_last_temperature": 0.01
+      }
+    },
+    "pairs": {
+      "new30k_vs_old30k": {
+        "gap_diff_pp": -2.916519340477695,
+        "seed_wtl": [
+          49,
+          0,
+          11
+        ],
+        "problem_wtl": [
+          3,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "all": {
+    "methods": {
+      "old30k": {
+        "gap_pct": 15.443581179739926,
+        "evals": 30000,
+        "duration": 0.31325738583333335,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.166094,
+        "max_elapsed": 0.7273119,
+        "max_last_temperature": 0.1794688429155257
+      },
+      "new30k": {
+        "gap_pct": 12.760395228881556,
+        "evals": 30000,
+        "duration": 0.50493177375,
+        "min_evals": 30000,
+        "max_evals": 30000,
+        "min_elapsed": 0.2384489,
+        "max_elapsed": 0.9630089,
+        "max_last_temperature": 0.01
+      }
+    },
+    "pairs": {
+      "new30k_vs_old30k": {
+        "gap_diff_pp": -2.6831859508583698,
+        "seed_wtl": [
+          198,
+          1,
+          41
+        ],
+        "problem_wtl": [
+          12,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

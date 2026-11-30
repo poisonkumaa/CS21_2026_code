@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-static"
+  ],
+  "command": [
+    "C:\\Users\\dokuk\\mingw64\\bin\\g++.EXE",
+    "-std=c++17",
+    "-O2",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8",
+    "-static",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\vendor",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code",
+    "-I",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\scripts\\friday_critical_entropy",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\main.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src\\evaluation.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\2026-11-24_friday_critical_entropy\\search.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src\\elite_pool.cpp",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\src\\io.cpp",
+    "-o",
+    "C:\\Users\\dokuk\\Documents\\研究室\\CS21_2026_code\\build\\2026-11-24_friday_critical_entropy\\jssp.exe"
+  ],
+  "binary_sha256": "99be1b07a4bcd9c340b166f7e196944fcb22b4abca7595c9fa90f2d92cfc30bb",
+  "source_sha256": {
+    "main.cpp": "ae542c5aff1d53e0b2219ebce8aafaab95965db317d0e8d925fad841a1aa0d88",
+    "src\\evaluation.cpp": "5dfbf89dd5a84920188138773cf7b6b5505770cfc0fb77b17f6efd3e9663a39d",
+    "build\\2026-11-24_friday_critical_entropy\\search.cpp": "9827be8f0cc971d5fbfe5ef76b77be653f86e24908d5a28f9a2d959fa10845ea",
+    "src\\elite_pool.cpp": "6979f2809d264b95cb9e6eaea16dcc6c67333edf8b07d21f6bf4ba0edf56614b",
+    "src\\io.cpp": "c16ba7aeb2a74672bbb8911bc23b00009f606cf3e128a175e7d3ddcdaaf4735f",
+    "scripts\\friday_critical_entropy\\critical_entropy.hpp": "a0b2b03424c4fa7dd844131934dbb22ad9423235a2a79b2b97b6b3ff5d38e864"
+  },
+  "base_identity": {
+    "head": "1ee9e994dc64dc9027aac5ed2c7c589acf1f858d",
+    "files": {
+      "main.cpp": "ae542c5aff1d53e0b2219ebce8aafaab95965db317d0e8d925fad841a1aa0d88",
+      "vendor/nlohmann/json.hpp": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+      "src/elite_pool.cpp": "6979f2809d264b95cb9e6eaea16dcc6c67333edf8b07d21f6bf4ba0edf56614b",
+      "src/evaluation.cpp": "5dfbf89dd5a84920188138773cf7b6b5505770cfc0fb77b17f6efd3e9663a39d",
+      "src/io.cpp": "c16ba7aeb2a74672bbb8911bc23b00009f606cf3e128a175e7d3ddcdaaf4735f",
+      "src/search.cpp": "114645ed9abb254b48b262025897e96f59bec7e43c3b9b855aa3b873a8cb2251",
+      "src/elite_pool.hpp": "7dc6749c91c12ae0611748417d31b4fc2cde3eae83e62c558ec46b5a8857001c",
+      "src/evaluation.hpp": "6b85d8b9b94f1b232cd840ce2331eea578cca7015c0e6daf81cb7c1f2fa2195f",
+      "src/io.hpp": "366ef6f529f8cbdc0a7b5716c7157b305c6feed197f814350e2723e0e2abf30a",
+      "src/model.hpp": "39b98948c40ee31006c4b140bbf4eaf997c473bd5615ca49b6830e8ee33e29d8",
+      "src/search.hpp": "76c1c0c3a84b36d92ce25b903d9a01a9bcd6dc51a52d120dc78b1b6413317b2b",
+      "src/search_operators.hpp": "105e4143ca5de90b31ae29df4ab2c7a4b508741a5a99868389f7216f5dc761ab"
+    }
+  },
+  "compiler": "g++.EXE (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0"
+}

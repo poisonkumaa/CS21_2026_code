@@ -1,0 +1,3594 @@
+{
+  "best_improvements": [
+    {
+      "evaluations": 1,
+      "makespan": 1803
+    },
+    {
+      "evaluations": 5,
+      "makespan": 1726
+    },
+    {
+      "evaluations": 6,
+      "makespan": 1717
+    },
+    {
+      "evaluations": 18,
+      "makespan": 1709
+    },
+    {
+      "evaluations": 53,
+      "makespan": 1700
+    },
+    {
+      "evaluations": 146,
+      "makespan": 1698
+    },
+    {
+      "evaluations": 315,
+      "makespan": 1661
+    },
+    {
+      "evaluations": 472,
+      "makespan": 1654
+    },
+    {
+      "evaluations": 484,
+      "makespan": 1639
+    },
+    {
+      "evaluations": 611,
+      "makespan": 1627
+    },
+    {
+      "evaluations": 637,
+      "makespan": 1604
+    },
+    {
+      "evaluations": 1351,
+      "makespan": 1602
+    },
+    {
+      "evaluations": 1377,
+      "makespan": 1601
+    },
+    {
+      "evaluations": 1458,
+      "makespan": 1600
+    },
+    {
+      "evaluations": 1522,
+      "makespan": 1599
+    },
+    {
+      "evaluations": 1702,
+      "makespan": 1596
+    },
+    {
+      "evaluations": 1734,
+      "makespan": 1583
+    },
+    {
+      "evaluations": 1783,
+      "makespan": 1582
+    },
+    {
+      "evaluations": 3190,
+      "makespan": 1576
+    },
+    {
+      "evaluations": 3223,
+      "makespan": 1564
+    },
+    {
+      "evaluations": 3269,
+      "makespan": 1557
+    },
+    {
+      "evaluations": 3526,
+      "makespan": 1553
+    },
+    {
+      "evaluations": 3567,
+      "makespan": 1542
+    },
+    {
+      "evaluations": 3601,
+      "makespan": 1535
+    },
+    {
+      "evaluations": 10425,
+      "makespan": 1524
+    },
+    {
+      "evaluations": 12652,
+      "makespan": 1509
+    },
+    {
+      "evaluations": 12714,
+      "makespan": 1496
+    },
+    {
+      "evaluations": 12900,
+      "makespan": 1491
+    },
+    {
+      "evaluations": 12977,
+      "makespan": 1487
+    },
+    {
+      "evaluations": 12995,
+      "makespan": 1473
+    },
+    {
+      "evaluations": 13370,
+      "makespan": 1462
+    },
+    {
+      "evaluations": 13937,
+      "makespan": 1460
+    },
+    {
+      "evaluations": 15689,
+      "makespan": 1458
+    },
+    {
+      "evaluations": 22458,
+      "makespan": 1453
+    },
+    {
+      "evaluations": 28981,
+      "makespan": 1452
+    },
+    {
+      "evaluations": 29096,
+      "makespan": 1451
+    }
+  ],
+  "budget": {
+    "elapsed_seconds": 0.7893046,
+    "evaluations": 100001,
+    "ga_evaluations": 0,
+    "ga_seconds": 0.0,
+    "sa_calls": 1,
+    "sa_evaluations": 100001,
+    "sa_initial_evaluations": 1,
+    "sa_seconds": 0.7893046
+  },
+  "chromosome": [
+    11,
+    8,
+    9,
+    5,
+    7,
+    1,
+    14,
+    3,
+    2,
+    8,
+    3,
+    10,
+    6,
+    7,
+    5,
+    9,
+    12,
+    6,
+    3,
+    10,
+    11,
+    10,
+    4,
+    8,
+    5,
+    7,
+    5,
+    5,
+    14,
+    10,
+    13,
+    5,
+    13,
+    13,
+    9,
+    7,
+    9,
+    13,
+    10,
+    13,
+    2,
+    0,
+    4,
+    2,
+    12,
+    12,
+    11,
+    11,
+    13,
+    4,
+    0,
+    5,
+    5,
+    3,
+    0,
+    7,
+    7,
+    6,
+    13,
+    2,
+    3,
+    5,
+    1,
+    3,
+    11,
+    9,
+    3,
+    7,
+    14,
+    3,
+    2,
+    11,
+    9,
+    11,
+    1,
+    11,
+    6,
+    8,
+    11,
+    1,
+    12,
+    6,
+    12,
+    12,
+    3,
+    8,
+    7,
+    6,
+    9,
+    8,
+    6,
+    12,
+    8,
+    0,
+    8,
+    12,
+    11,
+    10,
+    7,
+    13,
+    14,
+    0,
+    10,
+    0,
+    6,
+    4,
+    1,
+    14,
+    0,
+    7,
+    3,
+    2,
+    3,
+    1,
+    11,
+    5,
+    9,
+    8,
+    5,
+    6,
+    12,
+    12,
+    10,
+    6,
+    4,
+    7,
+    13,
+    9,
+    4,
+    14,
+    12,
+    10,
+    9,
+    8,
+    13,
+    9,
+    1,
+    1,
+    9,
+    2,
+    5,
+    6,
+    0,
+    14,
+    9,
+    0,
+    11,
+    7,
+    10,
+    7,
+    11,
+    1,
+    11,
+    11,
+    14,
+    4,
+    4,
+    8,
+    9,
+    1,
+    4,
+    6,
+    14,
+    2,
+    6,
+    3,
+    4,
+    2,
+    5,
+    10,
+    12,
+    7,
+    7,
+    8,
+    2,
+    14,
+    6,
+    2,
+    1,
+    4,
+    1,
+    2,
+    3,
+    2,
+    3,
+    12,
+    10,
+    0,
+    10,
+    6,
+    10,
+    13,
+    14,
+    0,
+    14,
+    13,
+    14,
+    9,
+    12,
+    12,
+    0,
+    14,
+    8,
+    13,
+    3,
+    4,
+    5,
+    0,
+    14,
+    2,
+    13,
+    8,
+    1,
+    10,
+    4,
+    0,
+    1,
+    1,
+    13,
+    8,
+    4,
+    5,
+    2,
+    4,
+    0
+  ],
+  "config": {
+    "crossover_rate": 0.9,
+    "elite_count": 2,
+    "entropy_threshold": 0.35,
+    "log_best_improvements": true,
+    "log_interval": 1000,
+    "max_evaluations": 100001,
+    "max_generations": 2147483647,
+    "method": "sa",
+    "mutation_rate": 0.2,
+    "population_size": 40,
+    "sa_cooling": 0.98,
+    "sa_initial_temperature": 10.0,
+    "sa_interval": 10,
+    "sa_iterations": 200,
+    "sa_min_temperature": 0.01,
+    "sa_target_count": 1,
+    "stagnation_generations": 10,
+    "stop_at_lower_bound": false,
+    "time_limit_seconds": 0.0,
+    "tournament_size": 3
+  },
+  "diagnostics": {
+    "cooling_schedule": "geometric_budget",
+    "sa_event_semantics": {
+      "accepted_moves": "改善・同値・悪化の受理数の和。改善は直前の現在解との比較。local_best_improvementsは局所最良解の厳密な改善回数。",
+      "evaluations": "sa_evaluationsは初期解の評価1回（評価前終了なら0）と、近傍評価の合計。",
+      "generation": "初期化は0、以後は評価済み近傍数。max_generationsは近傍評価回数の上限。イベントの開始世代は1。",
+      "history": "sa_temperature・sa_progressはその近傍の提案に使用した温度と進捗で、初期化行はnull。current_makespanは受理判定後の現在解、best_makespanは探索全体の最良解。イベントの初期・最終温度は先頭・末尾の近傍に実際に使用した値。",
+      "individual_makespan_after": "SAが保持した局所最良解。current_makespan_afterは最後に受理した現在解で、局所最良解と異なる場合がある。",
+      "interrupted": "下界到達または近傍なしによる早期終了の場合はtrue。評価・世代・時間の予算終了はfalse。",
+      "scope": "初期解から1本の現在解を探索終了まで更新する。1回以上近傍を評価した試行のイベント数は1。",
+      "target_index": "単独の探索対象を表す0。",
+      "temperature": "予定近傍数はmax_generationsと有効なmax_evaluations−1の小さい方。回数進捗は直前までの近傍数÷(予定近傍数−1)、予定1回の場合は0。時間制限がある場合は探索経過時間÷制限との大きい方を使う。温度は進捗0から1にかけて初期温度から下限温度まで幾何補間する。sa_iterations・sa_coolingは併用方式用。",
+      "timing": "budget.sa_secondsは初期化を含む総探索時間。duration_secondsは1本の近傍探索の所要時間。",
+      "trigger_context": "個体群のHとGAの発動条件に関する項目はnull。"
+    },
+    "schema_version": 1,
+    "trigger_count_semantics": {
+      "scope": "単独SAにGA集団の発動判定はなく、全カウンタは0。"
+    },
+    "trigger_counts": {
+      "entropy_blocked_eligible": 0,
+      "entropy_observed": 0,
+      "entropy_threshold_met": 0,
+      "entropy_unobserved_eligible": 0,
+      "interval_met": 0,
+      "selected_decisions": 0,
+      "stagnation_interval_eligible": 0,
+      "stagnation_met": 0,
+      "started_decisions": 0,
+      "total_decisions": 0
+    }
+  },
+  "entropy_definition": null,
+  "environment": {
+    "compiler": "8.1.0",
+    "cplusplus": 201703,
+    "json_library": "nlohmann/json 3.12.0",
+    "rng": "std::mt19937",
+    "threads": 1
+  },
+  "history": [
+    {
+      "best_makespan": 1803,
+      "current_makespan": 1803,
+      "elapsed_seconds": 5.47e-05,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 1,
+      "generation": 0,
+      "generation_complete": true,
+      "sa_applied": false,
+      "sa_evaluations": 1,
+      "sa_progress": null,
+      "sa_temperature": null,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1604,
+      "current_makespan": 1623,
+      "elapsed_seconds": 0.0133539,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 1001,
+      "generation": 1000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 1001,
+      "sa_progress": 0.00999009990099901,
+      "sa_temperature": 9.3331812587161,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1582,
+      "current_makespan": 1617,
+      "elapsed_seconds": 0.0244923,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 2001,
+      "generation": 2000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 2001,
+      "sa_progress": 0.01999019990199902,
+      "sa_temperature": 8.710225532941786,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1582,
+      "current_makespan": 1583,
+      "elapsed_seconds": 0.0350939,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 3001,
+      "generation": 3000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 3001,
+      "sa_progress": 0.02999029990299903,
+      "sa_temperature": 8.128849824261064,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1535,
+      "current_makespan": 1542,
+      "elapsed_seconds": 0.044976,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 4001,
+      "generation": 4000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 4001,
+      "sa_progress": 0.03999039990399904,
+      "sa_temperature": 7.5862788185545345,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1535,
+      "current_makespan": 1556,
+      "elapsed_seconds": 0.0570646,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 5001,
+      "generation": 5000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 5001,
+      "sa_progress": 0.04999049990499905,
+      "sa_temperature": 7.079922443773375,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1535,
+      "current_makespan": 1590,
+      "elapsed_seconds": 0.0679287,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 6001,
+      "generation": 6000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 6001,
+      "sa_progress": 0.05999059990599906,
+      "sa_temperature": 6.607363505708414,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1535,
+      "current_makespan": 1550,
+      "elapsed_seconds": 0.0765428,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 7001,
+      "generation": 7000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 7001,
+      "sa_progress": 0.06999069990699908,
+      "sa_temperature": 6.166346149026376,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1535,
+      "current_makespan": 1548,
+      "elapsed_seconds": 0.0866002,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 8001,
+      "generation": 8000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 8001,
+      "sa_progress": 0.07999079990799908,
+      "sa_temperature": 5.754765088489813,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1535,
+      "current_makespan": 1545,
+      "elapsed_seconds": 0.0953274,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 9001,
+      "generation": 9000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 9001,
+      "sa_progress": 0.08999089990899908,
+      "sa_temperature": 5.370655558953684,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1535,
+      "current_makespan": 1556,
+      "elapsed_seconds": 0.1032301,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 10001,
+      "generation": 10000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 10001,
+      "sa_progress": 0.0999909999099991,
+      "sa_temperature": 5.0121839361629705,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1524,
+      "current_makespan": 1529,
+      "elapsed_seconds": 0.1104698,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 11001,
+      "generation": 11000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 11001,
+      "sa_progress": 0.1099910999109991,
+      "sa_temperature": 4.677638983577716,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1524,
+      "current_makespan": 1527,
+      "elapsed_seconds": 0.1204978,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 12001,
+      "generation": 12000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 12001,
+      "sa_progress": 0.11999119991199912,
+      "sa_temperature": 4.365423683440523,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1473,
+      "current_makespan": 1473,
+      "elapsed_seconds": 0.1287047,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 13001,
+      "generation": 13000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 13001,
+      "sa_progress": 0.12999129991299913,
+      "sa_temperature": 4.074047613090405,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1460,
+      "current_makespan": 1460,
+      "elapsed_seconds": 0.1359526,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 14001,
+      "generation": 14000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 14001,
+      "sa_progress": 0.13999139991399914,
+      "sa_temperature": 3.802119830129832,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1460,
+      "current_makespan": 1460,
+      "elapsed_seconds": 0.1434047,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 15001,
+      "generation": 15000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 15001,
+      "sa_progress": 0.14999149991499916,
+      "sa_temperature": 3.5483422324808536,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1458,
+      "current_makespan": 1469,
+      "elapsed_seconds": 0.1527468,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 16001,
+      "generation": 16000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 16001,
+      "sa_progress": 0.15999159991599915,
+      "sa_temperature": 3.311503361633206,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1458,
+      "current_makespan": 1460,
+      "elapsed_seconds": 0.1600862,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 17001,
+      "generation": 17000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 17001,
+      "sa_progress": 0.16999169991699917,
+      "sa_temperature": 3.0904726195029415,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1458,
+      "current_makespan": 1459,
+      "elapsed_seconds": 0.167363,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 18001,
+      "generation": 18000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 18001,
+      "sa_progress": 0.17999179991799918,
+      "sa_temperature": 2.8841948712946164,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1458,
+      "current_makespan": 1461,
+      "elapsed_seconds": 0.1747743,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 19001,
+      "generation": 19000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 19001,
+      "sa_progress": 0.1899918999189992,
+      "sa_temperature": 2.6916854086026794,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1458,
+      "current_makespan": 1467,
+      "elapsed_seconds": 0.1820321,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 20001,
+      "generation": 20000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 20001,
+      "sa_progress": 0.1999919999199992,
+      "sa_temperature": 2.512025248707438,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1458,
+      "current_makespan": 1459,
+      "elapsed_seconds": 0.189449,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 21001,
+      "generation": 21000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 21001,
+      "sa_progress": 0.2099920999209992,
+      "sa_temperature": 2.344356747625824,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1458,
+      "current_makespan": 1460,
+      "elapsed_seconds": 0.1973662,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 22001,
+      "generation": 22000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 22001,
+      "sa_progress": 0.21999219992199923,
+      "sa_temperature": 2.1878795059749896,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1453,
+      "current_makespan": 1453,
+      "elapsed_seconds": 0.2072596,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 23001,
+      "generation": 23000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 23001,
+      "sa_progress": 0.22999229992299924,
+      "sa_temperature": 2.041846548104536,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1453,
+      "current_makespan": 1454,
+      "elapsed_seconds": 0.218024,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 24001,
+      "generation": 24000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 24001,
+      "sa_progress": 0.23999239992399923,
+      "sa_temperature": 1.9055607562576937,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1453,
+      "current_makespan": 1453,
+      "elapsed_seconds": 0.2277376,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 25001,
+      "generation": 25000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 25001,
+      "sa_progress": 0.24999249992499925,
+      "sa_temperature": 1.7783715427392095,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1453,
+      "current_makespan": 1453,
+      "elapsed_seconds": 0.2360946,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 26001,
+      "generation": 26000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 26001,
+      "sa_progress": 0.25999259992599927,
+      "sa_temperature": 1.6596717442038607,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1453,
+      "current_makespan": 1454,
+      "elapsed_seconds": 0.2431416,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 27001,
+      "generation": 27000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 27001,
+      "sa_progress": 0.26999269992699926,
+      "sa_temperature": 1.5488947232398578,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1453,
+      "current_makespan": 1454,
+      "elapsed_seconds": 0.251672,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 28001,
+      "generation": 28000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 28001,
+      "sa_progress": 0.2799927999279993,
+      "sa_temperature": 1.4455116634109495,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1452,
+      "current_makespan": 1452,
+      "elapsed_seconds": 0.2606599,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 29001,
+      "generation": 29000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 29001,
+      "sa_progress": 0.2899928999289993,
+      "sa_temperature": 1.34902904484459,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.2681619,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 30001,
+      "generation": 30000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 30001,
+      "sa_progress": 0.2999929999299993,
+      "sa_temperature": 1.2589862883153555,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.2759417,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 31001,
+      "generation": 31000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 31001,
+      "sa_progress": 0.3099930999309993,
+      "sa_temperature": 1.174953556577186,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.2852365,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 32001,
+      "generation": 32000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 32001,
+      "sa_progress": 0.3199931999319993,
+      "sa_temperature": 1.096529702448659,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.2959423,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 33001,
+      "generation": 33000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 33001,
+      "sa_progress": 0.3299932999329993,
+      "sa_temperature": 1.02334035385607,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1456,
+      "elapsed_seconds": 0.3040541,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 34001,
+      "generation": 34000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 34001,
+      "sa_progress": 0.33999339993399935,
+      "sa_temperature": 0.955036126692882,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.311793,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 35001,
+      "generation": 35000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 35001,
+      "sa_progress": 0.34999349993499934,
+      "sa_temperature": 0.8912909569642813,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.3211554,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 36001,
+      "generation": 36000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 36001,
+      "sa_progress": 0.3599935999359994,
+      "sa_temperature": 0.8318005442549771,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.3283224,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 37001,
+      "generation": 37000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 37001,
+      "sa_progress": 0.3699936999369994,
+      "sa_temperature": 0.7762808990898398,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.3359192,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 38001,
+      "generation": 38000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 38001,
+      "sa_progress": 0.37999379993799937,
+      "sa_temperature": 0.7244669872529051,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.3431783,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 39001,
+      "generation": 39000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 39001,
+      "sa_progress": 0.3899938999389994,
+      "sa_temperature": 0.6761114645931269,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1452,
+      "elapsed_seconds": 0.3523555,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 40001,
+      "generation": 40000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 40001,
+      "sa_progress": 0.3999939999399994,
+      "sa_temperature": 0.6309834962772213,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1452,
+      "elapsed_seconds": 0.3629307,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 41001,
+      "generation": 41000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 41001,
+      "sa_progress": 0.4099940999409994,
+      "sa_temperature": 0.5888676548530654,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1452,
+      "elapsed_seconds": 0.3741543,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 42001,
+      "generation": 42000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 42001,
+      "sa_progress": 0.41999419994199944,
+      "sa_temperature": 0.5495628918633373,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1452,
+      "elapsed_seconds": 0.3840286,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 43001,
+      "generation": 43000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 43001,
+      "sa_progress": 0.4299942999429994,
+      "sa_temperature": 0.5128815781001831,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.3933543,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 44001,
+      "generation": 44000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 44001,
+      "sa_progress": 0.4399943999439994,
+      "sa_temperature": 0.4786486079193783,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4014199,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 45001,
+      "generation": 45000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 45001,
+      "sa_progress": 0.44999449994499946,
+      "sa_temperature": 0.44670056333824276,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4127098,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 46001,
+      "generation": 46000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 46001,
+      "sa_progress": 0.45999459994599945,
+      "sa_temperature": 0.4168849339269643,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4233376,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 47001,
+      "generation": 47000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 47001,
+      "sa_progress": 0.4699946999469995,
+      "sa_temperature": 0.3890593887693236,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4321263,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 48001,
+      "generation": 48000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 48001,
+      "sa_progress": 0.4799947999479995,
+      "sa_temperature": 0.3630910970173809,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4399441,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 49001,
+      "generation": 49000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 49001,
+      "sa_progress": 0.4899948999489995,
+      "sa_temperature": 0.33885609379664977,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4471754,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 50001,
+      "generation": 50000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 50001,
+      "sa_progress": 0.4999949999499995,
+      "sa_temperature": 0.31623868843478486,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4541266,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 51001,
+      "generation": 51000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 51001,
+      "sa_progress": 0.5099950999509996,
+      "sa_temperature": 0.2951309121888419,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4608511,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 52001,
+      "generation": 52000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 52001,
+      "sa_progress": 0.5199951999519995,
+      "sa_temperature": 0.2754320028347203,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4675773,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 53001,
+      "generation": 53000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 53001,
+      "sa_progress": 0.5299952999529995,
+      "sa_temperature": 0.25704792365837964,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.474281,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 54001,
+      "generation": 54000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 54001,
+      "sa_progress": 0.5399953999539996,
+      "sa_temperature": 0.2398909145526318,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4811504,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 55001,
+      "generation": 55000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 55001,
+      "sa_progress": 0.5499954999549995,
+      "sa_temperature": 0.22387907307658247,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.4880025,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 56001,
+      "generation": 56000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 56001,
+      "sa_progress": 0.5599955999559996,
+      "sa_temperature": 0.2089359634778207,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.494789,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 57001,
+      "generation": 57000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 57001,
+      "sa_progress": 0.5699956999569996,
+      "sa_temperature": 0.19499025181095161,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5012543,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 58001,
+      "generation": 58000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 58001,
+      "sa_progress": 0.5799957999579995,
+      "sa_temperature": 0.1819753654106294,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5077366,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 59001,
+      "generation": 59000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 59001,
+      "sa_progress": 0.5899958999589996,
+      "sa_temperature": 0.16982917509352208,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5141278,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 60001,
+      "generation": 60000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 60001,
+      "sa_progress": 0.5999959999599996,
+      "sa_temperature": 0.15849369857213375,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5223111,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 61001,
+      "generation": 61000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 61001,
+      "sa_progress": 0.6099960999609996,
+      "sa_temperature": 0.1479148236646683,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5293561,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 62001,
+      "generation": 62000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 62001,
+      "sa_progress": 0.6199961999619996,
+      "sa_temperature": 0.1380420499796238,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5362721,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 63001,
+      "generation": 63000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 63001,
+      "sa_progress": 0.6299962999629997,
+      "sa_temperature": 0.12882824784199545,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5430827,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 64001,
+      "generation": 64000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 64001,
+      "sa_progress": 0.6399963999639996,
+      "sa_temperature": 0.12022943331027355,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5502857,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 65001,
+      "generation": 65000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 65001,
+      "sa_progress": 0.6499964999649996,
+      "sa_temperature": 0.11220455821023295,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.557078,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 66001,
+      "generation": 66000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 66001,
+      "sa_progress": 0.6599965999659997,
+      "sa_temperature": 0.10471531418320146,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5637336,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 67001,
+      "generation": 67000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 67001,
+      "sa_progress": 0.6699966999669996,
+      "sa_temperature": 0.09772594981338802,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.570339,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 68001,
+      "generation": 68000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 68001,
+      "sa_progress": 0.6799967999679997,
+      "sa_temperature": 0.09120309996129393,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5792266,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 69001,
+      "generation": 69000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 69001,
+      "sa_progress": 0.6899968999689997,
+      "sa_temperature": 0.08511562648849538,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5858689,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 70001,
+      "generation": 70000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 70001,
+      "sa_progress": 0.6999969999699996,
+      "sa_temperature": 0.07943446961346327,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5922967,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 71001,
+      "generation": 71000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 71001,
+      "sa_progress": 0.7099970999709997,
+      "sa_temperature": 0.07413250918883954,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.5989826,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 72001,
+      "generation": 72000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 72001,
+      "sa_progress": 0.7199971999719997,
+      "sa_temperature": 0.06918443523794772,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6054629,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 73001,
+      "generation": 73000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 73001,
+      "sa_progress": 0.7299972999729998,
+      "sa_temperature": 0.06456662713251825,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6118173,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 74001,
+      "generation": 74000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 74001,
+      "sa_progress": 0.7399973999739997,
+      "sa_temperature": 0.060257040834858576,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6194754,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 75001,
+      "generation": 75000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 75001,
+      "sa_progress": 0.7499974999749998,
+      "sa_temperature": 0.05623510366619634,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6260035,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 76001,
+      "generation": 76000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 76001,
+      "sa_progress": 0.7599975999759998,
+      "sa_temperature": 0.05248161609885125,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6330902,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 77001,
+      "generation": 77000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 77001,
+      "sa_progress": 0.7699976999769997,
+      "sa_temperature": 0.04897866010341974,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6398601,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 78001,
+      "generation": 78000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 78001,
+      "sa_progress": 0.7799977999779998,
+      "sa_temperature": 0.04570951361345042,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6465915,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 79001,
+      "generation": 79000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 79001,
+      "sa_progress": 0.7899978999789998,
+      "sa_temperature": 0.04265857069928965,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6535003,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 80001,
+      "generation": 80000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 80001,
+      "sa_progress": 0.7999979999799998,
+      "sa_temperature": 0.03981126707003106,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6606756,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 81001,
+      "generation": 81000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 81001,
+      "sa_progress": 0.8099980999809998,
+      "sa_temperature": 0.03715401054793732,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.667608,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 82001,
+      "generation": 82000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 82001,
+      "sa_progress": 0.8199981999819999,
+      "sa_temperature": 0.034674116183440566,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6750668,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 83001,
+      "generation": 83000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 83001,
+      "sa_progress": 0.8299982999829998,
+      "sa_temperature": 0.032359745700978805,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6817689,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 84001,
+      "generation": 84000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 84001,
+      "sa_progress": 0.8399983999839998,
+      "sa_temperature": 0.030199850986601568,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6885162,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 85001,
+      "generation": 85000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 85001,
+      "sa_progress": 0.8499984999849999,
+      "sa_temperature": 0.028184121347571443,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.6953175,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 86001,
+      "generation": 86000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 86001,
+      "sa_progress": 0.8599985999859998,
+      "sa_temperature": 0.026302934292194054,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7022938,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 87001,
+      "generation": 87000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 87001,
+      "sa_progress": 0.8699986999869999,
+      "sa_temperature": 0.024547309594914576,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.709279,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 88001,
+      "generation": 88000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 88001,
+      "sa_progress": 0.8799987999879999,
+      "sa_temperature": 0.022908866427401274,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7169795,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 89001,
+      "generation": 89000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 89001,
+      "sa_progress": 0.8899988999889998,
+      "sa_temperature": 0.021379783350972115,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7238478,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 90001,
+      "generation": 90000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 90001,
+      "sa_progress": 0.8999989999899999,
+      "sa_temperature": 0.01995276097938105,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.730574,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 91001,
+      "generation": 91000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 91001,
+      "sa_progress": 0.9099990999909999,
+      "sa_temperature": 0.018620987133726445,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.738005,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 92001,
+      "generation": 92000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 92001,
+      "sa_progress": 0.919999199992,
+      "sa_temperature": 0.01737810432314225,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7446483,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 93001,
+      "generation": 93000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 93001,
+      "sa_progress": 0.9299992999929999,
+      "sa_temperature": 0.016218179396033972,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.751207,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 94001,
+      "generation": 94000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 94001,
+      "sa_progress": 0.939999399994,
+      "sa_temperature": 0.015135675216983639,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7574128,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 95001,
+      "generation": 95000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 95001,
+      "sa_progress": 0.949999499995,
+      "sa_temperature": 0.014125424234118089,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7634614,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 96001,
+      "generation": 96000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 96001,
+      "sa_progress": 0.9599995999959999,
+      "sa_temperature": 0.013182603810758427,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7694981,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 97001,
+      "generation": 97000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 97001,
+      "sa_progress": 0.969999699997,
+      "sa_temperature": 0.012302713203591982,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.775485,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 98001,
+      "generation": 98000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 98001,
+      "sa_progress": 0.979999799998,
+      "sa_temperature": 0.011481552077466888,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.782157,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 99001,
+      "generation": 99000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 99001,
+      "sa_progress": 0.989999899999,
+      "sa_temperature": 0.010715200454245788,
+      "stagnation": null
+    },
+    {
+      "best_makespan": 1451,
+      "current_makespan": 1451,
+      "elapsed_seconds": 0.7892865,
+      "entropy_after_sa": null,
+      "entropy_before_sa": null,
+      "evaluations": 100001,
+      "generation": 100000,
+      "generation_complete": true,
+      "sa_applied": true,
+      "sa_evaluations": 100001,
+      "sa_progress": 1.0,
+      "sa_temperature": 0.01,
+      "stagnation": null
+    }
+  ],
+  "instance": {
+    "jobs": 15,
+    "lower_bound": 986,
+    "machines": 15,
+    "name": "la37",
+    "path": "benchmarks-main/jobshop/instances/text/Lawrence1984/la37.txt"
+  },
+  "method": "sa",
+  "process_seconds": 0.7950175,
+  "result": {
+    "generations": 100000,
+    "makespan": 1451,
+    "termination_reason": "evaluation_limit",
+    "valid": true
+  },
+  "sa_events": [
+    {
+      "accepted_equal_moves": 37070,
+      "accepted_improving_moves": 186,
+      "accepted_moves": 37421,
+      "accepted_worsening_moves": 165,
+      "call_index": 1,
+      "current_makespan_after": 1451,
+      "duration_seconds": 0.7892275,
+      "elapsed_seconds_after": 0.7892891,
+      "elapsed_seconds_before": 6.16e-05,
+      "entropy_before_sa": null,
+      "entropy_condition_met": null,
+      "evaluations_after": 100001,
+      "evaluations_before": 1,
+      "final_temperature": 0.01,
+      "generation": 1,
+      "generations_since_last_sa": null,
+      "global_best_after": 1451,
+      "global_best_before": 1803,
+      "individual_makespan_after": 1451,
+      "individual_makespan_before": 1803,
+      "initial_temperature": 10.0,
+      "interrupted": false,
+      "interval_condition_met": null,
+      "local_best_improvements": 35,
+      "neighbor_evaluations": 100000,
+      "sa_evaluations_after": 100001,
+      "sa_evaluations_before": 1,
+      "stagnation": null,
+      "stagnation_condition_met": null,
+      "target_index": 0,
+      "termination_reason": "evaluation_limit"
+    }
+  ],
+  "schedule": [
+    {
+      "end": 19,
+      "job": 0,
+      "machine": 5,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 202,
+      "job": 0,
+      "machine": 6,
+      "start": 138,
+      "step": 1
+    },
+    {
+      "end": 377,
+      "job": 0,
+      "machine": 11,
+      "start": 304,
+      "step": 2
+    },
+    {
+      "end": 431,
+      "job": 0,
+      "machine": 9,
+      "start": 418,
+      "step": 3
+    },
+    {
+      "end": 727,
+      "job": 0,
+      "machine": 2,
+      "start": 643,
+      "step": 4
+    },
+    {
+      "end": 815,
+      "job": 0,
+      "machine": 14,
+      "start": 727,
+      "step": 5
+    },
+    {
+      "end": 900,
+      "job": 0,
+      "machine": 3,
+      "start": 815,
+      "step": 6
+    },
+    {
+      "end": 941,
+      "job": 0,
+      "machine": 10,
+      "start": 900,
+      "step": 7
+    },
+    {
+      "end": 1101,
+      "job": 0,
+      "machine": 12,
+      "start": 1048,
+      "step": 8
+    },
+    {
+      "end": 1193,
+      "job": 0,
+      "machine": 13,
+      "start": 1113,
+      "step": 9
+    },
+    {
+      "end": 1259,
+      "job": 0,
+      "machine": 1,
+      "start": 1193,
+      "step": 10
+    },
+    {
+      "end": 1305,
+      "job": 0,
+      "machine": 7,
+      "start": 1259,
+      "step": 11
+    },
+    {
+      "end": 1364,
+      "job": 0,
+      "machine": 8,
+      "start": 1305,
+      "step": 12
+    },
+    {
+      "end": 1389,
+      "job": 0,
+      "machine": 4,
+      "start": 1364,
+      "step": 13
+    },
+    {
+      "end": 1451,
+      "job": 0,
+      "machine": 0,
+      "start": 1389,
+      "step": 14
+    },
+    {
+      "end": 67,
+      "job": 1,
+      "machine": 1,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 488,
+      "job": 1,
+      "machine": 3,
+      "start": 414,
+      "step": 1
+    },
+    {
+      "end": 554,
+      "job": 1,
+      "machine": 7,
+      "start": 513,
+      "step": 2
+    },
+    {
+      "end": 643,
+      "job": 1,
+      "machine": 2,
+      "start": 586,
+      "step": 3
+    },
+    {
+      "end": 695,
+      "job": 1,
+      "machine": 14,
+      "start": 643,
+      "step": 4
+    },
+    {
+      "end": 709,
+      "job": 1,
+      "machine": 0,
+      "start": 695,
+      "step": 5
+    },
+    {
+      "end": 773,
+      "job": 1,
+      "machine": 9,
+      "start": 709,
+      "step": 6
+    },
+    {
+      "end": 857,
+      "job": 1,
+      "machine": 8,
+      "start": 773,
+      "step": 7
+    },
+    {
+      "end": 935,
+      "job": 1,
+      "machine": 6,
+      "start": 857,
+      "step": 8
+    },
+    {
+      "end": 982,
+      "job": 1,
+      "machine": 5,
+      "start": 935,
+      "step": 9
+    },
+    {
+      "end": 1113,
+      "job": 1,
+      "machine": 13,
+      "start": 1085,
+      "step": 10
+    },
+    {
+      "end": 1197,
+      "job": 1,
+      "machine": 4,
+      "start": 1113,
+      "step": 11
+    },
+    {
+      "end": 1260,
+      "job": 1,
+      "machine": 10,
+      "start": 1197,
+      "step": 12
+    },
+    {
+      "end": 1286,
+      "job": 1,
+      "machine": 12,
+      "start": 1260,
+      "step": 13
+    },
+    {
+      "end": 1429,
+      "job": 1,
+      "machine": 11,
+      "start": 1383,
+      "step": 14
+    },
+    {
+      "end": 138,
+      "job": 2,
+      "machine": 6,
+      "start": 41,
+      "step": 0
+    },
+    {
+      "end": 233,
+      "job": 2,
+      "machine": 8,
+      "start": 138,
+      "step": 1
+    },
+    {
+      "end": 297,
+      "job": 2,
+      "machine": 0,
+      "start": 233,
+      "step": 2
+    },
+    {
+      "end": 355,
+      "job": 2,
+      "machine": 9,
+      "start": 317,
+      "step": 3
+    },
+    {
+      "end": 414,
+      "job": 2,
+      "machine": 10,
+      "start": 355,
+      "step": 4
+    },
+    {
+      "end": 793,
+      "job": 2,
+      "machine": 12,
+      "start": 698,
+      "step": 5
+    },
+    {
+      "end": 880,
+      "job": 2,
+      "machine": 2,
+      "start": 863,
+      "step": 6
+    },
+    {
+      "end": 945,
+      "job": 2,
+      "machine": 11,
+      "start": 880,
+      "step": 7
+    },
+    {
+      "end": 1085,
+      "job": 2,
+      "machine": 13,
+      "start": 992,
+      "step": 8
+    },
+    {
+      "end": 1095,
+      "job": 2,
+      "machine": 3,
+      "start": 1085,
+      "step": 9
+    },
+    {
+      "end": 1168,
+      "job": 2,
+      "machine": 5,
+      "start": 1095,
+      "step": 10
+    },
+    {
+      "end": 1179,
+      "job": 2,
+      "machine": 1,
+      "start": 1168,
+      "step": 11
+    },
+    {
+      "end": 1282,
+      "job": 2,
+      "machine": 4,
+      "start": 1197,
+      "step": 12
+    },
+    {
+      "end": 1328,
+      "job": 2,
+      "machine": 14,
+      "start": 1282,
+      "step": 13
+    },
+    {
+      "end": 1445,
+      "job": 2,
+      "machine": 7,
+      "start": 1378,
+      "step": 14
+    },
+    {
+      "end": 23,
+      "job": 3,
+      "machine": 10,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 129,
+      "job": 3,
+      "machine": 12,
+      "start": 80,
+      "step": 1
+    },
+    {
+      "end": 161,
+      "job": 3,
+      "machine": 3,
+      "start": 129,
+      "step": 2
+    },
+    {
+      "end": 240,
+      "job": 3,
+      "machine": 4,
+      "start": 174,
+      "step": 3
+    },
+    {
+      "end": 283,
+      "job": 3,
+      "machine": 2,
+      "start": 240,
+      "step": 4
+    },
+    {
+      "end": 382,
+      "job": 3,
+      "machine": 0,
+      "start": 322,
+      "step": 5
+    },
+    {
+      "end": 452,
+      "job": 3,
+      "machine": 8,
+      "start": 411,
+      "step": 6
+    },
+    {
+      "end": 513,
+      "job": 3,
+      "machine": 7,
+      "start": 452,
+      "step": 7
+    },
+    {
+      "end": 595,
+      "job": 3,
+      "machine": 13,
+      "start": 525,
+      "step": 8
+    },
+    {
+      "end": 648,
+      "job": 3,
+      "machine": 9,
+      "start": 599,
+      "step": 9
+    },
+    {
+      "end": 665,
+      "job": 3,
+      "machine": 11,
+      "start": 648,
+      "step": 10
+    },
+    {
+      "end": 755,
+      "job": 3,
+      "machine": 6,
+      "start": 665,
+      "step": 11
+    },
+    {
+      "end": 935,
+      "job": 3,
+      "machine": 1,
+      "start": 850,
+      "step": 12
+    },
+    {
+      "end": 1057,
+      "job": 3,
+      "machine": 14,
+      "start": 958,
+      "step": 13
+    },
+    {
+      "end": 1307,
+      "job": 3,
+      "machine": 5,
+      "start": 1222,
+      "step": 14
+    },
+    {
+      "end": 98,
+      "job": 4,
+      "machine": 9,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 290,
+      "job": 4,
+      "machine": 8,
+      "start": 233,
+      "step": 1
+    },
+    {
+      "end": 414,
+      "job": 4,
+      "machine": 3,
+      "start": 341,
+      "step": 2
+    },
+    {
+      "end": 557,
+      "job": 4,
+      "machine": 6,
+      "start": 548,
+      "step": 3
+    },
+    {
+      "end": 682,
+      "job": 4,
+      "machine": 0,
+      "start": 609,
+      "step": 4
+    },
+    {
+      "end": 689,
+      "job": 4,
+      "machine": 7,
+      "start": 682,
+      "step": 5
+    },
+    {
+      "end": 787,
+      "job": 4,
+      "machine": 1,
+      "start": 689,
+      "step": 6
+    },
+    {
+      "end": 800,
+      "job": 4,
+      "machine": 4,
+      "start": 787,
+      "step": 7
+    },
+    {
+      "end": 992,
+      "job": 4,
+      "machine": 13,
+      "start": 951,
+      "step": 8
+    },
+    {
+      "end": 1032,
+      "job": 4,
+      "machine": 5,
+      "start": 992,
+      "step": 9
+    },
+    {
+      "end": 1117,
+      "job": 4,
+      "machine": 11,
+      "start": 1032,
+      "step": 10
+    },
+    {
+      "end": 1171,
+      "job": 4,
+      "machine": 10,
+      "start": 1134,
+      "step": 11
+    },
+    {
+      "end": 1239,
+      "job": 4,
+      "machine": 2,
+      "start": 1171,
+      "step": 12
+    },
+    {
+      "end": 1407,
+      "job": 4,
+      "machine": 14,
+      "start": 1328,
+      "step": 13
+    },
+    {
+      "end": 1431,
+      "job": 4,
+      "machine": 12,
+      "start": 1414,
+      "step": 14
+    },
+    {
+      "end": 129,
+      "job": 5,
+      "machine": 11,
+      "start": 63,
+      "step": 0
+    },
+    {
+      "end": 182,
+      "job": 5,
+      "machine": 7,
+      "start": 129,
+      "step": 1
+    },
+    {
+      "end": 268,
+      "job": 5,
+      "machine": 5,
+      "start": 182,
+      "step": 2
+    },
+    {
+      "end": 308,
+      "job": 5,
+      "machine": 6,
+      "start": 268,
+      "step": 3
+    },
+    {
+      "end": 322,
+      "job": 5,
+      "machine": 0,
+      "start": 308,
+      "step": 4
+    },
+    {
+      "end": 341,
+      "job": 5,
+      "machine": 3,
+      "start": 322,
+      "step": 5
+    },
+    {
+      "end": 437,
+      "job": 5,
+      "machine": 13,
+      "start": 341,
+      "step": 6
+    },
+    {
+      "end": 532,
+      "job": 5,
+      "machine": 4,
+      "start": 437,
+      "step": 7
+    },
+    {
+      "end": 586,
+      "job": 5,
+      "machine": 2,
+      "start": 532,
+      "step": 8
+    },
+    {
+      "end": 792,
+      "job": 5,
+      "machine": 10,
+      "start": 708,
+      "step": 9
+    },
+    {
+      "end": 890,
+      "job": 5,
+      "machine": 12,
+      "start": 793,
+      "step": 10
+    },
+    {
+      "end": 906,
+      "job": 5,
+      "machine": 8,
+      "start": 890,
+      "step": 11
+    },
+    {
+      "end": 958,
+      "job": 5,
+      "machine": 14,
+      "start": 906,
+      "step": 12
+    },
+    {
+      "end": 1077,
+      "job": 5,
+      "machine": 1,
+      "start": 1001,
+      "step": 13
+    },
+    {
+      "end": 1317,
+      "job": 5,
+      "machine": 9,
+      "start": 1230,
+      "step": 14
+    },
+    {
+      "end": 174,
+      "job": 6,
+      "machine": 4,
+      "start": 97,
+      "step": 0
+    },
+    {
+      "end": 229,
+      "job": 6,
+      "machine": 2,
+      "start": 174,
+      "step": 1
+    },
+    {
+      "end": 317,
+      "job": 6,
+      "machine": 9,
+      "start": 275,
+      "step": 2
+    },
+    {
+      "end": 484,
+      "job": 6,
+      "machine": 5,
+      "start": 410,
+      "step": 3
+    },
+    {
+      "end": 575,
+      "job": 6,
+      "machine": 14,
+      "start": 484,
+      "step": 4
+    },
+    {
+      "end": 628,
+      "job": 6,
+      "machine": 13,
+      "start": 595,
+      "step": 5
+    },
+    {
+      "end": 644,
+      "job": 6,
+      "machine": 10,
+      "start": 628,
+      "step": 6
+    },
+    {
+      "end": 698,
+      "job": 6,
+      "machine": 12,
+      "start": 644,
+      "step": 7
+    },
+    {
+      "end": 727,
+      "job": 6,
+      "machine": 0,
+      "start": 709,
+      "step": 8
+    },
+    {
+      "end": 814,
+      "job": 6,
+      "machine": 3,
+      "start": 727,
+      "step": 9
+    },
+    {
+      "end": 874,
+      "job": 6,
+      "machine": 7,
+      "start": 814,
+      "step": 10
+    },
+    {
+      "end": 887,
+      "job": 6,
+      "machine": 8,
+      "start": 874,
+      "step": 11
+    },
+    {
+      "end": 968,
+      "job": 6,
+      "machine": 6,
+      "start": 935,
+      "step": 12
+    },
+    {
+      "end": 1001,
+      "job": 6,
+      "machine": 1,
+      "start": 968,
+      "step": 13
+    },
+    {
+      "end": 1178,
+      "job": 6,
+      "machine": 11,
+      "start": 1117,
+      "step": 14
+    },
+    {
+      "end": 41,
+      "job": 7,
+      "machine": 6,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 102,
+      "job": 7,
+      "machine": 5,
+      "start": 63,
+      "step": 1
+    },
+    {
+      "end": 211,
+      "job": 7,
+      "machine": 11,
+      "start": 129,
+      "step": 2
+    },
+    {
+      "end": 275,
+      "job": 7,
+      "machine": 9,
+      "start": 211,
+      "step": 3
+    },
+    {
+      "end": 322,
+      "job": 7,
+      "machine": 14,
+      "start": 275,
+      "step": 4
+    },
+    {
+      "end": 350,
+      "job": 7,
+      "machine": 10,
+      "start": 322,
+      "step": 5
+    },
+    {
+      "end": 430,
+      "job": 7,
+      "machine": 7,
+      "start": 352,
+      "step": 6
+    },
+    {
+      "end": 486,
+      "job": 7,
+      "machine": 13,
+      "start": 437,
+      "step": 7
+    },
+    {
+      "end": 606,
+      "job": 7,
+      "machine": 1,
+      "start": 527,
+      "step": 8
+    },
+    {
+      "end": 664,
+      "job": 7,
+      "machine": 4,
+      "start": 606,
+      "step": 9
+    },
+    {
+      "end": 819,
+      "job": 7,
+      "machine": 2,
+      "start": 727,
+      "step": 10
+    },
+    {
+      "end": 979,
+      "job": 7,
+      "machine": 3,
+      "start": 900,
+      "step": 11
+    },
+    {
+      "end": 1107,
+      "job": 7,
+      "machine": 12,
+      "start": 1101,
+      "step": 12
+    },
+    {
+      "end": 1176,
+      "job": 7,
+      "machine": 0,
+      "start": 1107,
+      "step": 13
+    },
+    {
+      "end": 1252,
+      "job": 7,
+      "machine": 8,
+      "start": 1176,
+      "step": 14
+    },
+    {
+      "end": 21,
+      "job": 8,
+      "machine": 11,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 63,
+      "job": 8,
+      "machine": 5,
+      "start": 21,
+      "step": 1
+    },
+    {
+      "end": 189,
+      "job": 8,
+      "machine": 9,
+      "start": 98,
+      "step": 2
+    },
+    {
+      "end": 311,
+      "job": 8,
+      "machine": 2,
+      "start": 283,
+      "step": 3
+    },
+    {
+      "end": 434,
+      "job": 8,
+      "machine": 0,
+      "start": 382,
+      "step": 4
+    },
+    {
+      "end": 548,
+      "job": 8,
+      "machine": 6,
+      "start": 460,
+      "step": 5
+    },
+    {
+      "end": 624,
+      "job": 8,
+      "machine": 12,
+      "start": 548,
+      "step": 6
+    },
+    {
+      "end": 714,
+      "job": 8,
+      "machine": 13,
+      "start": 628,
+      "step": 7
+    },
+    {
+      "end": 815,
+      "job": 8,
+      "machine": 10,
+      "start": 792,
+      "step": 8
+    },
+    {
+      "end": 850,
+      "job": 8,
+      "machine": 1,
+      "start": 815,
+      "step": 9
+    },
+    {
+      "end": 926,
+      "job": 8,
+      "machine": 7,
+      "start": 874,
+      "step": 10
+    },
+    {
+      "end": 1017,
+      "job": 8,
+      "machine": 4,
+      "start": 926,
+      "step": 11
+    },
+    {
+      "end": 1083,
+      "job": 8,
+      "machine": 3,
+      "start": 1036,
+      "step": 12
+    },
+    {
+      "end": 1165,
+      "job": 8,
+      "machine": 14,
+      "start": 1083,
+      "step": 13
+    },
+    {
+      "end": 1276,
+      "job": 8,
+      "machine": 8,
+      "start": 1252,
+      "step": 14
+    },
+    {
+      "end": 63,
+      "job": 9,
+      "machine": 11,
+      "start": 21,
+      "step": 0
+    },
+    {
+      "end": 160,
+      "job": 9,
+      "machine": 1,
+      "start": 67,
+      "step": 1
+    },
+    {
+      "end": 256,
+      "job": 9,
+      "machine": 3,
+      "start": 161,
+      "step": 2
+    },
+    {
+      "end": 301,
+      "job": 9,
+      "machine": 13,
+      "start": 256,
+      "step": 3
+    },
+    {
+      "end": 383,
+      "job": 9,
+      "machine": 9,
+      "start": 355,
+      "step": 4
+    },
+    {
+      "end": 460,
+      "job": 9,
+      "machine": 14,
+      "start": 383,
+      "step": 5
+    },
+    {
+      "end": 544,
+      "job": 9,
+      "machine": 0,
+      "start": 460,
+      "step": 6
+    },
+    {
+      "end": 552,
+      "job": 9,
+      "machine": 10,
+      "start": 544,
+      "step": 7
+    },
+    {
+      "end": 599,
+      "job": 9,
+      "machine": 7,
+      "start": 554,
+      "step": 8
+    },
+    {
+      "end": 734,
+      "job": 9,
+      "machine": 4,
+      "start": 664,
+      "step": 9
+    },
+    {
+      "end": 771,
+      "job": 9,
+      "machine": 5,
+      "start": 734,
+      "step": 10
+    },
+    {
+      "end": 857,
+      "job": 9,
+      "machine": 6,
+      "start": 771,
+      "step": 11
+    },
+    {
+      "end": 1048,
+      "job": 9,
+      "machine": 12,
+      "start": 984,
+      "step": 12
+    },
+    {
+      "end": 1115,
+      "job": 9,
+      "machine": 8,
+      "start": 1048,
+      "step": 13
+    },
+    {
+      "end": 1153,
+      "job": 9,
+      "machine": 2,
+      "start": 1115,
+      "step": 14
+    },
+    {
+      "end": 97,
+      "job": 10,
+      "machine": 4,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 210,
+      "job": 10,
+      "machine": 12,
+      "start": 129,
+      "step": 1
+    },
+    {
+      "end": 268,
+      "job": 10,
+      "machine": 1,
+      "start": 210,
+      "step": 2
+    },
+    {
+      "end": 352,
+      "job": 10,
+      "machine": 7,
+      "start": 268,
+      "step": 3
+    },
+    {
+      "end": 410,
+      "job": 10,
+      "machine": 5,
+      "start": 352,
+      "step": 4
+    },
+    {
+      "end": 443,
+      "job": 10,
+      "machine": 0,
+      "start": 434,
+      "step": 5
+    },
+    {
+      "end": 530,
+      "job": 10,
+      "machine": 11,
+      "start": 443,
+      "step": 6
+    },
+    {
+      "end": 535,
+      "job": 10,
+      "machine": 3,
+      "start": 530,
+      "step": 7
+    },
+    {
+      "end": 863,
+      "job": 10,
+      "machine": 2,
+      "start": 819,
+      "step": 8
+    },
+    {
+      "end": 951,
+      "job": 10,
+      "machine": 13,
+      "start": 866,
+      "step": 9
+    },
+    {
+      "end": 1057,
+      "job": 10,
+      "machine": 6,
+      "start": 968,
+      "step": 10
+    },
+    {
+      "end": 1134,
+      "job": 10,
+      "machine": 10,
+      "start": 1057,
+      "step": 11
+    },
+    {
+      "end": 1230,
+      "job": 10,
+      "machine": 9,
+      "start": 1134,
+      "step": 12
+    },
+    {
+      "end": 1269,
+      "job": 10,
+      "machine": 14,
+      "start": 1230,
+      "step": 13
+    },
+    {
+      "end": 1441,
+      "job": 10,
+      "machine": 8,
+      "start": 1364,
+      "step": 14
+    },
+    {
+      "end": 80,
+      "job": 11,
+      "machine": 12,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 181,
+      "job": 11,
+      "machine": 1,
+      "start": 160,
+      "step": 1
+    },
+    {
+      "end": 191,
+      "job": 11,
+      "machine": 10,
+      "start": 181,
+      "step": 2
+    },
+    {
+      "end": 341,
+      "job": 11,
+      "machine": 5,
+      "start": 268,
+      "step": 3
+    },
+    {
+      "end": 411,
+      "job": 11,
+      "machine": 8,
+      "start": 341,
+      "step": 4
+    },
+    {
+      "end": 460,
+      "job": 11,
+      "machine": 6,
+      "start": 411,
+      "step": 5
+    },
+    {
+      "end": 491,
+      "job": 11,
+      "machine": 2,
+      "start": 460,
+      "step": 6
+    },
+    {
+      "end": 525,
+      "job": 11,
+      "machine": 13,
+      "start": 491,
+      "step": 7
+    },
+    {
+      "end": 572,
+      "job": 11,
+      "machine": 4,
+      "start": 532,
+      "step": 8
+    },
+    {
+      "end": 594,
+      "job": 11,
+      "machine": 11,
+      "start": 572,
+      "step": 9
+    },
+    {
+      "end": 609,
+      "job": 11,
+      "machine": 0,
+      "start": 594,
+      "step": 10
+    },
+    {
+      "end": 897,
+      "job": 11,
+      "machine": 14,
+      "start": 815,
+      "step": 11
+    },
+    {
+      "end": 1036,
+      "job": 11,
+      "machine": 3,
+      "start": 979,
+      "step": 12
+    },
+    {
+      "end": 1107,
+      "job": 11,
+      "machine": 9,
+      "start": 1036,
+      "step": 13
+    },
+    {
+      "end": 1155,
+      "job": 11,
+      "machine": 7,
+      "start": 1107,
+      "step": 14
+    },
+    {
+      "end": 17,
+      "job": 12,
+      "machine": 2,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 79,
+      "job": 12,
+      "machine": 7,
+      "start": 17,
+      "step": 1
+    },
+    {
+      "end": 177,
+      "job": 12,
+      "machine": 5,
+      "start": 102,
+      "step": 2
+    },
+    {
+      "end": 418,
+      "job": 12,
+      "machine": 9,
+      "start": 383,
+      "step": 3
+    },
+    {
+      "end": 527,
+      "job": 12,
+      "machine": 1,
+      "start": 436,
+      "step": 4
+    },
+    {
+      "end": 625,
+      "job": 12,
+      "machine": 14,
+      "start": 575,
+      "step": 5
+    },
+    {
+      "end": 641,
+      "job": 12,
+      "machine": 3,
+      "start": 634,
+      "step": 6
+    },
+    {
+      "end": 708,
+      "job": 12,
+      "machine": 10,
+      "start": 644,
+      "step": 7
+    },
+    {
+      "end": 866,
+      "job": 12,
+      "machine": 13,
+      "start": 791,
+      "step": 8
+    },
+    {
+      "end": 984,
+      "job": 12,
+      "machine": 12,
+      "start": 890,
+      "step": 9
+    },
+    {
+      "end": 1039,
+      "job": 12,
+      "machine": 0,
+      "start": 984,
+      "step": 10
+    },
+    {
+      "end": 1129,
+      "job": 12,
+      "machine": 6,
+      "start": 1057,
+      "step": 11
+    },
+    {
+      "end": 1176,
+      "job": 12,
+      "machine": 8,
+      "start": 1129,
+      "step": 12
+    },
+    {
+      "end": 1293,
+      "job": 12,
+      "machine": 4,
+      "start": 1282,
+      "step": 13
+    },
+    {
+      "end": 1383,
+      "job": 12,
+      "machine": 11,
+      "start": 1293,
+      "step": 14
+    },
+    {
+      "end": 304,
+      "job": 13,
+      "machine": 11,
+      "start": 211,
+      "step": 0
+    },
+    {
+      "end": 365,
+      "job": 13,
+      "machine": 6,
+      "start": 308,
+      "step": 1
+    },
+    {
+      "end": 436,
+      "job": 13,
+      "machine": 1,
+      "start": 365,
+      "step": 2
+    },
+    {
+      "end": 506,
+      "job": 13,
+      "machine": 12,
+      "start": 436,
+      "step": 3
+    },
+    {
+      "end": 599,
+      "job": 13,
+      "machine": 9,
+      "start": 506,
+      "step": 4
+    },
+    {
+      "end": 619,
+      "job": 13,
+      "machine": 5,
+      "start": 599,
+      "step": 5
+    },
+    {
+      "end": 634,
+      "job": 13,
+      "machine": 3,
+      "start": 619,
+      "step": 6
+    },
+    {
+      "end": 791,
+      "job": 13,
+      "machine": 13,
+      "start": 714,
+      "step": 7
+    },
+    {
+      "end": 873,
+      "job": 13,
+      "machine": 10,
+      "start": 815,
+      "step": 8
+    },
+    {
+      "end": 885,
+      "job": 13,
+      "machine": 0,
+      "start": 873,
+      "step": 9
+    },
+    {
+      "end": 952,
+      "job": 13,
+      "machine": 2,
+      "start": 885,
+      "step": 10
+    },
+    {
+      "end": 1022,
+      "job": 13,
+      "machine": 8,
+      "start": 954,
+      "step": 11
+    },
+    {
+      "end": 1064,
+      "job": 13,
+      "machine": 14,
+      "start": 1057,
+      "step": 12
+    },
+    {
+      "end": 1093,
+      "job": 13,
+      "machine": 7,
+      "start": 1064,
+      "step": 13
+    },
+    {
+      "end": 1345,
+      "job": 13,
+      "machine": 4,
+      "start": 1293,
+      "step": 14
+    },
+    {
+      "end": 76,
+      "job": 14,
+      "machine": 13,
+      "start": 0,
+      "step": 0
+    },
+    {
+      "end": 103,
+      "job": 14,
+      "machine": 3,
+      "start": 76,
+      "step": 1
+    },
+    {
+      "end": 266,
+      "job": 14,
+      "machine": 4,
+      "start": 240,
+      "step": 2
+    },
+    {
+      "end": 467,
+      "job": 14,
+      "machine": 9,
+      "start": 431,
+      "step": 3
+    },
+    {
+      "end": 538,
+      "job": 14,
+      "machine": 11,
+      "start": 530,
+      "step": 4
+    },
+    {
+      "end": 588,
+      "job": 14,
+      "machine": 10,
+      "start": 552,
+      "step": 5
+    },
+    {
+      "end": 822,
+      "job": 14,
+      "machine": 0,
+      "start": 727,
+      "step": 6
+    },
+    {
+      "end": 954,
+      "job": 14,
+      "machine": 8,
+      "start": 906,
+      "step": 7
+    },
+    {
+      "end": 1036,
+      "job": 14,
+      "machine": 2,
+      "start": 954,
+      "step": 8
+    },
+    {
+      "end": 1216,
+      "job": 14,
+      "machine": 6,
+      "start": 1129,
+      "step": 9
+    },
+    {
+      "end": 1222,
+      "job": 14,
+      "machine": 5,
+      "start": 1216,
+      "step": 10
+    },
+    {
+      "end": 1322,
+      "job": 14,
+      "machine": 1,
+      "start": 1259,
+      "step": 11
+    },
+    {
+      "end": 1378,
+      "job": 14,
+      "machine": 7,
+      "start": 1322,
+      "step": 12
+    },
+    {
+      "end": 1414,
+      "job": 14,
+      "machine": 12,
+      "start": 1378,
+      "step": 13
+    },
+    {
+      "end": 1429,
+      "job": 14,
+      "machine": 14,
+      "start": 1414,
+      "step": 14
+    }
+  ],
+  "schema_version": 1,
+  "seed": 20,
+  "status": "ok"
+}

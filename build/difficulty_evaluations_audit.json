@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "budget": "evaluations",
+  "successful_runs": 720,
+  "complete_triplets": 240,
+  "failure_count": 0,
+  "termination_reasons": [
+    "evaluation_limit"
+  ],
+  "search_seconds": {
+    "min": 0.4580398,
+    "mean": 0.7210582226388889,
+    "max": 1.5354822
+  },
+  "process_seconds_sum": 540.3113237996586,
+  "evaluations": {
+    "min": 30000,
+    "mean": 30000,
+    "max": 30000
+  },
+  "groups": {
+    "toy": {
+      "instances": [
+        "ta14js",
+        "ta17js",
+        "dmu14"
+      ],
+      "run_count": 180,
+      "complete_triplets": 60,
+      "macro_mean_gap_percent": {
+        "ga": 13.24954145367527,
+        "ga_periodic_sa": 11.532562628445792,
+        "ga_entropy_sa": 11.341452285085152
+      }
+    },
+    "easy": {
+      "instances": [
+        "abz7",
+        "dmu02",
+        "ta31js"
+      ],
+      "run_count": 180,
+      "complete_triplets": 60,
+      "macro_mean_gap_percent": {
+        "ga": 15.081905729771583,
+        "ga_periodic_sa": 13.4174654710369,
+        "ga_entropy_sa": 13.427765815614247
+      }
+    },
+    "medium": {
+      "instances": [
+        "abz9",
+        "dmu01",
+        "ta34js"
+      ],
+      "run_count": 180,
+      "complete_triplets": 60,
+      "macro_mean_gap_percent": {
+        "ga": 17.28861436614629,
+        "ga_periodic_sa": 14.761690624830196,
+        "ga_entropy_sa": 15.169580965828487
+      }
+    },
+    "hard": {
+      "instances": [
+        "abz8",
+        "dmu43",
+        "ta33js"
+      ],
+      "run_count": 180,
+      "complete_triplets": 60,
+      "macro_mean_gap_percent": {
+        "ga": 17.885397496123417,
+        "ga_periodic_sa": 16.710838626815715,
+        "ga_entropy_sa": 16.093581367300885
+      }
+    }
+  }
+}

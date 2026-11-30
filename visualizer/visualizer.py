@@ -229,6 +229,24 @@ def _is_sa_pair_archive(path: Path) -> bool:
 
 def main(argv: list[str] | None = None) -> int:
     argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["sa-vs-proposed"]:
+        if __package__:
+            from .sa_vs_proposed import main as comparison_main
+        else:
+            from sa_vs_proposed import main as comparison_main
+        return comparison_main(argv[1:])
+    if argv[:1] == ["gantt-example"]:
+        if __package__:
+            from .gantt_example import main as gantt_main
+        else:
+            from gantt_example import main as gantt_main
+        return gantt_main(argv[1:])
+    if argv[:1] == ["entropy-scale"]:
+        if __package__:
+            from .entropy_scale import main as entropy_scale_main
+        else:
+            from entropy_scale import main as entropy_scale_main
+        return entropy_scale_main(argv[1:])
     if argv[:1] == ["overview"]:
         if __package__:
             from .research_overview import main as overview_main
