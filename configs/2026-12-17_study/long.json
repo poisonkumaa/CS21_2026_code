@@ -1,0 +1,1 @@
+{"SA": {"method": "sa"}, "SA-STRUCT": {"method": "sa", "cp": 0.5}, "H": {}, "TUNED": {"N": 160, "every_children": 360}, "FULL": {"N": 160, "every_children": 360, "cp": 0.5}, "FULL-noH": {"N": 160, "every_children": 360, "cp": 0.5, "selection": "R"}}

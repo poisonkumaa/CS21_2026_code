@@ -229,6 +229,30 @@ def _is_sa_pair_archive(path: Path) -> bool:
 
 def main(argv: list[str] | None = None) -> int:
     argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["elite-bands"]:
+        sys.path.insert(0, str(HERE))
+        from elite_bands import main as bands_main
+        return bands_main(argv[1:])
+    if argv[:1] == ["elite-sensitivity"]:
+        sys.path.insert(0, str(HERE))
+        from elite_sensitivity import main as elite_main
+        return elite_main(argv[1:])
+    if argv[:1] == ["population-convergence"]:
+        if __package__:
+            from .population_convergence import main as convergence_main
+        else:
+            from population_convergence import main as convergence_main
+        return convergence_main(argv[1:])
+    if argv[:1] == ["dec17"]:
+        sys.path.insert(0, str(HERE))
+        from dec17_study import main as study_main
+        return study_main(argv[1:])
+    if argv[:1] == ["critical-vs-all"]:
+        if __package__:
+            from .critical_vs_all import main as critical_main
+        else:
+            from critical_vs_all import main as critical_main
+        return critical_main(argv[1:])
     if argv[:1] == ["sa-vs-proposed"]:
         if __package__:
             from .sa_vs_proposed import main as comparison_main

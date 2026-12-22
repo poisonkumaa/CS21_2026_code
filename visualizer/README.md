@@ -1,5 +1,11 @@
 # 結果の可視化
 
+12月22日のエリート選抜208条件と新しいseedでの確認結果は `python visualizer/visualizer.py elite-bands --open` で再描画します。集団サイズ、保存数、問題を指定して比較でき、元の数値もCSVで保存できます。出力先は `visualizer/output/elite_bands/records/` 配下の日付別フォルダです。
+
+12月17日のGA感度・継続SA・クリティカル交換の実験は `python visualizer/visualizer.py dec17 --open` で日付別の比較HTMLを再生成します。実験を選び、方式と対照を切り替えると問題別の対応差と設定を確認できます。生成には Python の matplotlib、numpy、Markdown と日本語フォントを使用します。
+
+総合HTMLの「全対Hと限定H」では、GAのエリート選抜に使う順序対を変えたときの最終Gap、同じseedの対応差、共通尺度での集団H、探索時間を確認できます。`python visualizer/visualizer.py critical-vs-all --open` で12月8日の集計から再描画します。
+
 総合HTMLの「単独SAと提案手法」では、100,001評価時の8問別の平均メイクスパン、公開最適値からのGap、対応差と15 seedの勝敗を確認できます。`python visualizer/visualizer.py sa-vs-proposed --open` で11月25～26日の試行を再集計し、図・表・CSVを日付別に保存します。
 
 総合HTMLの「ガントチャートの例」では、ta20js の同一世代に共存する2個体を全15機械と1機械の拡大図で比較できます。`python visualizer/visualizer.py gantt-example --open` で保存した40個体の工程表から再生成します。

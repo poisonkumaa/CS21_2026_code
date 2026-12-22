@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import base64
+from datetime import date
 from functools import lru_cache
 from html import escape
 import json
@@ -21,6 +22,7 @@ from cli_ja import JapaneseArgumentParser, format_error
 from report_records import dated_report
 
 if __package__:
+    from .critical_vs_all import render_section as render_critical_vs_all
     from .entropy_scale import render_section as render_entropy_scale
     from .gantt_example import render_section as render_gantt_example
     from .sa_vs_proposed import render_section as render_sa_vs_proposed
@@ -29,6 +31,7 @@ if __package__:
     from .research_overview_observations import render_observations
     from .research_overview_performance import render_performance
 else:
+    from critical_vs_all import render_section as render_critical_vs_all
     from entropy_scale import render_section as render_entropy_scale
     from gantt_example import render_section as render_gantt_example
     from sa_vs_proposed import render_section as render_sa_vs_proposed
@@ -50,7 +53,7 @@ NAV = [
     ("gantt-example", "ガントチャートの例"),
     ("offspring", "親と子の品質"), ("sa-vs-proposed", "単独SAと提案手法"),
     ("performance", "5方式の性能"), ("budget", "評価予算と固定時間"),
-    ("critical", "クリティカルパス"), ("history", "実験の経緯"),
+    ("critical-vs-all", "全対Hと限定H"), ("critical", "クリティカルパス"), ("history", "実験の経緯"),
 ]
 
 
@@ -196,18 +199,21 @@ def render():
     scale = render_entropy_scale(ui)
     gantt = render_gantt_example(ui)
     comparison = render_sa_vs_proposed(ui)
-    cutoff = "2026-11-30" if scale or gantt or comparison else "2026-11-26"
-    optional = {"entropy-scale": scale, "gantt-example": gantt, "sa-vs-proposed": comparison}
+    critical = render_critical_vs_all(ui)
+    cutoff = date(2026, 11, 30) if scale or gantt or comparison else date(2026, 11, 26)
+    if critical:
+        cutoff = date(2026, 12, 8)
+    optional = {"entropy-scale": scale, "gantt-example": gantt, "sa-vs-proposed": comparison, "critical-vs-all": critical}
     nav = "".join(f'<a href="#{anchor}">{title}</a>' for anchor, title in NAV if optional.get(anchor, True))
     css = (HERE / "research_overview.css").read_text(encoding="utf-8")
     js = (HERE / "research_overview.js").read_text(encoding="utf-8")
     body = "".join([summary(ui, extension, baseline), selection(ui, extension), render_observations(ui, scale + gantt),
-                    comparison, render_performance(ui), archive(ui)])
+                    comparison, render_performance(ui), critical, archive(ui)])
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">{MARKER}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>順序エントロピーとGA＋SAの実験結果｜JSSP研究記録</title><style>{css}</style></head>
 <body id="top"><a class="skip" href="#summary">本文へ移動</a>
-<header class="cover"><div class="wrap"><p class="dateline">卒業研究 ／ 実験記録　<time datetime="{cutoff}">2026年11月{cutoff[-2:]}日まで</time></p>
+<header class="cover"><div class="wrap"><p class="dateline">卒業研究 ／ 実験記録　<time datetime="{cutoff}">{cutoff.year}年{cutoff.month}月{cutoff.day}日まで</time></p>
 <h1>順序エントロピーとGA＋SAの実験結果</h1>
 <p class="intro">ジョブショップスケジューリング問題で、遺伝的アルゴリズム（GA）と焼きなまし法（SA）を比較した。集団に異なる処理順序を残すことは、得られる最良解にどう影響したか。</p></div></header>
 <div class="wrap layout"><nav aria-label="目次"><strong>目次</strong>{nav}</nav>

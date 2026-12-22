@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+html { color: #1b3646; background: #fff; font: 16px/1.82 "Yu Gothic", "Meiryo", sans-serif; }
+body { margin: 0; }
+header { background: #103950; color: white; padding: 36px 5%; }
+header div, .layout { max-width: 1440px; margin: auto; }
+h1 { font-size: clamp(26px, 3.5vw, 45px); letter-spacing: .015em; margin: 4px 0; }
+header p, header small { margin: 0; color: #c1e4ef; }
+.layout { display: grid; grid-template-columns: 205px minmax(0,1fr); gap: 3vw; padding: 25px 4%; }
+nav { position: sticky; top: 15px; align-self: start; font-size: 14px; }
+nav a { display: block; padding: 7px 0; border-bottom: 1px solid #e4edf0; text-decoration: none; }
+a, summary { color: #075f8c; cursor: pointer; }
+a:hover { text-decoration: underline; }
+h2 { margin: 45px 0 15px; font-size: 24px; border-top: 3px solid #12689c; padding-top: 14px; }
+h3 { margin: 30px 0 12px; font-size: 19px; }
+p, li { max-width: 85ch; overflow-wrap: anywhere; }
+figure { margin: 18px 0 30px; }
+img { width: 100%; height: auto; display: block; }
+figcaption { color: #536875; font-size: 13px; }
+.scroll, pre { overflow: auto; margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; white-space: nowrap; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 11px; border-bottom: 1px solid #dae5ea; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+thead { color: white; background: #184e68; }
+tbody tr:nth-child(even) { background: #f3f7f9; }
+tbody tr:hover, #result tr:last-child { background: #def2f3; }
+pre { background: #f1f5f8; padding: 16px; font-size: 13px; }
+.pick { display: flex; flex-wrap: wrap; gap: 18px; }
+label { display: grid; gap: 6px; color: #345062; font-size: 14px; }
+select { font: inherit; padding: 8px; max-width: 100%; border: solid 1px #98aeb9; border-radius: 3px; background: white; color: #153848; }
+#message { font-weight: bold; color: #116657; }
+@media (max-width: 950px) {
+  .layout { display: block; padding: 12px 4vw; }
+  nav { position: static; display: flex; gap: 12px; overflow-x: auto; white-space: nowrap; }
+  h2 { font-size: 21px; }
+  label { max-width: 100%; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+  #phase { width: 100%; min-width: 0; }
+}
+@media print {
+  nav, #explore, #csv { display: none; }
+  .layout { display: block; }
+  figure, tr { break-inside: avoid; }
+}
